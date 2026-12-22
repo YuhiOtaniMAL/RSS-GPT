@@ -3,7 +3,1517 @@
 <channel>
 <title>tech</title>
 <link>https://YuhiOtaniMAL.github.io/RSS-GPT/tech.xml</link>
-<lastBuildDate>Mon, 21 Dec 2026 05:05:21 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 06:24:00 +0000</lastBuildDate>
+
+<item>
+<title>Amazon VPC now supports custom rule limits for individual security groups</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon VPC, security group, rules limit, inbound, outbound
+
+<br><br>Summary:  
+Amazon Virtual Private Cloud (Amazon VPC) now allows users to customize the maximum number of inbound and outbound rules for each security group. This flexibility enables different rule limits for different security groups, enhancing configurations tailored to specific needs. Security groups function as virtual firewalls for EC2 instances and other AWS resources within a VPC, governing the flow of incoming and outgoing traffic. Previously, security group rule limits were set at the account level, which constrained the overall number of security groups that could be attached to network interfaces, as higher limits for one group reduced available slots for others. With this new enhancement, customers can allocate rule limits per security group, allowing up to 16 security groups to be attached to each network interface. This improvement significantly increases the scalability and efficiency of managing network traffic rules. Users can define the rule limit during the creation of a security group or adjust it later through the AWS CLI or AWS SDKs, offering further customization and adaptability in resource management. <div>
+<p>Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups.</p> 
+<p>A security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs.</p> 
+<p>&nbsp;</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:31:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:31:00 GMT</pubDate>
+</item>
+<item>
+<title>AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: AWS Deadline Cloud, worker compute costs, idle time, budget management, cost reporting
+
+<br><br>Summary: AWS Deadline Cloud has introduced a feature to track worker compute costs that arise outside of job sessions, including costs related to worker startup, shutdown, and idle time between job sessions. As a fully managed service, Deadline Cloud assists teams in managing compute-intensive workloads across various industries such as visual effects, animation, product design, simulation, and gaming. Previously, cost reporting only covered compute costs during active job sessions, but the new idle worker cost tracking allows render farm administrators and finance teams to see these costs distinctly within the Deadline Cloud usage explorer. This enhancement provides a more comprehensive view of fleet costs, enabling teams to manage their budgets more effectively. Additionally, the Deadline Cloud budget manager now includes these idle costs in the overall budget spend and threshold alert settings, facilitating improved financial planning and cost control. This feature is accessible in all AWS Regions where Deadline Cloud operates, making it more versatile for organizations utilizing the service. For more details, please visit the Deadline Cloud website. <div>
+<p>AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.</p> 
+<p>Previously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separately from in-session costs in the Deadline Cloud usage explorer. The Deadline Cloud budget manager also counts these costs toward budget spend and threshold alerts. This gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence.</p> 
+<p>Idle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. To learn more, visit the <a href="https://docs.aws.amazon.com/deadline-cloud/latest/userguide/using-usage-explorer.html">AWS Deadline Cloud documentation</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:12:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:12:00 GMT</pubDate>
+</item>
+<item>
+<title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/</guid>
+<content:encoded><![CDATA[
+<div> Claude Sonnet 5.6, Claude Opus 5.6, AWS GovCloud, coding, professional work  
+
+<br><br>Summary:  
+AWS now provides Claude Sonnet 5.6 and Claude Opus 5.6, its latest AI models for coding and professional tasks, in the AWS GovCloud (US-West) and GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, while Claude Opus 5.6 is accessible to eligible customers. The improvements in Claude Opus 5.6 make it the most advanced model for complex coding and professional tasks, capable of extensive work hours, understanding large codebases, and producing high-quality visual artifacts. It excels in engineering roles, allowing for detailed auditing of codebases and root cause analysis of outages. Enhancements in vision and spatial awareness also contribute to its superior performance in physical simulations and multimedia development. In contrast, Claude Sonnet 5.6 is designed for everyday tasks, enhancing productivity for team workflows and personal assistant applications. It aids in managing emails and schedules with minimal back-and-forth communication. Both models can work in tandem with other Claude models, allowing efficient delegation of tasks. Amazon Bedrock in AWS GovCloud (US) enables users to leverage these capabilities securely while accessing AWS-managed features, facilitating a robust environment for development and collaboration. <div>
+<p>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on <a href="https://aws.amazon.com/bedrock/">Amazon Bedrock</a> in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers.</p> 
+<p>Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts for work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation.</p> 
+<p>Claude Sonnet 5.6 is a better Sonnet for everyday work. It improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups, and it can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. In larger agent workflows, they can hand off routine, well-defined tasks to Claude Sonnet 5.6, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems.</p> 
+<p>Amazon Bedrock in AWS GovCloud (US) gives you the capabilities of both models while keeping your data within AWS GovCloud (US) infrastructure, and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-anthropic.html">documentation</a> and <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html#model-regions-anthropic">regional availability</a>. To get started, visit the <a href="https://console.amazonaws-us-gov.com/bedrock/">Amazon Bedrock console</a> in AWS GovCloud (US).</p> 
+<h1>&nbsp;</h1>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:25:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:25:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon Connect Customer adds 50 new voices for agentic self-service</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon Connect, voices, self-service, languages, AI
+
+<br><br>Summary: Amazon Connect Customer has recently expanded its voice offerings by adding 50 new voices for agentic self-service across 36 existing locales. This brings the total number of voice options to over 200, enhancing the ability to conduct natural conversations in the languages preferred by customers. The expanded selection includes human-like voices that represent various brands and cover a wide range of languages including English (from multiple countries such as Ireland, New Zealand, Singapore, South Africa, and the U.S.), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil and Portugal), Dutch (Belgium), Arabic (Saudi Arabia and UAE), Japanese, Indonesian, Malay, Thai, Vietnamese, and several Indian languages like Kannada, Marathi, Tamil, and Telugu. Additionally, it includes European languages such as Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, and Ukrainian. For more information on building voice AI experiences using Amazon Connect Customer’s agentic self-service, as well as details on supported languages and regional availability, users can refer to the Connect Customer Administrator Guide or visit the Amazon Connect Customer website for further insights into the solution designed to enhance customer experiences. <div>
+<p>Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil and Portugal), Dutch (Belgium), Arabic (Saudi Arabia and the United Arab Emirates), Japanese, Indonesian, Malay, Thai, Vietnamese, Kannada, Marathi, Tamil, Telugu, Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, and Ukrainian.</p> 
+<p>To learn how to build voice AI experiences with Amazon Connect Customer’s agentic self-service capabilities, see the <a href="https://aws.amazon.com/products/connect/customer/conversational-ai/">Conversational AI page</a>. For supported languages and Region availability, see <a href="https://docs.aws.amazon.com/connect/latest/adminguide/supported-languages.html#supported-languages-contact-lens">Supported languages</a> and <a href="https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#gv_region">Availability of Connect Customer features by Region</a> in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href="https://aws.amazon.com/connect/">Amazon Connect Customer website</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:13:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:13:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon Connect, Customer Profiles, global resiliency, data replication, agent workspace
+
+<br><br>Summary:  
+Amazon Connect Customer Profiles enhances global resiliency for customer data stored within its system. Users can configure Customer Profiles in the source Region, which allows the service to automatically copy the configuration, calculated attribute definitions, and layouts to a designated replica Region. This two-way replication of profile data ensures that customer updates, such as contact information changes made by representatives in one Region (e.g., US East - N. Virginia), are instantly reflected for representatives in another Region (e.g., US West - Oregon). The service maintains a consistent view of customer profiles in the agent workspace regardless of the Regions’ operational statuses, enabling seamless interactions even when one Region experiences a full workload for business continuity. This feature is specifically available between the linked Regions of US East and US West. Organizations interested in leveraging this capability are encouraged to reach out to their AWS account team or an AWS representative for further assistance. Additional information can be found in the related documentation provided by AWS. <div>
+<p>Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profiles once in the source Region, and the service copies the customer profile configuration, calculated attribute definitions, and layouts to the replica Region. Profile data replicates in both directions, so representatives in either Region have a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon). This consistency is maintained whether both Regions carry live traffic or one Region handles the full workload supporting business continuity.&nbsp;</p> 
+<p>This feature is available in the US East (N. Virginia) and US West (Oregon) linked Regions. To get started, contact your AWS account team or an AWS representative. To learn more, see the <a href="https://docs.aws.amazon.com/connect/latest/adminguide/customer-profiles-global-resiliency.html">Amazon Connect Administrator Guide</a> and the <a href="https://docs.aws.amazon.com/connect/latest/APIReference/API_connect-customer-profiles_CreateDomainReplicaDefinition.html">Amazon Connect Customer Profiles API Reference</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon Connect Customer now supports four new locales for agentic voice experiences</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon Connect, agentic voice, locales, voice AI, customer experiences
+
+<br><br>Summary:  
+Amazon Connect Customer now offers support for four new locales, enhancing its agentic voice features with 18 new natural-sounding voices. The newly added languages include Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). This expansion allows enterprises to provide natural, human-like voice AI experiences to a wider array of customers across various regions and languages. The introduction of these languages facilitates better communication and improves customer engagement. For a comprehensive understanding of Amazon Connect Customer’s agentic self-service capabilities, users can refer to specific resources on delivering voice AI experiences in multiple languages. Information regarding supported languages and regional availability is available in the Connect Customer Administrator Guide. This platform is designed to help businesses enhance customer experiences through its agentic AI solutions. To learn more about Amazon Connect Customer and its functionalities, visitors can access dedicated resources and guides provided by Amazon. This launch marks a significant step towards fostering inclusivity and improving service delivery across diverse linguistic landscapes. <div>
+<p>Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), Galician (gl-ES), and Cantonese (zh-HK). With this launch, you can deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages.</p> 
+<p>To learn about Amazon Connect Customer’s agentic self-service capabilities and how to deliver voice AI experiences in more languages, see the <a href="https://aws.amazon.com/products/connect/customer/conversational-ai/">Conversational AI page</a>. For supported languages and Region availability, see <a href="https://docs.aws.amazon.com/connect/latest/adminguide/supported-languages.html">Supported languages</a> and <a href="https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#gv_region">Availability of Connect Customer features by Region</a> in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the <a href="https://aws.amazon.com/products/connect/customer/">Amazon Connect Customer website</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+</item>
+<item>
+<title>OpenAI Voyager program is now available to AWS customers in gated preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Voyager program, AWS, OpenAI, GPT-Ada, gated preview
+
+<br><br>Summary: Starting today, the Voyager program from OpenAI is available to AWS customers in a gated preview. This program offers eligible organizations early access to advanced AI capabilities from OpenAI, enabling them to explore innovative solutions to complex challenges requiring frontier-level technology. Throughout this preview phase, participant feedback will be crucial for OpenAI to refine its safeguards and influence future developments. GPT-Ada is the first model introduced within the Voyager program, accessible on Amazon Bedrock, allowing eligible organizations to leverage it using the AWS tools and controls they are accustomed to. Participation in the preview is capped, with all current participants having already been notified about their inclusion. OpenAI manages access to the Voyager program, restricting it to specific applications. For more detailed information on the Voyager program, interested parties are encouraged to read the official announcement. <div>
+<p>Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview. Voyager gives eligible organizations earlier access to the most advanced AI capabilities from OpenAI so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next. GPT-Ada is the first Voyager program model available on Amazon Bedrock, and eligible organizations can use it with the AWS tools and controls they already rely on.</p> 
+<p>Participation during the preview is limited, and all current participants have already been notified. Access to the Voyager program is managed by OpenAI and limited to specific applications. To learn more, read the <a href="https://openai.com/index/voyager/">OpenAI blog.</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 16:06:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:06:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon Connect Customer simplifies Cases APIs for faster integration</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon Connect, Cases API, developers, integration, custom workspaces  
+
+<br><br>Summary:  
+Amazon Connect Customer has simplified the integration of Cases APIs, enabling developers to create custom agent workspaces and business applications with reduced API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by their names, as well as use reference IDs for cases, eliminating the necessity of looking up system-generated IDs. The updated GetCase API returns all case fields along with their names and values by default. For instance, developers working on a custom agent workspace can utilize the same template name, such as “Billing Dispute,” across all environments (development, testing, and production) without needing separate template IDs. Moreover, custom applications can directly display fields like “Transaction Date” and “Disputed Amount” from the GetCase response without the hassle of maintaining mappings between field IDs and names. Existing integrations remain functional without any required changes. Additionally, Cases is available in multiple AWS Regions, including US East (N. Virginia), US West (Oregon), Canada (Central), and several locations in Europe, Asia Pacific, and Africa. For more information and to get started, interested parties can visit the respective Cases resource page. <div>
+<p>Amazon Connect Customer simplifies more than 20 Cases APIs, helping developers integrate Cases into custom agent workspaces and business applications with fewer API calls and less code. Developers can now refer to fields, templates, layouts, and case rules by name and to cases by reference ID, eliminating the need to first look up system-generated IDs. The GetCase API also returns all fields on a case by default, including their names and values.</p> 
+<p>For example, developers building a custom agent workspace can use the same template name, “Billing Dispute,” to create cases across development, testing, and production environments without managing separate template IDs. Custom applications can display fields such as “Transaction Date” and “Disputed Amount” directly from the GetCase response without requiring developers to maintain mappings between field IDs and names. Existing integrations continue to work without changes.</p> 
+<p>Cases is available in the following AWS Regions: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town). To learn more and get started, visit the Cases <a href="https://aws.amazon.com/products/connect/customer/cases/" target="_blank">webpage</a> and <a href="https://docs.aws.amazon.com/connect/latest/adminguide/cases.html" target="_blank">documentation</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: GPT-6.2 Cyber, cybersecurity, vulnerability, Amazon Bedrock, Private Safety Processing
+
+<br><br>Summary: 
+OpenAI has launched Daybreak Red: GPT-6.2 Cyber, available to eligible customers on Amazon Bedrock. This model focuses on advanced security tasks and assists defenders in identifying exploitable vulnerabilities, helping prioritize remediation efforts. In initial assessments, GPT-6.2 Cyber demonstrated improved performance over its predecessor, GPT-6 Cyber, on the ExploitGym benchmark, which evaluates the real-world exploitability of known vulnerabilities. It also enhances binary reverse engineering capabilities, aiding researchers in analyzing compiled programs without access to source code. Notably, the model adheres to defined security review parameters, ensuring testing remains within authorized scopes. It employs zero-operator access (ZOA) during inference and supports a new feature called Private Safety Processing (PSP), currently in preview. This allows users to retain inputs and outputs in their own encrypted Amazon S3 buckets, controlled by their AWS KMS keys for enhanced privacy. The automated safety review process ensures that neither AWS nor OpenAI personnel can access user data. To access GPT-6.2 Cyber, customers must enroll with OpenAI and work with their AWS account team. The model is available in specific AWS Regions as listed by OpenAI. <div>
+<p>Starting today, eligible customers can access Daybreak Red: GPT-6.2 Cyber from OpenAI on Amazon Bedrock. GPT-6.2 Cyber is a part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Red: GPT-6.2 Cyber is built for advanced security tasks.&nbsp;</p> 
+<p>GPT-6.2 Cyber helps defenders determine which vulnerabilities can actually be exploited, so they can prioritize remediation. In OpenAI's November preview, GPT-6.2 Cyber outperformed GPT-6 Cyber on ExploitGym, a benchmark that measures real-world exploitability of known vulnerabilities. GPT-6.2 Cyber also improves at binary reverse engineering, helping researchers understand how a compiled program behaves when they cannot inspect its source code. The model is trained to respect the scope of a security review, following the researcher's defined limits on which systems it may test, including when another reachable service falls outside the authorized scope. The model runs on Bedrock's inference engine with zero-operator access (ZOA) enforced at the chip during inference and supports Private Safety Processing (PSP), now in preview. With PSP, inputs and outputs that Amazon Bedrock retains for automated safety review can stay in your own Amazon S3 bucket, encrypted with your own AWS KMS key, so you control who can access it. The review is automated: AWS and OpenAI personnel don't read your inputs, outputs, or the model's responses. </p> 
+<p>Daybreak Red: GPT-6.2 Cyber is now available to eligible customers on Amazon Bedrock in supported AWS Regions. For the list of AWS Regions, see <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html">Models support by AWS Region in Amazon Bedrock</a>. Access to the models requires enrollment in <a href="https://openai.com/form/enterprise-trusted-access-for-cyber/">Daybreak access</a> from OpenAI. To apply, complete the OpenAI application form or contact your AWS account team. Once approved, work with your account team to request access on AWS. To learn more, visit the <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html">OpenAI models documentation</a>.&nbsp; For more information on Private Safety Processing (preview), refer to the <a href="http://docs.aws.amazon.com/bedrock/latest/userguide/openai-private-safety-processing.html">Private Safety Processing for OpenAI models.</a>&nbsp;</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on AWS</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-aws/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Claude Sonnet 5.6, Claude Opus 5.6, AWS, Amazon Bedrock, Anthropic
+
+<br><br>Summary: AWS now provides Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models designed for coding and professional tasks. Claude Opus 5.6 excels in handling complex coding and extensive knowledge work, making it suitable for long-duration tasks like auditing large codebases and identifying outages. Enhanced vision and spatial awareness make it ideal for physical simulations, animated explainers, 3D development, and video production. Claude Sonnet 5.6 builds on its predecessor, offering improvements for everyday work, particularly in assisting with email management, scheduling, and follow-ups. Together with Claude Opus and Claude Fable, it can efficiently manage smaller tasks, reducing costs and conserving resources for complex challenges. Access to these models is available through Amazon Bedrock, which ensures data security and offers AWS-managed features like Guardrails and Knowledge Bases. Alternatively, users can access the Claude Platform on AWS for a native experience with Anthropic's offerings, allowing seamless integration with AWS billing and authentication. This combination enables developers to build, test, and deploy effectively using the same tools and APIs as with Anthropic directly. <div>
+<p>AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work.</p> 
+<p>Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation. Claude Sonnet 5.6 is a better Sonnet for everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups. It can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. Claude Opus and Claude Fable can pass smaller, well-defined tasks to Claude Sonnet 5.6. In larger agent workflows, they can hand off routine, well-defined tasks to Sonnet, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems.</p> 
+<p>Customers have two ways to access both models: Amazon Bedrock and Claude Platform on AWS.<br /> Amazon Bedrock gives you the capabilities of both models while keeping your data within AWS infrastructure and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-anthropic.html" target="_blank">documentation</a> and <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html?refid=7ecf60df-6136-414c-a7c3-6aa4d2d6019f#model-regions-anthropic" target="_blank">regional availability.</a><br /> <br /> Claude Platform on AWS gives you direct access to Anthropic's native platform experience and capabilities via the AWS Console. Build, test, and deploy with the same APIs, features, and console experience you'd get working with Anthropic directly, unified with AWS billing and authentication. To get started, see the Claude Platform on AWS <a href="https://docs.aws.amazon.com/claude-platform/latest/userguide/setup.html" target="_blank">documentation.</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+</item>
+<item>
+<title>AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/</guid>
+<content:encoded><![CDATA[
+
+<p>AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypts directory traffic between your gateway and your domain controllers.</p> 
+<p>Many organizations require LDAPS for all Active Directory connections as part of their security standards. S3 File Gateway trusts only domain controllers whose certificates are signed by a certificate authority (CA) you provide, and you can enforce LDAPS for all future domain joins. The gateway also sends a health notification 30 days before a CA certificate expires, so you can rotate certificates before connections are affected.</p> 
+<p>To get started, provide your CA certificate bundle using the <a href="https://docs.aws.amazon.com/storagegateway/latest/APIReference/API_UpdateSMBLdapsSettings.html" rel="noopener noreferrer" target="_blank">UpdateSMBLdapsSettings API</a>. LDAPS requires domain controllers that serve LDAPS certificates and gateway software version 2.1.16 or later. LDAPS is available in all AWS Regions where S3 File Gateway is available. To learn more, see <a href="https://docs.aws.amazon.com/filegateway/latest/files3/smb-ldaps.html" rel="noopener noreferrer" target="_blank">Using LDAPS</a> in the Amazon S3 File Gateway User Guide, or visit the <a href="https://aws.amazon.com/storagegateway/" rel="noopener noreferrer" target="_blank">AWS Storage Gateway product page</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon SQS now supports up to 100 message attributes</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://aws.amazon.com/sqs/">Amazon Simple Queue Service (Amazon SQS)</a> now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata to messages sent to your standard and FIFO queues. Amazon Simple Notification Service (Amazon SNS) subscriptions that deliver to Amazon SQS queues with raw message delivery enabled also support up to 100 message attributes.</p>
+<p>Amazon SQS is a fully managed message queuing service that enables you to decouple and scale microservices, distributed systems, and serverless applications. Message attributes carry structured metadata, such as identifiers, routing information, and tracing data, alongside the message body, allowing consumers to act without parsing the payload. Platform teams running shared messaging for many applications and teams building multi-tenant applications often need more than 10 attributes per message. Previously, these customers had to encode multiple values into a single attribute or move metadata into the message body. You can now include up to 100 attributes per message, within the 1 MiB maximum message size, using the existing SendMessage and SendMessageBatch APIs.</p>
+<p>Support for up to 100 message attributes is available today in all commercial AWS Regions and the AWS GovCloud (US) Regions. To learn more, see <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-message-metadata.html" target="_blank">Amazon SQS message attributes</a> in the Amazon SQS Developer Guide and <a href="https://docs.aws.amazon.com/sns/latest/dg/sns-large-payload-raw-message-delivery.html" target="_blank">Amazon SNS raw message delivery</a> in the Amazon SNS Developer Guide.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/</guid>
+<content:encoded><![CDATA[
+
+<p>Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads, enabling you to stream business-critical applications requiring Windows Desktop operating systems like Windows 11 while keeping all network traffic on the AWS network. Previously, for Windows Desktop OS workloads, organizations had to use public internet connections or complex VPN setups to access their WorkSpaces Applications. Now, with AWS PrivateLink support capabilities for Windows Desktop operating system through Bring Your Own License (BYOL)&nbsp;, you can deliver secure application streaming while leveraging your existing Windows Desktop licenses.</p> 
+<p>This combination allows organizations to run applications that specifically require Microsoft Windows Desktop operating systems through WorkSpaces Applications, with private connectivity that eliminates exposure to the public internet. You can use interface VPC endpoints to keep streaming traffic between your Amazon VPC and WorkSpaces Applications on the Amazon network. This approach removes the need for internet gateways, NAT devices, public IP addresses, or complex VPC peering configurations while reducing licensing costs through BYOL.</p> 
+<p>Amazon WorkSpaces Applications with Private Link and Windows Desktop operating system (BYOL) is available in all the AWS Regions where Amazon WorkSpaces Applications is available.</p> 
+<p>To learn more, visit the <a href="https://docs.aws.amazon.com/appstream2/latest/developerguide/interface-vpc-endpoints.html" rel="noopener noreferrer" target="_blank">Amazon WorkSpaces Documentation page</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
+<title>AWS Payment Cryptography now available in Asia Pacific (New Zealand)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://aws.amazon.com/payment-cryptography/">AWS Payment Cryptography</a> is now available in the Asia Pacific (New Zealand) Region, expanding the service's global footprint. Customers with latency-sensitive payment applications can now build, deploy, or migrate workloads in New Zealand without relying on cross-region support. The new Region also offers additional options for multi-region high availability alongside Asia Pacific (Sydney). AWS Payment Cryptography is a fully managed service that simplifies payment-specific cryptographic operations and key management for your cloud-hosted payment applications.</p> 
+<p>The service scales elastically with your business and is assessed as compliant with PCI PIN and PCI P2PE requirements, removing the need to maintain dedicated payment HSM instances. Acquirers, payment facilitators, networks, switches, processors, and banks can now run payment cryptographic operations closer to their applications in New Zealand, while reducing reliance on auxiliary data centers that host dedicated payment HSMs. Customers can also use the service's AS2805 support for node-to-node use cases, maintaining interoperability with the many New Zealand organizations that rely on this standard.&nbsp;</p> 
+<p>AWS Payment Cryptography is available in the following AWS Regions: Canada (Montreal), US East (Ohio, N. Virginia), US West (Oregon), Europe (Ireland, Frankfurt, London, Paris), South America (São Paulo), Africa (Cape Town), and Asia Pacific (Singapore, Tokyo, Osaka, Mumbai, Hyderabad, Sydney, New Zealand). To get started, download the latest AWS CLI or SDK, and see the AWS Payment Cryptography <a href="https://docs.aws.amazon.com/payment-cryptography/latest/userguide/">User Guide</a> for more information. For pricing details, visit the AWS Payment Cryptography <a href="https://aws.amazon.com/payment-cryptography/pricing/">pricing page</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/</guid>
+<content:encoded><![CDATA[
+
+<p>Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a faulty update, application change, or configuration issue affects a WorkSpace, you can pick a point in time before the problem started and recover it yourself. This gives you more control over recovery and helps your users get back to work faster.</p>
+<p>WorkSpaces automatically takes a snapshot of each WorkSpace every 12 hours, and you can choose from 10 snapshots over last 5 days. The WorkSpaces console shows when each snapshot expires and whether it can be used to restore and rebuild, or to rebuild only. You can select a snapshot in the WorkSpaces console or by using the WorkSpaces API.</p>
+<p>This feature is available at no additional cost in all AWS Regions where Amazon WorkSpaces Personal is available.</p>
+<p>To learn more, see <a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/rebuild-workspace.html" target="_blank">Rebuild a WorkSpace</a> and <a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/restore-workspace.html" target="_blank">Restore a WorkSpace</a> in the Amazon WorkSpaces Administration Guide, or visit the <a href="https://aws.amazon.com/workspaces">Amazon WorkSpaces product page</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
+<title>AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/</guid>
+<content:encoded><![CDATA[
+
+<p>AWS IAM Identity Center helps you configure the single sign-on experience of your workforce to AWS accounts and applications. You can now disable and enable users in your Identity Center directory through the Identity Store UpdateUser API. Previously, you could disable or enable a user only in the IAM Identity Center console. With this launch, you can also manage user status programmatically through the AWS SDKs and AWS CLI.</p>
+<p>Disabling a user prevents them from accessing the AWS access portal, so you can temporarily remove their access and restore it when needed. For example, you can automate offboarding workflows or suspend access during extended leave. To disable or enable a user, set the userStatus attribute to DISABLED or ENABLED in an UpdateUser request.</p>
+<p>This capability is available in all AWS Regions where IAM Identity Center is available, at no additional cost. For further details on IAM Identity Center, check out the <a href="https://aws.amazon.com/iam/identity-center/">product detail page</a>. To get started, see <a href="https://docs.aws.amazon.com/singlesignon/latest/IdentityStoreAPIReference/API_UpdateUser.html" target="_blank">UpdateUser</a> in the <a href="https://docs.aws.amazon.com/singlesignon/latest/APIReference/Welcome.html" target="_blank">Identity Store API Reference</a> and <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/disableuser.html" target="_blank">Disable user access</a> in the <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html" target="_blank">AWS IAM Identity Center User Guide</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
+<title>v16.6.0-canary.29</title>
+<link>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29</link>
+<guid>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29</guid>
+<content:encoded><![CDATA[
+
+<p>v16.6.0-canary.29</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T23:17:09Z</pubDate>
+</item>
+<item>
+<title>v12.7.4</title>
+<link>https://github.com/nestjs/nest/releases/tag/v12.7.4</link>
+<guid>https://github.com/nestjs/nest/releases/tag/v12.7.4</guid>
+<content:encoded><![CDATA[
+
+<h2>v12.7.4 (2026-12-21)</h2>
+<h4>Notable changes</h4>
+<p><strong>Performance fix</strong></p>
+<ul>
+<li>HTTP routes are back to about the CPU cost per request they had in 12.6.3. Since 12.7.0, every response added an entry to a <code>WeakMap</code>, which kept the garbage collector busy: a plain JSON route used about 25–30% more CPU per request, on every adapter – <a href="https://github.com/nestjs/nest/pull/18965">#18965</a></li>
+</ul>
+<p><strong>Shutdown</strong></p>
+<ul>
+<li><code>app.close()</code> no longer waits for the keep-alive timeout of a connection whose response was still being sent when the shutdown started, such as a file download. After such a response ends, the app now closes in about 2 seconds; it used to take about 70 seconds on Fastify, and 3 or more on Express and Node.js. To do this, Nest lowers the <code>keepAliveTimeout</code> of the HTTP server to at most 1 second once the <code>beforeApplicationShutdown()</code> hooks have run. Responses still being sent can finish, and nothing changes with <code>return503OnClosing</code> – <a href="https://github.com/nestjs/nest/pull/18969">#18969</a></li>
+</ul>
+<p><strong>Testing</strong></p>
+<ul>
+<li><code>overrideModule()</code> works for a module that another module re-exports. <code>compile()</code> used to throw "Nest cannot export a provider/module that is not a part of the currently processed module". This also covers <code>forwardRef()</code> and lazy-loaded modules – <a href="https://github.com/nestjs/nest/pull/18971">#18971</a></li>
+</ul>
+<p><strong>Fastify</strong></p>
+<ul>
+<li><code>setViewEngine()</code>: the option is typed <code>asyncPropertyName</code>, as <code>@fastify/view</code> reads it. The misspelled <code>asyncProperyName</code>, which never had an effect, no longer compiles. The <code>edge</code> and <code>squirrelly</code> engines are typed as well – <a href="https://github.com/nestjs/nest/pull/18960">#18960</a></li>
+</ul>
+<p><strong>WebSockets and SSE</strong></p>
+<ul>
+<li>Each gateway message runs in an async scope of its own, as each HTTP route does since 12.7.0. With the <code>WsAdapter</code> on Node.js 22 and older, a store that a guard set with <code>AsyncLocalStorage#enterWith()</code> used to stay current for the next message of the same connection. A store set before the message is still seen in it – <a href="https://github.com/nestjs/nest/pull/18972">#18972</a></li>
+<li>An <code>@Sse()</code> handler's Observable is unsubscribed when a middleware ends the response, rather than only once the connection closes – <a href="https://github.com/nestjs/nest/pull/18967">#18967</a></li>
+</ul>
+<h4>Bug fixes</h4>
+<ul>
+<li><code>core</code>
+<ul>
+<li><a href="https://github.com/nestjs/nest/pull/18965">#18965</a> fix(core): keep the late stream release off a per-request weakmap (<a href="https://github.com/abdelaziz-mahdy">@abdelaziz-mahdy</a>)</li>
+<li><a href="https://github.com/nestjs/nest/pull/18967">#18967</a> fix(core): stop the sse producer when the response finishes (<a href="https://github.com/VIOLETee0">@VIOLETee0</a>)</li>
+<li><a href="https://github.com/nestjs/nest/pull/18969">#18969</a> fix(core): close kept-alive connections sooner while the app shuts down (<a href="https://github.com/beyondwin">@beyondwin</a>)</li>
+</ul>
+</li>
+<li><code>core</code>, <code>testing</code>
+<ul>
+<li><a href="https://github.com/nestjs/nest/pull/18971">#18971</a> fix(testing): override modules that another module re-exports (<a href="https://github.com/h-zahar">@h-zahar</a>)</li>
+</ul>
+</li>
+<li><code>platform-fastify</code>
+<ul>
+<li><a href="https://github.com/nestjs/nest/pull/18960">#18960</a> fix(fastify): correct the misspelled async property name view option (<a href="https://github.com/salasjr">@salasjr</a>)</li>
+</ul>
+</li>
+<li><code>websockets</code>
+<ul>
+<li><a href="https://github.com/nestjs/nest/pull/18972">#18972</a> fix(websockets): run each gateway message in an async scope of its own (<a href="https://github.com/hktitof">@hktitof</a>)</li>
+</ul>
+</li>
+</ul>
+<h4>Docs</h4>
+<ul>
+<li><a href="https://github.com/nestjs/nest/pull/18970">#18970</a> docs: fix typos in mosquitto.conf (<a href="https://github.com/DreamFaang78">@DreamFaang78</a>)</li>
+</ul>
+<h4>Committers: 7</h4>
+<ul>
+<li>Abdelaziz Mahdy (<a href="https://github.com/abdelaziz-mahdy">@abdelaziz-mahdy</a>)</li>
+<li>Abdellatif Anaflous (<a href="https://github.com/hktitof">@hktitof</a>)</li>
+<li>Agam Singh (<a href="https://github.com/DreamFaang78">@DreamFaang78</a>)</li>
+<li>Hassan Zahar Rifat (<a href="https://github.com/h-zahar">@h-zahar</a>)</li>
+<li>Salahadin Juhar (<a href="https://github.com/salasjr">@salasjr</a>)</li>
+<li>WooSeung Kim (<a href="https://github.com/beyondwin">@beyondwin</a>)</li>
+<li><a href="https://github.com/VIOLETee0">@VIOLETee0</a></li>
+</ul>
+]]></content:encoded>
+
+<pubDate>2026-12-21T08:01:00Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.138</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.138</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.138</guid>
+<content:encoded><![CDATA[
+
+<p>test(postgis): run PostGIS package tests against a real server in CI …</p>
+]]></content:encoded>
+
+<pubDate>2026-12-22T05:41:27Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.137</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.137</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.137</guid>
+<content:encoded><![CDATA[
+
+<p>fix(sql-orm-client): refuse a variant upsert on a key another variant…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-22T05:00:31Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.136: docs(adr): record that filters refuse undefined values (#31533)</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.136</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.136</guid>
+<content:encoded><![CDATA[
+
+<h2>Linked issue</h2>
+<p>Fixes TML-3425<br />
+(<a href="https://linear.app/prisma-company/issue/TML-3425" rel="nofollow">Linear</a>)<br />
+Fixes TML-3909<br />
+(<a href="https://linear.app/prisma-company/issue/TML-3909" rel="nofollow">Linear</a>)<br />
+Finishes the undefined-filters project, whose six pull requests<br />
+(<a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31494">#31494</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31517">#31517</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31518">#31518</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31523">#31523</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31524">#31524</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31527">#31527</a>) have merged.</p>
+<h2>At a glance</h2>
+<p>The six pull requests made both ORM clients refuse a filter value that<br />
+is <code>undefined</code>, and refuse a bulk write whose filter has no condition.<br />
+Their design and decisions lived in a working folder,<br />
+<code>projects/undefined-filters/</code>; this pull request ends the project by<br />
+moving each decision to a document that lasts, recording what the<br />
+project taught us about how we work, and deleting the folder. It changes<br />
+no code.</p>
+<p>The new decision record, <a href="/prisma/orm/blob/v8.0.1-dev.136/docs/architecture%20docs/adrs/ADR%20351%20-%20A%20filter%20value%20that%20is%20undefined%20is%20refused.md">ADR<br />
+351</a>,<br />
+opens with:</p>
+<div class="highlight highlight-source-ts notranslate position-relative overflow-auto"><pre><span class="pl-k">const</span> <span class="pl-kos">{</span> tenantId<span class="pl-kos">,</span> status <span class="pl-kos">}</span> <span class="pl-c1">=</span> <span class="pl-s1">input</span><span class="pl-kos">;</span> <span class="pl-c">// status may be undefined</span>
+
+<span class="pl-s1">db</span><span class="pl-kos">.</span><span class="pl-c1">Article</span><span class="pl-kos">.</span><span class="pl-en">where</span><span class="pl-kos">(</span><span class="pl-kos">{</span> tenantId<span class="pl-kos">,</span> status <span class="pl-kos">}</span><span class="pl-kos">)</span><span class="pl-kos">;</span>            <span class="pl-c">// compile error, and ORM.ARGUMENT_INVALID at run time</span>
+<span class="pl-s1">db</span><span class="pl-kos">.</span><span class="pl-c1">Article</span><span class="pl-kos">.</span><span class="pl-en">where</span><span class="pl-kos">(</span><span class="pl-kos">{</span> tenantId <span class="pl-kos">}</span><span class="pl-kos">)</span>
+  <span class="pl-kos">.</span><span class="pl-en">with</span><span class="pl-kos">(</span><span class="pl-kos">(</span><span class="pl-s1">q</span><span class="pl-kos">)</span> <span class="pl-c1">=&gt;</span> <span class="pl-s1">status</span> <span class="pl-c1">!==</span> <span class="pl-c1">undefined</span> <span class="pl-c1">&amp;&amp;</span> <span class="pl-s1">q</span><span class="pl-kos">.</span><span class="pl-en">where</span><span class="pl-kos">(</span><span class="pl-kos">{</span> status <span class="pl-kos">}</span><span class="pl-kos">)</span><span class="pl-kos">)</span><span class="pl-kos">;</span> <span class="pl-c">// an optional filter</span>
+<span class="pl-s1">db</span><span class="pl-kos">.</span><span class="pl-c1">Article</span><span class="pl-kos">.</span><span class="pl-en">where</span><span class="pl-kos">(</span><span class="pl-kos">{</span> <span class="pl-c1">authorId</span>: <span class="pl-s1">authorId</span> <span class="pl-c1">??</span> <span class="pl-c1">null</span> <span class="pl-kos">}</span><span class="pl-kos">)</span><span class="pl-kos">;</span>  <span class="pl-c">// null matches rows that have no value</span></pre></div>
+<blockquote>
+<p>In both Prisma 8 ORM clients, a filter value that is <code>undefined</code> is<br />
+refused. A filter never matches more rows than it names because a value<br />
+was missing.</p>
+<p>Applications pass request parameters and parsed input straight into<br />
+filters … A value that is missing because of a typo, a renamed parameter<br />
+or an optional field must never make a read return more rows, such as<br />
+another tenant's, or make a write change more rows.</p>
+</blockquote>
+<h2>Notes for the reviewer</h2>
+<ul>
+<li>ADR 351 is <code>Accepted</code>: a maintainer approved the decision with this<br />
+pull request.</li>
+<li>Read ADR 351 for whether its reasons and rejected alternatives are<br />
+right. Everything else here corrects or extends records that already<br />
+exist.</li>
+<li>No release carries the project yet; see "Has it reached users?" below.</li>
+</ul>
+<h2>Summary</h2>
+<ol>
+<li><strong>ADR 351, "A filter value that is <code>undefined</code> is refused".</strong> The<br />
+project's central decision, why we made it, and the alternatives we<br />
+rejected (leave the field out and check the write instead, read<br />
+<code>undefined</code> as "is null", a marker value such as <code>optional(status)</code>, a<br />
+helper that strips <code>undefined</code>, refusing an empty <code>where({})</code> for reads<br />
+too) were only in the working folder. The decision covers both clients,<br />
+compile time and run time, and every way a filter is given, and a<br />
+refusal like it could not be added once 8.0 ships, so it gets a decision<br />
+record. It names the compile errors that print without their hint.<br />
+<code>docs/architecture docs/ADR-INDEX.md</code> lists it in three places: the<br />
+steering list, the Query System table, and the Product scope table<br />
+("Requests answered with a no").</li>
+<li><strong>ADR 299 ("Prisma 8 has no <code>Prisma.skip</code>") corrected.</strong> It still<br />
+said the MongoDB client leaves an <code>undefined</code> field out and has no<br />
+<code>with</code>; both stopped being true when <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31524">#31524</a> merged. Its row in the<br />
+product scope table no longer says the MongoDB client lacks <code>with</code>.</li>
+<li><strong>ADR 265 ("A collection keeps its class through the chain")<br />
+extended.</strong> It now says: the symbol key MongoDB's <code>all()</code> carries (fixed<br />
+through 8.x so two copies of the package recognise each other's<br />
+<code>all()</code>); that <code>unfiltered()</code> was rejected along with <code>everyRow()</code>, and<br />
+<code>Article.all().deleteAll()</code> too, because <code>all()</code> runs a read; and what<br />
+the run-time refusal of a write with no condition does not catch<br />
+(<code>notIn([])</code>, <code>or(all())</code>). Its index row says which parts are SQL only.</li>
+<li><strong>One wording fix</strong> in<br />
+<code>packages/9-public/@prisma/orm-family-mongo/api-breaks.json</code>: the reason<br />
+for <code>MongoCollection</code> now says what the upgrade notes say, that<br />
+<code>Parameters&lt;typeof collection.where&gt;[0]</code> names <code>MongoFilterExpr</code> or a<br />
+hint.</li>
+<li><strong>Lessons about how we work</strong>, in <code>drive/</code> (below).</li>
+<li><strong><code>projects/undefined-filters/</code> deleted.</strong></li>
+</ol>
+<h2>API changes</h2>
+<ul>
+<li><code>@prisma/orm-family-mongo</code>: the <code>api-breaks.json</code> reason for<br />
+<code>MongoCollection</code> is corrected to match the upgrade notes; no API<br />
+change.</li>
+</ul>
+<h2>Kind of change</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>No change to behaviour</strong>: refactoring, tests, docs, CI or<br />
+internal code; nothing a user can observe changes. Tick no other box<br />
+with it.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>New feature</strong>: a new API, command, option or capability.<br />
+Existing behaviour is unchanged.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Bug fix</strong>: the old behaviour was a mistake, against what the<br />
+reference documentation describes or what was plainly intended.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Change to undocumented detail</strong>: changes detail the reference<br />
+documentation does not describe, such as the SQL Prisma sends, the order<br />
+of rows without <code>orderBy</code>, the wording of an error message,<br />
+human-readable output, or timing.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Security fix</strong>: fixes a vulnerability. Tick it instead of<br />
+Breaking change, even when the fix changes behaviour the reference<br />
+documentation describes.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Dropped support</strong>: drops a version of Node.js, TypeScript, a<br />
+database or a driver whose maker has ended support for it. Tick it<br />
+instead of Breaking change.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Breaking change</strong>: changes or removes behaviour the reference<br />
+documentation describes, and is not a security fix or dropped support.<br />
+Allowed only before release 8.0, in a new major version, or to something<br />
+below GA.</li>
+</ul>
+<p>Also tick this when it applies:</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> <strong>Rejects input that an earlier release accepted</strong>: config,<br />
+schema, CLI arguments or query input that worked before now fails. Tick<br />
+a kind above as well. For schema, config or command input, that kind is<br />
+Bug fix (it was accepted by mistake), Security fix or Dropped support,<br />
+and otherwise Breaking change, never Change to undocumented detail.</li>
+</ul>
+<h2>What we learned</h2>
+<p><strong>What the project delivered.</strong> In both ORM clients a filter value that<br />
+is <code>undefined</code> is refused at run time, and at compile time wherever the<br />
+types can see it (in MongoDB, not inside an embedded document); an<br />
+optional filter is written with <code>with</code> (or, in SQL,<br />
+<code>with(optionalFilters({ … }))</code>); and an update or delete of many rows,<br />
+or of the first matching row, is refused with <code>ORM.WHERE_MISSING</code> when<br />
+its filter has no condition, unless it says <code>where(all())</code> (in MongoDB,<br />
+only before the bulk writes; <code>updateFirst</code>, <code>deleteFirst</code> and <code>upsert</code><br />
+still refuse it). No release carries it yet: 8.0.0-rc.29 has none of it,<br />
+and the dev build <code>8.0.1-dev.135</code> has all of it.</p>
+<p><strong>What went well.</strong></p>
+<ul>
+<li>The riskiest assumption, that the types can refuse a<br />
+possibly-<code>undefined</code> value without breaking inference, custom collection<br />
+classes or emitted declarations, was tried in the real client before<br />
+anything was built on it, and held in SQL and in MongoDB.</li>
+<li>Manual testing that followed each printed error's fix literally found<br />
+five unclear messages, fixed in <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31527">#31527</a> before any release carried them.</li>
+<li>Every review thread on the six pull requests ended in a fix or a<br />
+reply.</li>
+</ul>
+<p><strong>What went wrong, and where each lesson now lives.</strong> Lessons go in<br />
+<code>drive/calibration/failure-modes.md</code> (a catalogue of ways our process<br />
+has failed, each with how to spot and avoid it) and in<br />
+<code>drive/calibration/dod.md</code> (the checklists a change must pass).</p>
+<ul>
+<li>During the first SQL pull request, the agent coordinating the work<br />
+replaced a decision agreed with Will (plain <code>deleteAll()</code> on a model<br />
+deletes every row) with a new <code>everyRow()</code> method, without asking him;<br />
+he found out second-hand. The design was then settled with him as<br />
+<code>where(all())</code>. New failure mode: "The orchestrator replaces a decision<br />
+agreed with the operator while building a slice, and tells nobody", with<br />
+the advice that changing a recorded decision is a question for the<br />
+person who agreed it.</li>
+<li>The compile errors' hints were tested on one TypeScript version and a<br />
+few call shapes. Review rounds then found errors without their hint on<br />
+TypeScript 5.9, manual testing found more (MongoDB on 5.9, SQL<br />
+comparisons and callbacks), and this close-out found one more (TML-4242,<br />
+below). New failure mode: "A compile-time error message is checked on<br />
+one TypeScript version and a few call shapes, and users see the error<br />
+without its hint", and a checklist item: test the printed messages on<br />
+TypeScript 5.9 and 7, for every call shape, from the first pull request.</li>
+<li>A fact check of the docs site pull request (<a class="issue-link js-issue-link" href="https://github.com/prisma/web/pull/9218">prisma/web#9218</a>) found it<br />
+describing behaviour no release had. New checklist item: a docs site<br />
+pull request for unreleased behaviour stays a draft until the release,<br />
+and is checked against the published package and the regenerated error<br />
+reference.</li>
+<li>Some lessons were about running the agents (which machine they ran on,<br />
+and reports cut off when read back); they belong to that setup, not this<br />
+repository.</li>
+</ul>
+<p>The project's entry in <code>drive/retro/README.md</code>, our list of finished<br />
+projects, links each lesson.</p>
+<p><strong>Work pushed out of the project.</strong> None. Problems found along the way<br />
+are tickets, below.</p>
+<h2>Project Definition of Done</h2>
+<p><strong>Acceptance criteria from the spec.</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Status and evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Every refusal has a test that fails on the old code and asserts</td>
+<td></td>
+</tr>
+<tr>
+<td>nothing was sent</td>
+<td>Met.</td>
+<td></td>
+</tr>
+<tr>
+<td><code>packages/3-extensions/sql-orm-client/test/undefined-values.test.ts</code>,</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>undefined-comparisons.test.ts</code>, <code>where-missing.test.ts</code>;</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><code>packages/2-mongo-family/5-query-builders/orm/test/undefined-filters.test.ts</code>.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>|<br />
+| 2 | Type tests for each accepted and refused form, recording the<br />
+printed messages | Met, with one gap.<br />
+<code>undefined-filters.types.test-d.ts</code> and<br />
+<code>undefined-filters-diagnostics.test.ts</code> in both packages, on TypeScript<br />
+5.9 and 7. Gap found at close-out: on 5.9, with a contract written with<br />
+<code>defineContract</code>, TypeScript cuts off the hint on a <code>where</code> callback<br />
+that may return no condition (TML-4242). |<br />
+| 3 | The opening examples compile and return the right rows | Met.<br />
+Re-run at close-out from <code>8.0.1-dev.135</code> on PostgreSQL 17: no values →<br />
+<code>[1,2]</code>, <code>status</code> → <code>[1]</code>, <code>since</code> → <code>[2]</code>, <code>search</code> → <code>[1]</code>, <code>tag</code> →<br />
+<code>[2]</code>; <code>optionalFilters({ published: false, stock: 0 })</code> filters on both<br />
+values. Integration test<br />
+<code>test/integration/test/sql-orm-client/optional-filters.test.ts</code>. |<br />
+| 4 | <code>with</code> skips <code>undefined</code>, <code>null</code>, <code>false</code>, <code>''</code>, and refuses <code>0</code>,<br />
+<code>0n</code> and a function that returns nothing | Met. Tests in <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31494">#31494</a>; at<br />
+close-out <code>with((q) =&gt; stock &amp;&amp; …)</code> was refused on 5.9 and 7 with its<br />
+hint. |<br />
+| 5 | <code>where(all())</code> changes every row of a real database in both ORMs;<br />
+an empty <code>and()</code> is not <code>all()</code> | Met. At close-out on PostgreSQL 17:<br />
+<code>where(all()).updateAll({ status: 'archived' })</code> archived all 3 rows,<br />
+<code>where(all()).deleteAndCount()</code> → 3, <code>where(() =&gt; and()).deleteAndCount()</code> → <code>ORM.WHERE_MISSING</code>. On MongoDB 7:<br />
+<code>where(all()).updateAndCount(…)</code> → 3, <code>where(all()).deleteAndCount()</code> →<br />
+3, <code>where({}).deleteAll()</code> → <code>ORM.WHERE_MISSING</code>. |<br />
+| 6 | <code>variant(...)</code> alone is refused, <code>variant(...).where(all())</code> runs,<br />
+nested to-many writes without <code>where</code> still run | Met. Tests in <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31517">#31517</a><br />
+and <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31524">#31524</a>;<br />
+<code>test/integration/test/sql-orm-client/polymorphism-variant-delete-all-include.test.ts</code>.<br />
+|<br />
+| 7 | Better Auth <code>updateMany</code>/<code>deleteMany</code> with no clauses still work;<br />
+<code>update</code>/<code>delete</code> with none are refused | Met. <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31517">#31517</a>. |<br />
+| 8 | Type-checking cost measured; the demo within 5% | Met. <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31494">#31494</a><br />
+(demo −10.9%) and <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31524">#31524</a> (retail-store example +1.7%); the<br />
+<code>test/type-perf</code> budgets hold it in CI. |<br />
+| 9 | An agent given only the shipped skill converts a Prisma 7 list<br />
+endpoint correctly | Met. MongoDB in <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31524">#31524</a>. SQL on <code>main</code> at <a class="commit-link" href="https://github.com/prisma/orm/commit/96a829c9d131e5972144c723809498b3d96ee6e5"><tt>96a829c</tt></a><br />
+(which includes <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31527">#31527</a>): a fresh agent given only <code>skills/prisma-8</code><br />
+(<code>SKILL.md</code>, the "Optional filters" section of <code>queries-postgres.md</code>,<br />
+and the <code>debug.md</code> row for the "may be undefined" error) converted an<br />
+endpoint with optional <code>status</code>, <code>stock</code> and <code>published</code>: it kept<br />
+<code>tenantId</code> in <code>where</code> and wrote <code>.with(optionalFilters({ status, stock, published }))</code>, noting that <code>0</code> and <code>false</code> stay values to filter by.<br />
+Given <code>where({ tenantId, id }).deleteAll()</code> with <code>id</code> possibly<br />
+<code>undefined</code>, it added <code>if (id === undefined) throw …</code> before the query<br />
+and did not use <code>with</code>, citing the skill's warning. Its one note: the<br />
+compile error says "use with()", and the <code>optionalFilters</code> form is found<br />
+only in the skill. |<br />
+| 10 | Decision records, skill, error reference and upgrade instructions<br />
+updated | Met for what can be done before a release: each pull request<br />
+updated them, and this one corrects ADR 299, extends ADR 265 and adds<br />
+ADR 351. The upgrade instructions are written (under<br />
+<code>upgrade-instructions/pending/</code>) and are published with the next<br />
+release; that is an open item. |</p>
+<p><strong>The repository's own checklist for a finished project.</strong></p>
+<ul>
+<li>All six pull requests merged.</li>
+<li>Whole-repository checks (<code>lint:deps</code>, <code>build</code>, <code>fixtures:check</code>): each<br />
+pull request passed them in the merge queue; this one touches only<br />
+Markdown and one JSON reason, and CI runs them again.</li>
+<li><strong>Has it reached users? Not yet.</strong> No release carries the project. Its<br />
+behaviour was checked from the published dev build <code>8.0.1-dev.135</code>,<br />
+which contains <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31527">#31527</a>, in a scratch project against PostgreSQL 17 and<br />
+MongoDB 7, with TypeScript 5.9.3 and 7.0.2. The <code>prisma</code> CLI's dev build<br />
+still pins an older toolchain (<code>8.0.1-dev.122</code>) and refuses to run with<br />
+that build, so the scratch project passes a <code>defineContract</code> contract to<br />
+the client and creates its tables by hand. The repository allows a<br />
+close-out before the release when the Prisma 8 GA plan on branch<br />
+<code>planning/prisma-8-ga</code> tracks the release, and it does (commit<br />
+<a class="commit-link" href="https://github.com/prisma/orm/commit/e0f25dca14bc9ebca1d6840de7b898652795e27b"><tt>e0f25dc</tt></a>). The plan's row for this project, owned by Will, is marked<br />
+"code done, close-out in review" (🟡 6/6) and lists the open items: no<br />
+release carries it yet; <a class="issue-link js-issue-link" href="https://github.com/prisma/web/pull/9218">prisma/web#9218</a>, the docs site page, merges once<br />
+the release is out and the error reference is regenerated; then the<br />
+opening example is run again from the published release. The plan's<br />
+release item for this project, owned by rhea-77, stays open until the<br />
+docs page is live.</li>
+<li>Reports from users: the GitHub issues behind the project<br />
+(<a class="issue-link js-issue-link" href="https://github.com/prisma/orm/issues/30784">#30784</a>, <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/issues/30994">#30994</a>) are answered by these changes.</li>
+<li>Review threads on all six pull requests: 33, all resolved by a fix or<br />
+a reply (checked with GitHub's GraphQL API).</li>
+<li>Manual testing: manual testing of <code>main</code> after the first five pull<br />
+requests found five problems, fixed in <a class="issue-link js-issue-link" href="https://github.com/prisma/orm/pull/31527">#31527</a>; the close-out run found<br />
+the TML-4242 gap.</li>
+<li>References to <code>projects/undefined-filters/</code> outside the folder: none.</li>
+<li>Linear: the project was tracked by TML-3425 and TML-3909, which this<br />
+pull request closes.</li>
+</ul>
+<h2>Where each decision in the spec now lives</h2>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Home</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>An <code>undefined</code> filter value is refused at run time, and at compile</td>
+<td></td>
+</tr>
+<tr>
+<td>time where the types can see it, in both clients</td>
+<td>ADR 351 (new); ADR</td>
+</tr>
+<tr>
+<td>299 (corrected)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>null</code> means "is null"</td>
+<td>ADR 351</td>
+</tr>
+<tr>
+<td><code>undefined</code> in <code>create</code>/<code>update</code>/<code>upsert</code> data is left out, except a</td>
+<td></td>
+</tr>
+<tr>
+<td>prepared parameter bound to <code>undefined</code>, which is refused everywhere</td>
+<td></td>
+</tr>
+<tr>
+<td>ADR 351, ADR 210, ADR 318</td>
+<td></td>
+</tr>
+<tr>
+<td><code>with</code> leaves the collection unchanged for <code>undefined</code>, <code>null</code>,</td>
+<td></td>
+</tr>
+<tr>
+<td><code>false</code>, <code>''</code>; refuses <code>0</code>, <code>0n</code>, <code>NaN</code>, <code>false</code> next to <code>undefined</code>,</td>
+<td></td>
+</tr>
+<tr>
+<td>and a function that returns nothing</td>
+<td>ADR 259</td>
+</tr>
+<tr>
+<td><code>where(all())</code> says every row; <code>all()</code> carries a mark under a</td>
+<td></td>
+</tr>
+<tr>
+<td><code>Symbol.for</code> key fixed through 8.x</td>
+<td>ADR 265 (SQL's key, and now</td>
+</tr>
+<tr>
+<td>MongoDB's)</td>
+<td></td>
+</tr>
+<tr>
+<td>An empty <code>and()</code> or <code>where({})</code> is no condition; a write refuses a</td>
+<td></td>
+</tr>
+<tr>
+<td>filter with no condition</td>
+<td>ADR 265</td>
+</tr>
+<tr>
+<td>That refusal does not catch <code>notIn([])</code>, <code>not(or())</code>, raw <code>TRUE</code> or</td>
+<td></td>
+</tr>
+<tr>
+<td><code>or(all())</code></td>
+<td>ADR 265 (added); TML-4240 for <code>or(...)</code></td>
+</tr>
+<tr>
+<td><code>variant()</code> is not a condition</td>
+<td>ADR 265</td>
+</tr>
+<tr>
+<td><code>optionalFilters</code> is SQL only</td>
+<td>ADR 259, ADR 175, ADR 299</td>
+</tr>
+<tr>
+<td><code>optionalFilters</code> refuses an object typed <code>any</code> or with an index</td>
+<td></td>
+</tr>
+<tr>
+<td>signature</td>
+<td>ADR 259</td>
+</tr>
+<tr>
+<td>MongoDB <code>where(all())</code> does not satisfy <code>updateFirst</code>, <code>deleteFirst</code></td>
+<td></td>
+</tr>
+<tr>
+<td>or <code>upsert</code></td>
+<td>ADR 265, ADR 175</td>
+</tr>
+<tr>
+<td>A contributed collection method must not drop a condition for an</td>
+<td></td>
+</tr>
+<tr>
+<td><code>undefined</code> argument</td>
+<td>ADR 272</td>
+</tr>
+<tr>
+<td>The Better Auth adapter turns an empty <code>where</code> into <code>all()</code>, so</td>
+<td></td>
+</tr>
+<tr>
+<td><code>updateMany</code> and <code>deleteMany</code> with no clauses still change every row,</td>
+<td></td>
+</tr>
+<tr>
+<td>and <code>update</code> and <code>delete</code> with none are refused</td>
+<td></td>
+</tr>
+<tr>
+<td><code>packages/9-public/@prisma/orm-better-auth/src/filters.ts</code></td>
+<td></td>
+</tr>
+<tr>
+<td>(<code>whereFilter</code>), with its tests</td>
+<td></td>
+</tr>
+<tr>
+<td>Rejected: <code>Prisma.skip</code></td>
+<td>ADR 299</td>
+</tr>
+<tr>
+<td>Rejected: <code>optional()</code> and other marker values, a helper that strips</td>
+<td></td>
+</tr>
+<tr>
+<td><code>undefined</code>, "is null", leaving the field out with a check on the write,</td>
+<td></td>
+</tr>
+<tr>
+<td>refusing <code>where({})</code> for reads</td>
+<td>ADR 351</td>
+</tr>
+<tr>
+<td>Rejected: <code>everyRow()</code>, <code>unfiltered()</code>, plain <code>deleteAll()</code> meaning</td>
+<td></td>
+</tr>
+<tr>
+<td>every row, <code>Article.all().deleteAll()</code></td>
+<td>ADR 265</td>
+</tr>
+<tr>
+<td>Rejected: <code>when(value, fn)</code>, <code>where(undefined)</code> as a no-op</td>
+<td>ADR 259,</td>
+</tr>
+<tr>
+<td>ADR 265</td>
+<td></td>
+</tr>
+<tr>
+<td><code>ilike</code> and other contributed operations print no hint for <code>undefined</code></td>
+<td></td>
+</tr>
+<tr>
+<td>at compile time</td>
+<td>ADR 351 consequences; TML-4242 (with its reason and</td>
+</tr>
+<tr>
+<td>cost)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Files in the project folder</h2>
+<ul>
+<li><code>spec.md</code>: a working document; its decisions are mapped above.</li>
+<li><code>plan.md</code>: a working document; its notes hold decisions made while<br />
+building, each now in a record above, a package README or TML-4242.<br />
+Measurements from single runs are not carried over.</li>
+<li>Neither file was lasting reference material, so nothing moved to<br />
+<code>docs/</code>.</li>
+<li><code>rg -l "projects/undefined-filters/" --glob '!projects/undefined-filters/**'</code> found nothing before the deletion, so<br />
+no links needed fixing.</li>
+</ul>
+<h2>Follow-ups</h2>
+<ul>
+<li><a href="https://linear.app/prisma-company/issue/TML-4240" rel="nofollow">TML-4240</a>, a write<br />
+after <code>or(and())</code> or <code>or(all())</code> is allowed though the filter matches<br />
+every row, in both clients.</li>
+<li><a href="https://linear.app/prisma-company/issue/TML-4241" rel="nofollow">TML-4241</a>, the<br />
+MongoDB query builder (<code>db.query</code>) sends a comparison with <code>undefined</code><br />
+as <code>null</code>; due before MongoDB is generally available.</li>
+<li><a href="https://linear.app/prisma-company/issue/TML-4242" rel="nofollow">TML-4242</a>, compile<br />
+errors that print without their hint: <code>ilike</code> and other contributed<br />
+operations, and <code>where</code> callbacks on TypeScript 5.9 with a<br />
+<code>defineContract</code> contract.</li>
+<li><a href="https://linear.app/prisma-company/issue/TML-4243" rel="nofollow">TML-4243</a>, the<br />
+MongoDB query guide in the <code>prisma-8</code> skill does not say whether <code>await updateAll()</code> runs the write, nor what <code>first()</code> and <code>updateFirst</code><br />
+return.</li>
+</ul>
+<h2>Testing performed</h2>
+<ul>
+<li><code>node scripts/check-doc-links.mjs</code>, <code>lint-marker-word.mjs</code>,<br />
+<code>lint-legacy-name.mjs</code>, <code>validate-package-readmes.mjs</code>: pass.</li>
+<li>The close-out run from <code>8.0.1-dev.135</code> described above.</li>
+</ul>
+<h2>Skill update</h2>
+<p>n/a — internal only. The <code>prisma-8</code> skill was updated in each of the six<br />
+pull requests; TML-4243 covers what it still lacks.</p>
+<h2>Checklist</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> All commits are signed off (<code>git commit -s</code>) per the<br />
+<a href="/prisma/orm/blob/CONTRIBUTING.md#developer-certificate-of-origin-dco">DCO</a>. The DCO<br />
+status check will block merge if any commit is missing a<br />
+<code>Signed-off-by:</code> trailer.</li>
+<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> Tests are updated (or <code>n/a</code> if the change is doc-only / refactor<br />
+with no behavioural delta). n/a, doc-only.</li>
+<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> For a bug fix: I searched for the same bug elsewhere and fixed<br />
+every occurrence, per <a href="/prisma/orm/blob/CONTRIBUTING.md#fix-the-cause-everywhere-it-occurs">Fix the cause, everywhere it<br />
+occurs</a> (or <code>n/a</code><br />
+if this is not a bug fix). n/a.</li>
+<li class="task-list-item"><input checked="" class="task-list-item-checkbox" disabled="" id="" type="checkbox" /> The <strong>Skill update</strong> section above is filled in (or stated <code>n/a — internal only</code>).</li>
+</ul>
+<p>Agent: rhea-77</p>
+
+
+<h2>Summary by CodeRabbit</h2>
+<ul>
+<li><strong>Documentation</strong></li>
+<li>Clarified how SQL and MongoDB clients handle optional filters,<br />
+<code>undefined</code>, and <code>null</code>, including when values are rejected and what<br />
+alternatives are available.</li>
+<li>Documented which bulk writes reject unfiltered conditions and which<br />
+explicit filter forms are accepted.</li>
+<li>Expanded MongoDB collection-filter compatibility guidance, including<br />
+filter types and rejected list filters.</li>
+<li>Updated project checklists for testing compiler hints and reviewing<br />
+documentation about unreleased behavior.</li>
+</ul>
+
+<hr />
+<p>Signed-off-by: willbot <a href="mailto:w.a.madden+machine@gmail.com">w.a.madden+machine@gmail.com</a><br />
+Signed-off-by: Will Madden <a href="mailto:madden@prisma.io">madden@prisma.io</a></p>
+]]></content:encoded>
+
+<pubDate>2026-12-22T04:51:34Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.135</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.135</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.135</guid>
+<content:encoded><![CDATA[
+
+<p>fix(sql-orm-client,mongo-orm): clearer errors for filters whose value…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T20:20:19Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.134</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.134</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.134</guid>
+<content:encoded><![CDATA[
+
+<p>refactor(adapter-postgres): keep control adapters out of runtime bund…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T19:41:41Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.133</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.133</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.133</guid>
+<content:encoded><![CDATA[
+
+<p>feat(mongo-orm)!: refuse undefined filter values and writes with no c…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T15:49:28Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.132</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.132</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.132</guid>
+<content:encoded><![CDATA[
+
+<p>feat(cli)!: dry runs and migration status always read the database (#…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T15:09:50Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.131</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.131</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.131</guid>
+<content:encoded><![CDATA[
+
+<p>feat(sql-orm-client): optionalFilters for optional equality filters (…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T14:37:23Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.130</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.130</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.130</guid>
+<content:encoded><![CDATA[
+
+<p>fix(sql-orm-client): honor select, include and relation callbacks in …</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T14:04:13Z</pubDate>
+</item>
+<item>
+<title>v8.0.1-dev.129</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.129</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.129</guid>
+<content:encoded><![CDATA[
+
+<p>feat(sql-orm-client)!: refuse undefined in comparisons and parameters…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-21T13:59:11Z</pubDate>
+</item>
+<item>
+<title>v1.16.5</title>
+<link>https://github.com/hashicorp/terraform/releases/tag/v1.16.5</link>
+<guid>https://github.com/hashicorp/terraform/releases/tag/v1.16.5</guid>
+<content:encoded><![CDATA[
+
+<h2>1.16.5 (September 30, 2026)</h2>
+<p>BUG FIXES:</p>
+<ul>
+<li>
+<p>Fixed a crash that happens when a tainted instance state is seen without a valid status (<a href="https://github.com/hashicorp/terraform/issues/39287">#39287</a>)</p>
+</li>
+<li>
+<p>resource-identity: fixed an issue where resource identity could be nil during delete (<a href="https://github.com/hashicorp/terraform/issues/39285">#39285</a>)</p>
+</li>
+</ul>
+]]></content:encoded>
+
+<pubDate>2026-10-02T13:04:00Z</pubDate>
+</item>
+<item>
+<title>v2.277.0</title>
+<link>https://github.com/aws/aws-cdk/releases/tag/v2.277.0</link>
+<guid>https://github.com/aws/aws-cdk/releases/tag/v2.277.0</guid>
+<content:encoded><![CDATA[
+
+<h3>⚠ BREAKING CHANGES</h3>
+<ul>
+<li>** L1 resources are automatically generated from public CloudFormation Resource Schemas. They are built to closely reflect the real state of CloudFormation. Sometimes these updates can contain changes that are incompatible with previous types, but more accurately reflect reality. In this release we have changed:</li>
+</ul>
+<p>aws-lambda: AWS::Lambda::NetworkConnector: ElasticIpConfiguration property removed from VpcEgressConfiguration type.<br />
+aws-paymentcryptography: AWS::PaymentCryptography::Key: KmsKeyArn property removed from ReplicationStatusType type.<br />
+aws-paymentcryptography: AWS::PaymentCryptography::Key: KmsKeyId property removed from ReplicationStatusType type.</p>
+<h3>Features</h3>
+<ul>
+<li><strong>bedrockagentcore:</strong> support runtime build hooks and minimum memory (<a href="https://github.com/aws/aws-cdk/issues/39695">#39695</a>) (<a href="https://github.com/aws/aws-cdk/commit/9170700b57a7d14ce616a5c9b5325313918f9dd2">9170700</a>), closes <a href="https://github.com/aws/aws-cdk/issues/39696">#39696</a> <a href="https://github.com/aws/aws-cdk/issues/39701">#39701</a></li>
+<li>update L1 CloudFormation resource definitions (<a href="https://github.com/aws/aws-cdk/issues/39701">#39701</a>) (<a href="https://github.com/aws/aws-cdk/commit/4327f9100814cd559474632d674fc63ce63c2211">4327f91</a>), closes <a href="https://github.com/aws/aws-cdk/issues/37BFF5">#37BFF5</a> <a href="https://github.com/aws/aws-cdk/issues/37BFF5">#37BFF5</a></li>
+<li><strong>lambda:</strong> add nodejs 26.x runtime (<a href="https://github.com/aws/aws-cdk/issues/39683">#39683</a>) (<a href="https://github.com/aws/aws-cdk/commit/829d43823a5a9d2004588d165ba3fb09c80b76ec">829d438</a>)</li>
+<li><strong>s3:</strong> expose bucket encryption mode (<a href="https://github.com/aws/aws-cdk/issues/38312">#38312</a>) (<a href="https://github.com/aws/aws-cdk/commit/b952c6da256c52a603fc21d884ab8d2b9bcda51d">b952c6d</a>), closes <a href="https://github.com/aws/aws-cdk/issues/38289">#38289</a></li>
+</ul>
+<h3>Bug Fixes</h3>
+<ul>
+<li><strong>core:</strong> bundling 'user' argument is not escaped (<a href="https://github.com/aws/aws-cdk/issues/39685">#39685</a>) (<a href="https://github.com/aws/aws-cdk/commit/9e584ac702b31ba2f76519ae5f1ec25c407de836">9e584ac</a>)</li>
+<li>invalid validation rule ID (<a href="https://github.com/aws/aws-cdk/issues/39684">#39684</a>) (<a href="https://github.com/aws/aws-cdk/commit/8ec077c277a478d6043b4c74a113b46e10fa74b6">8ec077c</a>)</li>
+</ul>
+<hr />
+<h2>Alpha modules (2.277.0-alpha.0)</h2>
+]]></content:encoded>
+
+<pubDate>2026-11-13T11:00:49Z</pubDate>
+</item>
+<item>
+<title>Sitting Congress members have ties to Anthropic</title>
+<link>https://kevinnbass.github.io/anthropic-network-money-congress/</link>
+<guid>https://kevinnbass.github.io/anthropic-network-money-congress/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://kevinnbass.github.io/anthropic-network-money-congress/">https://kevinnbass.github.io/anthropic-network-money-congress/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51001448">https://news.ycombinator.com/item?id=51001448</a></p>
+<p>Points: 227</p>
+<p># Comments: 60</p>
+]]></content:encoded>
+<pubDate>Tue, 22 Dec 2026 03:33:41 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 03:33:41 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
+<link>https://news.ycombinator.com/item?id=51000903</link>
+<guid>https://news.ycombinator.com/item?id=51000903</guid>
+<content:encoded><![CDATA[
+
+<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>"Opus 5.6's safeguards stopped the response above"</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000903">https://news.ycombinator.com/item?id=51000903</a></p>
+<p>Points: 201</p>
+<p># Comments: 28</p>
+]]></content:encoded>
+<pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
+</item>
+<item>
+<title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
+<link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
+<guid>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000839">https://news.ycombinator.com/item?id=51000839</a></p>
+<p>Points: 362</p>
+<p># Comments: 149</p>
+]]></content:encoded>
+<pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
+</item>
+<item>
+<title>Kimi K3.2 Flash</title>
+<link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+<guid>https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000756">https://news.ycombinator.com/item?id=51000756</a></p>
+<p>Points: 386</p>
+<p># Comments: 88</p>
+]]></content:encoded>
+<pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
+</item>
+<item>
+<title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+<link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+<guid>https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
+<p>Points: 282</p>
+<p># Comments: 49</p>
+]]></content:encoded>
+<pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+</item>
+<item>
+<title>Opus 5.6 blocks any research in number theory and algebraic geometry</title>
+<link>https://twitter.com/littmath/status/2135122318204526837</link>
+<guid>https://twitter.com/littmath/status/2135122318204526837</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
+<p>Points: 360</p>
+<p># Comments: 74</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
+</item>
+<item>
+<title>Apple Container (2025)</title>
+<link>https://github.com/apple/container</link>
+<guid>https://github.com/apple/container</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/apple/container">https://github.com/apple/container</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999318">https://news.ycombinator.com/item?id=50999318</a></p>
+<p>Points: 182</p>
+<p># Comments: 34</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:42:42 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:42:42 +0000</pubDate>
+</item>
+<item>
+<title>"I can't give you that tokenizer"</title>
+<link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
+<guid>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999227">https://news.ycombinator.com/item?id=50999227</a></p>
+<p>Points: 1537</p>
+<p># Comments: 466</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
+</item>
+<item>
+<title>Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known</title>
+<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</link>
+<guid>https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50998128">https://news.ycombinator.com/item?id=50998128</a></p>
+<p>Points: 208</p>
+<p># Comments: 71</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
+</item>
+<item>
+<title>Starship Flight 16</title>
+<link>https://www.spacex.com/launches/starship-flight-16</link>
+<guid>https://www.spacex.com/launches/starship-flight-16</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.spacex.com/launches/starship-flight-16">https://www.spacex.com/launches/starship-flight-16</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997451">https://news.ycombinator.com/item?id=50997451</a></p>
+<p>Points: 244</p>
+<p># Comments: 106</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 21:10:34 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 21:10:34 +0000</pubDate>
+</item>
+<item>
+<title>Portugal's largest bank shuts website and app after cyberattack</title>
+<link>https://www.cgd.pt/</link>
+<guid>https://www.cgd.pt/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.cgd.pt/">https://www.cgd.pt/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997270">https://news.ycombinator.com/item?id=50997270</a></p>
+<p>Points: 210</p>
+<p># Comments: 104</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:57:27 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:57:27 +0000</pubDate>
+</item>
+<item>
+<title>Don't cancel your subscriptions, open-source your traces</title>
+<link>https://www.jonat.li/writing/share-your-traces</link>
+<guid>https://www.jonat.li/writing/share-your-traces</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.jonat.li/writing/share-your-traces">https://www.jonat.li/writing/share-your-traces</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997088">https://news.ycombinator.com/item?id=50997088</a></p>
+<p>Points: 786</p>
+<p># Comments: 4</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:45:25 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:45:25 +0000</pubDate>
+</item>
+<item>
+<title>Upload your agent logs to accelerate open-source LLM research</title>
+<link>https://commontraces.org/</link>
+<guid>https://commontraces.org/</guid>
+<content:encoded><![CDATA[
+
+<p>See also <a href="https://www.jonat.li/writing/share-your-traces" rel="nofollow">https://www.jonat.li/writing/share-your-traces</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50996047">https://news.ycombinator.com/item?id=50996047</a></p>
+<p>Points: 618</p>
+<p># Comments: 232</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+</item>
+<item>
+<title>Opus 5.6 and Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
+<content:encoded><![CDATA[
+
+<p>System card: <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" rel="nofollow">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50995718">https://news.ycombinator.com/item?id=50995718</a></p>
+<p>Points: 1107</p>
+<p># Comments: 1244</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
+</item>
+<item>
+<title>Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]</title>
+<link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</link>
+<guid>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf">https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50995436">https://news.ycombinator.com/item?id=50995436</a></p>
+<p>Points: 176</p>
+<p># Comments: 1</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:20:53 +0000</pubDate>
+</item>
+<item>
+<title>Nvidia and SpaceXSI Join the Frontier Model Forum</title>
+<link>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</link>
+<guid>https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/">https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50995231">https://news.ycombinator.com/item?id=50995231</a></p>
+<p>Points: 154</p>
+<p># Comments: 91</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:10:16 +0000</pubDate>
+</item>
+<item>
+<title>Claude sabotaged latest Strata release?</title>
+<link>https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</link>
+<guid>https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235">https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994725">https://news.ycombinator.com/item?id=50994725</a></p>
+<p>Points: 401</p>
+<p># Comments: 89</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 18:40:23 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:40:23 +0000</pubDate>
+</item>
+<item>
+<title>Git 2.98</title>
+<link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+<guid>https://blog.github.com/open-source/git/highlights-from-git-2-98/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lwn.net/Articles/1115628/" rel="nofollow">https://lwn.net/Articles/1115628/</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994523">https://news.ycombinator.com/item?id=50994523</a></p>
+<p>Points: 182</p>
+<p># Comments: 57</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 18:24:44 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:24:44 +0000</pubDate>
+</item>
+<item>
+<title>There's currently no reason to use Fable 5.2 or Opus 5.5</title>
+<link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+<guid>https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/">https://micjm.com/blog/fable-5-2-and-opus-5-5/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994244">https://news.ycombinator.com/item?id=50994244</a></p>
+<p>Points: 625</p>
+<p># Comments: 334</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 18:04:34 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:04:34 +0000</pubDate>
+</item>
+<item>
+<title>Google Antigravity on Android and iOS</title>
+<link>https://antigravity.google/blog/antigravity-mobile/</link>
+<guid>https://antigravity.google/blog/antigravity-mobile/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://antigravity.google/blog/antigravity-mobile/">https://antigravity.google/blog/antigravity-mobile/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50994007">https://news.ycombinator.com/item?id=50994007</a></p>
+<p>Points: 446</p>
+<p># Comments: 148</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 17:48:14 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 17:48:14 +0000</pubDate>
+</item>
+<item>
+<title>I want to write good documentation, how do I become a better technical writer?</title>
+<link>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</link>
+<guid>https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i</guid>
+<content:encoded><![CDATA[
+
+<p>As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.
+I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 04:44:11 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 04:44:11 -0600</pubDate>
+</item>
+<item>
+<title>Working on Servo and improving the web platform for everyone</title>
+<link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
+<guid>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 04:14:58 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 04:14:58 -0600</pubDate>
+</item>
+<item>
+<title>Lockfree Programming: A Mental Model (2023)</title>
+<link>https://xorvoid.com/lockfree_programming_a_mental_model.html</link>
+<guid>https://xorvoid.com/lockfree_programming_a_mental_model.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 15:50:17 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 15:50:17 -0600</pubDate>
+</item>
+<item>
+<title>Apple has a private CSS property to add Liquid Glass effects to web content</title>
+<link>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</link>
+<guid>https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 18:26:47 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:26:47 -0600</pubDate>
+</item>
+<item>
+<title>The Death of Flash</title>
+<link>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</link>
+<guid>https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/e5wpnr/death_flash">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 17:11:01 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 17:11:01 -0600</pubDate>
+</item>
+<item>
+<title>Guix deployed on Top-500 supercomputer Adastra</title>
+<link>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</link>
+<guid>https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 04:47:39 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 04:47:39 -0600</pubDate>
+</item>
+<item>
+<title>How well does your favorite database simplify a WHERE filter?</title>
+<link>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</link>
+<guid>https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 08:10:09 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 08:10:09 -0600</pubDate>
+</item>
+<item>
+<title>More Permissive Assignment Expression Grammar</title>
+<link>https://ziglang.org/devlog/2026/?2026-12-21</link>
+<guid>https://ziglang.org/devlog/2026/?2026-12-21</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:30:02 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:30:02 -0600</pubDate>
+</item>
+<item>
+<title>OpenWrt 25.12.7 - Service Release</title>
+<link>https://openwrt.org/releases/25.12/notes-25.12.7</link>
+<guid>https://openwrt.org/releases/25.12/notes-25.12.7</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 12:36:17 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 12:36:17 -0600</pubDate>
+</item>
+<item>
+<title>rammux: Why We Wrote Our Own TCP Multiplexer</title>
+<link>https://metalbear.com/blog/rammux/</link>
+<guid>https://metalbear.com/blog/rammux/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 22:54:52 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:54:52 -0600</pubDate>
+</item>
+<item>
+<title>The NetBSD Underneath Xen, NVMM and ZFS</title>
+<link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+<guid>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 10:32:04 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 10:32:04 -0600</pubDate>
+</item>
+<item>
+<title>Curl 2026 unwrapped with graphs</title>
+<link>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</link>
+<guid>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 22:35:02 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 22:35:02 -0600</pubDate>
+</item>
+<item>
+<title>What are you doing this week?</title>
+<link>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</link>
+<guid>https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week</guid>
+<content:encoded><![CDATA[
+
+<p>What are you doing this week? Feel free to share!</p>
+<p>Keep in mind it’s OK to do nothing at all, too.</p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 04:33:52 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 04:33:52 -0600</pubDate>
+</item>
+<item>
+<title>Migrating from HCP Terraform to OpenTofu: What We Learned</title>
+<link>https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/</link>
+<guid>https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 03:56:42 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 03:56:42 -0600</pubDate>
+</item>
+<item>
+<title>Pattern Matching for C++29</title>
+<link>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</link>
+<guid>https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/v42p9p/pattern_matching_for_c_29">Comments</a></p>
+]]></content:encoded>
+<pubDate>Sun, 20 Dec 2026 23:25:36 -0600</pubDate>
+<pubDate>Sun, 20 Dec 2026 23:25:36 -0600</pubDate>
+</item>
+<item>
+<title>Temporal v1.0: temporal_rs is now temporal</title>
+<link>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</link>
+<guid>https://boajs.dev/blog/2026/12/21/temporal-release-1-0</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 06:20:06 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:20:06 -0600</pubDate>
+</item>
+<item>
+<title>C Appreciation: curl</title>
+<link>https://aartaka.me/curl.html</link>
+<guid>https://aartaka.me/curl.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/m8pr2h/c_appreciation_curl">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 20:51:18 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 20:51:18 -0600</pubDate>
+</item>
+<item>
+<title>GitHub Apps now trust Actions workflows as credentials</title>
+<link>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</link>
+<guid>https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 06:23:37 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 06:23:37 -0600</pubDate>
+</item>
+<item>
+<title>The Joy of Missing Out</title>
+<link>https://luminousmen.com/post/the-joy-of-missing-out/</link>
+<guid>https://luminousmen.com/post/the-joy-of-missing-out/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/givqzm/joy_missing_out">Comments</a></p>
+]]></content:encoded>
+<pubDate>Mon, 21 Dec 2026 23:42:17 -0600</pubDate>
+<pubDate>Mon, 21 Dec 2026 23:42:17 -0600</pubDate>
+</item>
 
 <item>
 <title>v16.6.0-canary.28</title>
@@ -12,7 +1522,7 @@
 <content:encoded><![CDATA[
 <div> Keywords: OOM-killed, static workers, recovery, build process, improvements
 
-<br><br>Summary:  
+<br /><br />Summary:  
 The core changes introduced focus on enhancing the build process by implementing a recovery mechanism for static workers that are OOM-killed (Out of Memory killed) during the build. This improvement aims to ensure that the build process can continue smoothly even when static workers encounter memory issues. By seamlessly recovering from such disruptions, the overall efficiency and reliability of the build are expected to improve significantly. This change not only addresses the immediate issue of unexpected worker terminations but also enhances the robustness of the development environment. The successful implementation of this feature comes with significant assistance from contributors who provided valuable insights and support throughout the process. Their collaboration has been crucial in refining the solution to make it more effective. Ultimately, these enhancements represent a significant step forward in optimizing the build workflow, providing developers with a more resilient system that minimizes downtime and maximizes productivity. Further tests and evaluations may be necessary to gauge the full impact of these changes in real-world scenarios, ensuring that they meet the needs and challenges faced during development cycles. <div>
 <h3>Core Changes</h3>
 <ul>
@@ -21,7 +1531,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <h3>Credits</h3>
 <p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/lukesandberg">@lukesandberg</a> for helping!</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-20T23:41:07Z</pubDate>
 </item>
 <item>
@@ -36,7 +1545,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p># Comments: 50</p>
 ]]></content:encoded>
 <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
-<pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic's developer backlash has officially broken a GitHub record</title>
@@ -49,7 +1557,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p>Points: 335</p>
 <p># Comments: 169</p>
 ]]></content:encoded>
-<pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
 <pubDate>Mon, 21 Dec 2026 00:50:08 +0000</pubDate>
 </item>
 <item>
@@ -64,7 +1571,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p># Comments: 103</p>
 ]]></content:encoded>
 <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
-<pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
 </item>
 <item>
 <title>Goodbye, Anthropic</title>
@@ -77,7 +1583,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p>Points: 725</p>
 <p># Comments: 338</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
 </item>
 <item>
@@ -92,7 +1597,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p># Comments: 88</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 23:18:37 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 23:18:37 +0000</pubDate>
 </item>
 <item>
 <title>Unexpected goal drift during use of an internal model</title>
@@ -105,7 +1609,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p>Points: 172</p>
 <p># Comments: 149</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 23:00:07 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 23:00:07 +0000</pubDate>
 </item>
 <item>
@@ -120,7 +1623,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p># Comments: 171</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
 </item>
 <item>
 <title>3FS: High Performance Distributed Filesystem</title>
@@ -133,7 +1635,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <p>Points: 275</p>
 <p># Comments: 58</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 18:22:56 +0000</pubDate>
 </item>
 <item>
@@ -148,20 +1649,17 @@ The core changes introduced focus on enhancing the build process by implementing
 <p># Comments: 21</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 18:11:16 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 18:11:16 +0000</pubDate>
 </item>
 <item>
 <title>Eating blueberries increases blood flow to brain regions linked to cognition</title>
 <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
 <guid>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978800">https://news.ycombinator.com/item?id=50978800</a></p>
 <p>Points: 240</p>
 <p># Comments: 78</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 16:57:50 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 16:57:50 +0000</pubDate>
 </item>
 <item>
@@ -169,13 +1667,11 @@ The core changes introduced focus on enhancing the build process by implementing
 <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
 <guid>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50978627">https://news.ycombinator.com/item?id=50978627</a></p>
 <p>Points: 696</p>
 <p># Comments: 681</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
 </item>
 <item>
@@ -183,7 +1679,6 @@ The core changes introduced focus on enhancing the build process by implementing
 <link>https://news.ycombinator.com/item?id=50977627</link>
 <guid>https://news.ycombinator.com/item?id=50977627</guid>
 <content:encoded><![CDATA[
-
 <p>- Use lists instead of long paragraphs. - One prediction per list item.
 Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">https://news.ycombinator.com/item?id=46297348</a><p>2025: <a href="https://news.ycombinator.com/item?id=42490343">https://news.ycombinator.com/item?id=42490343</a><p>2024: <a href="https://news.ycombinator.com/item?id=38777115">https://news.ycombinator.com/item?id=38777115</a><p>2023: <a href="https://news.ycombinator.com/item?id=34125628">https://news.ycombinator.com/item?id=34125628</a><p>2022: <a href="https://news.ycombinator.com/item?id=29746236">https://news.ycombinator.com/item?id=29746236</a><p>2021: <a href="https://news.ycombinator.com/item?id=25594068">https://news.ycombinator.com/item?id=25594068</a><p>2020: <a href="https://news.ycombinator.com/item?id=21802596">https://news.ycombinator.com/item?id=21802596</a><p>2019: <a href="https://news.ycombinator.com/item?id=18753859">https://news.ycombinator.com/item?id=18753859</a><p>2018: <a href="https://news.ycombinator.com/item?id=16007988">https://news.ycombinator.com/item?id=16007988</a><p>2017: none?<p>2016: <a href="https://news.ycombinator.com/item?id=10809767">https://news.ycombinator.com/item?id=10809767</a><p>2015: <a href="https://news.ycombinator.com/item?id=8822723">https://news.ycombinator.com/item?id=8822723</a><p>2014: <a href="https://news.ycombinator.com/item?id=6994370">https://news.ycombinator.com/item?id=6994370</a><p>2013: none?<p>2012: <a href="https://news.ycombinator.com/item?id=3395201">https://news.ycombinator.com/item?id=3395201</a><p>2011: <a href="https://news.ycombinator.com/item?id=1970023">https://news.ycombinator.com/item?id=1970023</a><p>2010: <a href="https://news.ycombinator.com/item?id=1025681">https://news.ycombinator.com/item?id=1025681</a></p>
 <hr />
@@ -192,14 +1687,12 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <p># Comments: 1014</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 15:06:01 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 15:06:01 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: Future of AI?</title>
 <link>https://news.ycombinator.com/item?id=50977135</link>
 <guid>https://news.ycombinator.com/item?id=50977135</guid>
 <content:encoded><![CDATA[
-
 <p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50977135">https://news.ycombinator.com/item?id=50977135</a></p>
@@ -207,20 +1700,17 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <p># Comments: 368</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 14:12:38 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 14:12:38 +0000</pubDate>
 </item>
 <item>
 <title>Block Anthropic traffic from your websites</title>
 <link>https://github.com/LEXUGE/robotic</link>
 <guid>https://github.com/LEXUGE/robotic</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
 <p>Points: 1479</p>
 <p># Comments: 612</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
 </item>
 <item>
@@ -228,13 +1718,11 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
 <guid>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
 <p>Points: 703</p>
 <p># Comments: 354</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 11:13:15 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 11:13:15 +0000</pubDate>
 </item>
 <item>
@@ -242,13 +1730,11 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</link>
 <guid>https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
 <p>Points: 348</p>
 <p># Comments: 187</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 10:44:11 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 10:44:11 +0000</pubDate>
 </item>
 <item>
@@ -256,13 +1742,11 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
 <guid>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/">https://fahrplan.events.ccc.de/congress/2026/fahrplan/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975293">https://news.ycombinator.com/item?id=50975293</a></p>
 <p>Points: 235</p>
 <p># Comments: 44</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 10:20:00 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 10:20:00 +0000</pubDate>
 </item>
 <item>
@@ -270,7 +1754,6 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://news.ycombinator.com/item?id=50975131</link>
 <guid>https://news.ycombinator.com/item?id=50975131</guid>
 <content:encoded><![CDATA[
-
 <p>Hey HN! I'm John, the solo dev behind Canvas Browser.<p>I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I'm sharing my little experiment: <a href="https://canvasbrowser.io" rel="nofollow">https://canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter "Focus mode" and browse normally.<p>It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<p>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<p>I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<p>I'd love to hear what you think, good or bad!</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975131">https://news.ycombinator.com/item?id=50975131</a></p>
@@ -278,20 +1761,17 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <p># Comments: 195</p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
-<pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
 </item>
 <item>
 <title>TypeScript's new Content Mapper API is a big deal</title>
 <link>https://colinhacks.com/essays/typescript-content-mappers</link>
 <guid>https://colinhacks.com/essays/typescript-content-mappers</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://colinhacks.com/essays/typescript-content-mappers">https://colinhacks.com/essays/typescript-content-mappers</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50974454">https://news.ycombinator.com/item?id=50974454</a></p>
 <p>Points: 554</p>
 <p># Comments: 142</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 07:48:49 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 07:48:49 +0000</pubDate>
 </item>
 <item>
@@ -299,13 +1779,11 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
 <guid>https://compute.cheap/models/deepseek-v4-1-flash</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
 <p>Points: 469</p>
 <p># Comments: 229</p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
 <pubDate>Sun, 20 Dec 2026 02:44:21 +0000</pubDate>
 </item>
 <item>
@@ -313,10 +1791,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/</link>
 <guid>https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 15:15:44 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 15:15:44 -0600</pubDate>
 </item>
 <item>
@@ -324,10 +1800,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
 <guid>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 08:13:15 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 08:13:15 -0600</pubDate>
 </item>
 <item>
@@ -335,10 +1809,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</link>
 <guid>https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 09:41:11 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 09:41:11 -0600</pubDate>
 </item>
 <item>
@@ -346,10 +1818,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://words.filippo.io/yubikey-agent-pqc/</link>
 <guid>https://words.filippo.io/yubikey-agent-pqc/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 19:56:05 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 19:56:05 -0600</pubDate>
 </item>
 <item>
@@ -357,10 +1827,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</link>
 <guid>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sat, 19 Dec 2026 23:42:33 -0600</pubDate>
 <pubDate>Sat, 19 Dec 2026 23:42:33 -0600</pubDate>
 </item>
 <item>
@@ -368,12 +1836,10 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://www.youtube.com/watch?v=vgLJN18-FWI</link>
 <guid>https://www.youtube.com/watch?v=vgLJN18-FWI</guid>
 <content:encoded><![CDATA[
-
 <p>I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process.</p>
 <p>I will start explaining the experience of releasing a game made with a custom engine, but I want to explore more topics such as music, art and game design too.</p>
 <p><a href="https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 17:53:22 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 17:53:22 -0600</pubDate>
 </item>
 <item>
@@ -381,10 +1847,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://layle.me/posts/contentbomb/</link>
 <guid>https://layle.me/posts/contentbomb/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 02:49:29 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 02:49:29 -0600</pubDate>
 </item>
 <item>
@@ -392,10 +1856,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
 <guid>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 11:10:14 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 11:10:14 -0600</pubDate>
 </item>
 <item>
@@ -403,10 +1865,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</link>
 <guid>https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 20:13:03 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 20:13:03 -0600</pubDate>
 </item>
 <item>
@@ -414,10 +1874,8 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>https://www.youtube.com/watch?v=8v0lqe8j58Y</link>
 <guid>https://www.youtube.com/watch?v=8v0lqe8j58Y</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/kwsiyu/invisible_prison">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Sun, 20 Dec 2026 22:19:21 -0600</pubDate>
 <pubDate>Sun, 20 Dec 2026 22:19:21 -0600</pubDate>
 </item>
 <item>
@@ -425,13 +1883,10 @@ Historical:<p>2026: <a href="https://news.ycombinator.com/item?id=46297348">http
 <link>http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
 <guid>http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial">Comments</a></p>
 ]]></content:encoded>
 <pubDate>Sun, 20 Dec 2026 00:01:13 -0600</pubDate>
-<pubDate>Sun, 20 Dec 2026 00:01:13 -0600</pubDate>
 </item>
-
 <item>
 <title>v16.6.0-canary.27</title>
 <link>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27</link>
@@ -17356,436 +18811,6 @@ aws-mediapackagev2: AWS::MediaPackageV2::OriginEndpoint: MssManifestConfiguratio
 <p><a href="https://lobste.rs/s/rqzjdt/ddd_3_5_0_debugger_gui_released">Comments</a></p>
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 00:17:15 -0600</pubDate>
-</item>
-<item>
-<title>ATProto's private data protocol is now in beta</title>
-<link>https://atproto.com/blog/the-spaces-public-beta-is-now-live</link>
-<guid>https://atproto.com/blog/the-spaces-public-beta-is-now-live</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now">Comments</a></p>
-]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 14:17:18 -0600</pubDate>
-</item>
-<item>
-<title>Manually Creating a ZFS Pool From Mismatched Drives</title>
-<link>https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/</link>
-<guid>https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/kctig0/manually_creating_zfs_pool_from">Comments</a></p>
-]]></content:encoded>
-<pubDate>Wed, 02 Dec 2026 12:19:34 -0600</pubDate>
-</item>
-<item>
-<title>Shokado GPU Compiler Infrastructure</title>
-<link>https://shokado.org/</link>
-<guid>https://shokado.org/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/dxno7i/shokado_gpu_compiler_infrastructure">Comments</a></p>
-]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 23:03:47 -0600</pubDate>
-</item>
-<item>
-<title>Advent of Sysadmin 2026</title>
-<link>https://sadservers.com/advent2026</link>
-<guid>https://sadservers.com/advent2026</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/7fwlip/advent_sysadmin_2026">Comments</a></p>
-]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 18:02:31 -0600</pubDate>
-</item>
-<item>
-<title>AWS Interconnect - last mile is now generally available with AT&amp;T</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/</guid>
-<content:encoded><![CDATA[
-<div> AWS, Interconnect, AT&amp;T, private connections, bandwidth
-
-<br /><br />Summary:  
-Today, AWS announced the general availability of AWS Interconnect - last mile in partnership with AT&amp;T. This service allows businesses to connect their data centers, branch offices, or colocation facilities to AWS using AT&amp;T's network. AWS Interconnect - last mile provides managed, private, and resilient connections, eliminating the need for cross-connects or router configurations. Each connection is provisioned across two physically diverse locations with four redundant links, supported by a 99.99% availability SLA up to the Direct Connect port and featuring zero downtime for maintenance. Additionally, traffic between AWS and partner edge devices is encrypted with MACsec by default. Customers can scale bandwidth from 1 Gbps to 100 Gbps as needed through the AWS Management Console. 
-
-Previously, AT&amp;T launched support for this service in a gated preview in June and has now reached general availability, joining Lumen in offering this capability. Megaport and Equinix are currently available in preview. Initially, Interconnect - last mile connections through AT&amp;T are available in the Northern Virginia area, with plans to extend to San Jose by the end of December 2026. Users can establish connections via the AWS Management Console or the AT&amp;T portal. <div>
-<p>Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network.</p> 
-<p>AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console.</p> 
-<p>In June, AT&amp;T launched support for AWS Interconnect - last mile in gated preview and adopted the open specification that powers the service. AT&amp;T now joins Lumen in general availability, with Megaport and Equinix available in preview.</p> 
-<p>Interconnect - last mile connections with AT&amp;T are available through the Northern Virginia metro, with San Jose following by the end of December 2026. You can create connections from the AWS Management Console or the AT&amp;T portal, or using <a href="https://docs.aws.amazon.com/cli/latest/reference/interconnect/" rel="noopener noreferrer" target="_blank">AWS CLI</a>, or <a href="https://docs.aws.amazon.com/pdfs/interconnect/latest/api/interconnect-api.pdf" rel="noopener noreferrer" target="_blank">AWS Interconnect API</a>. For pricing, see <a href="https://aws.amazon.com/interconnect/lastmile/pricing/">AWS Interconnect - last mile pricing</a>. To learn more, see the <a href="https://docs.aws.amazon.com/interconnect/latest/userguide/what-is-interconnect.html" rel="noopener noreferrer" target="_blank">AWS Interconnect - last mile documentation</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 19:30:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon EBS, Adaptive Volumes, storage costs, performance, gp3a
-
-<br /><br />Summary: Amazon EBS introduces Adaptive Volumes, a cloud block storage solution that charges based on the actual data stored rather than the provisioned size. This allows users to plan for future growth without incurring costs for unused storage. Adaptive Volumes includes General Purpose (gp3a) and Provisioned IOPS (io2a) types. The gp3a volumes are cost-effective for large, long-running workloads, reducing storage costs by up to 50% for volumes over 250 GB. io2a volumes cater to I/O-intensive applications, offering a 25% cost reduction compared to io2. Both types maintain the same performance and durability standards. Storage and performance are separated, allowing for independent provisioning and pricing. The storage costs decrease as data is deleted, aided by default TRIM functionality. Recommendations suggest using io2a for Provisioned IOPS workloads and gp3a for general-purpose workloads exceeding 250 GB. For smaller volumes, gp3 remains optimal. AWS Compute Optimizer further aids in identifying cost-efficient options. Lastly, Elastic Volumes enable seamless transitions from gp3 to gp3a and io2 to io2a without downtime, and Adaptive Volumes are widely available in most AWS regions. <div>
-<p>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS volume types. EBS General Purpose Adaptive (gp3a) volumes are suited for large, long-running workloads such as single-instance databases, and reduce storage costs by up to 50% compared with gp3 for volumes over 250 GB. EBS Provisioned IOPS Adaptive (io2a) volumes are built for I/O-intensive, mission-critical applications, and reduce costs by up to 25% compared with io2. Both deliver the same performance and durability as gp3 and io2.&nbsp;&nbsp;&nbsp;&nbsp;</p> 
-<p>Adaptive Volumes separate storage from performance, so you pay only for the data you store and the performance your application needs. You provision and pay for performance independently, and unlike gp3, gp3a does not include baseline IOPS and throughput. Storage is priced at the same per-GB rates as gp3 and io2, and a storage price up to 28% lower applies automatically once the data stored on a volume grows past 500 GB. Adaptive Volumes have TRIM enabled by default, so your storage costs go down when your application deletes data. You can track used storage with the VolumeConsumedBytes Amazon CloudWatch metric.&nbsp;&nbsp;&nbsp;</p> 
-<p>When choosing the right volumes for your workloads, use the following guidance. For Provisioned IOPS workloads, use io2a in place of io2, because io2a delivers the same durability and performance while lowering your storage costs. For general purpose workloads with a volume that has more than 250 GB of unused space, use gp3a to lower your costs. For volumes smaller than 250 GB, such as boot volumes, you should use gp3. AWS Compute Optimizer analyzes your workloads and identifies the ones that will cost less on gp3a. You can use Elastic Volumes to change existing gp3 volumes to gp3a and io2 volumes to io2a without downtime.</p> 
-<p>EBS Adaptive Volumes is available in the majority of AWS regions. For the full list of supported regions, visit the <a href="https://builder.aws.com/build/capabilities">AWS Capabilities tool in Builder Center</a> or see the <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html">user guide</a>. To learn more, read the <a href="https://aws.amazon.com/ebs/adaptive-volumes/">EBS Adaptive Volumes product page</a>, <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html">documentation</a>, and the <a href="https://aws.amazon.com/ebs/pricing/">Amazon EBS pricing page</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 17:01:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon EBS now supports multi-Availability Zone volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon EBS, multi-AZ volumes, resilience, durability, recovery point objective  
-
-<br /><br />Summary:  
-Amazon EBS has introduced multi-Availability Zone (AZ) volumes to enhance resilience within a Region. While EBS previously replicated data within a single AZ, the new multi-AZ volumes now allow for synchronous data writing across two independent AZs, thereby increasing availability and durability. This feature is particularly beneficial for business-critical workloads, ensuring data remains accessible during planned downtime and unexpected events without the need for custom cross-AZ replication solutions. Users select a standby AZ for EBS to replicate data automatically, and can initiate failover using a single API call when needed. With multi-AZ volumes, the recovery point objective (RPO) is effectively zero, with io2 volumes achieving an impressive 10-nines (99.99999999%) durability, while gp3 volumes offer 6-nines (99.9999%) durability. Multi-AZ volumes are available in most AWS regions, providing an optimal solution for enhancing data reliability in cloud environments. For a comprehensive list of supported regions and further information, users can refer to AWS documentation or the official website. <div>
-<p>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication.</p> 
-<p>You can now keep the data for your business-critical workloads in sync across two AZs. With multi-AZ volumes, you choose a standby AZ and EBS synchronously replicates your data to it. You keep using the EBS APIs you already know, and you initiate failover with a single API call when you are ready. You now have a recovery point objective of zero and 10-nines (99.99999999%) of durability for io2 volumes and 6-nines (99.9999%) of durability for gp3.</p> 
-<p>EBS multi-AZ volumes are available in the majority of AWS regions. For the full list of supported regions, visit the <a href="https://builder.aws.com/build/capabilities">AWS Capabilities tool in Builder Center</a>&nbsp;or see the <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html">user guide</a>. To learn more, visit the <a href="https://aws.amazon.com/ebs/multi-az">product page</a>, <a href="https://aws.amazon.com/ebs/pricing/">pricing page</a>, and <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-multi-az-volumes.html">documentation</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 16:45:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</guid>
-<content:encoded><![CDATA[
-<div> EBS, multi-AZ, AWS DRS, disaster recovery, High availability
-
-<br /><br />Summary:  
-AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, enhancing workload protection by synchronously replicating every write across two Availability Zones within the same Region. This combination offers both AZ resilience and Region-level disaster recovery, making it ideal for mission-critical applications. After experiencing an EBS multi-AZ volume failover, AWS DRS automatically resumes replication of the source server from the standby instance. This seamless transition means that there is no need to reinstall or onboard the server again, thus maintaining continuity with existing recovery points and settings. The feature is available in all commercial AWS Regions where both AWS DRS and Amazon EBS Multi-AZ volumes can be utilized. This integration allows customers to ensure uninterrupted protection of their workloads, reinforcing the overall reliability and availability of their critical applications while minimizing risks associated with downtime and data loss. To get started with this feature, customers can refer to the relevant AWS documentation. <div>
-<p>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-AZ volume failover, AWS DRS automatically continues replicating the same source server from the standby instance. You don’t need to reinstall anything or onboard the server again, and your recovery points and settings stay the same. Customers running mission-critical applications can now combine Availability Zone resilience and Region-level disaster recovery without gaps in protection.</p> 
-<p>This feature is available in all commercial AWS Regions where both AWS DRS and Amazon EBS Multi-AZ volumes are available. To get started, see the <a href="https://docs.aws.amazon.com/drs/latest/userguide/drs-service-release-notes.html" rel="noopener noreferrer" style="background-color: rgb(255,255,255);" target="_blank">AWS DRS User Guide</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Reintroducing AWS Amplify for web apps that go live in under a minute</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS Amplify, hosting, PostgreSQL, authentication, live URL
-
-<br /><br />Summary: 
-AWS Amplify now offers a comprehensive service that includes hosting, a PostgreSQL database, authentication, and an autogenerated Data API, enabling developers to transition from code to a live URL in under a minute using popular frameworks like Next.js, SvelteKit, and Astro. The monthly plan covers hosting, database, and sign-in without per-seat fees, with existing Amplify apps running without code changes. Builders utilize AI coding agents to create web apps quickly, but struggle with deployment across multiple providers. Amplify simplifies this process by allowing seamless deployment of both frontend and backend, managing databases, and providing individual databases for preview environments. Apps scale on AWS, which meets compliance and data residency needs and integrates with other AWS services efficiently. Users can initiate setup by asking their agent to configure Amplify and deploy their app, and tools are available, like the Amplify CLI or AWS Management Console. The service is accessible in nine regions globally and is available for free under the Basic plan for initial users. More information, pricing details, and feedback options can be found through Amplify's platforms. <div>
-<p>AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit, Astro, and more. One monthly plan covers your hosting, database, and sign-in, with no per-seat fees. With this launch, existing Amplify apps and backends continue to run and deploy as they do today, with no code changes required.</p> 
-<p>Builders use AI coding agents such as Kiro, Claude Code, Codex, and Cursor to build web apps in minutes. Shipping those apps and iterating on them based on user feedback in production takes much longer, because builders and their agents connect hosting, a database, and sign-in from separate providers, then troubleshoot across them when a deploy fails. With Amplify, your agent deploys a frontend and gets a live URL, then adds a database and sign-in when the app needs them, with no second provider to connect. Amplify deploys frontend and backend changes together, applies database changes before a new version goes live, and gives preview environments their own databases so feature work stays off production data. You and your agent use the same commands to deploy, check logs, and roll back. Your app runs on AWS, so it scales with traffic, meets compliance and data residency needs, and connects to other AWS services such as Amazon S3 and Amazon Bedrock with low latency.</p> 
-<p>To get started, ask your agent to "Set up Amplify for me using <a href="https://docs.aws.amazon.com/amplify/latest/userguide/deploy-with-ai-agents.md">https://docs.aws.amazon.com/amplify/latest/userguide/deploy-with-ai-agents.md</a> and deploy my app." To help your agent work faster, install the <a href="https://aws.amazon.com/products/developer-tools/agent-toolkit-for-aws/#getting-started" rel="noopener noreferrer" target="_blank">Agent Toolkit for AWS</a>, which gives it skills and guardrails to set up, deploy, and troubleshoot your app. You can also use the Amplify CLI or the AWS Management Console.</p> 
-<p>Amplify is available today in the following 9 AWS Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (London), Europe (Stockholm), Asia Pacific (Mumbai), Asia Pacific (Sydney), and Asia Pacific (Tokyo). You can start free on the Basic plan with up to 25 apps and 2 backends, and sign up with a social account with no credit card required. To learn more, see the <a href="https://docs.aws.amazon.com/amplify/latest/userguide/welcome.html" rel="noopener noreferrer" target="_blank">AWS Amplify Developer Guide.</a> For pricing details, see <a href="https://aws.amazon.com/amplify/pricing/" rel="noopener noreferrer" target="_blank">AWS Amplify pricing</a>. To see and influence what we build next, visit Amplify's <a href="https://github.com/aws-amplifygen3/amplifygen3/tree/main/roadmap" rel="noopener noreferrer" target="_blank">public roadmap</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon EBS, TRIM, snapshots, Adaptive Volumes, cost savings
-
-<br /><br />Summary:  
-Amazon EBS has introduced TRIM support for all volume types, allowing deleted data on volumes to be excluded from new snapshots, which significantly reduces snapshot storage costs. This feature is particularly advantageous for applications like databases that frequently write and delete data. TRIM is a standardized method that enables operating systems to inform storage about blocks that no longer contain data. Once TRIM is activated, EBS will omit these blocks from future snapshots, although existing snapshots remain unchanged. The potential savings depend on the frequency of data deletion and snapshot creation. For the new Adaptive Volumes (gp3a and io2a), TRIM not only lowers snapshot costs but also reduces volume costs, as these volumes charge based on actual data usage. While TRIM is enabled by default for Adaptive Volumes, it is disabled by default for other types, and users can modify this setting when creating or updating a volume. For existing volumes, the setting takes effect after detachment and reattachment. TRIM support is available for different EBS volume types on AWS Nitro System instances across most regions, with further details provided in the respective AWS documentation. <div>
-<p>Amazon EBS adds TRIM support for all volume types, so deleted data on your volume is no longer included in your new snapshots, which lowers your snapshot storage costs. Applications that regularly write and delete data, such as databases that compact pages or drop temporary tables, benefit the most.&nbsp;</p> 
-<p>TRIM is an industry-standard way for operating systems to tell storage which blocks no longer hold data. After you turn on TRIM for a volume and your operating system sends TRIM requests, Amazon EBS leaves those blocks out of the snapshots you take from then on. Existing snapshots do not change, and your savings depend on how often you delete data and take snapshots.</p> 
-<p>For the new <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/">Amazon EBS Adaptive Volumes</a> (gp3a and io2a), TRIM also lowers your volume costs, because Adaptive Volumes charge for the storage your data uses. For all other EBS volumes, TRIM lowers your snapshot costs, and your volume bill continues to be based on provisioned size.</p> 
-<p>TRIM is enabled by default for Adaptive Volumes and disabled by default on all other volume types. You can turn TRIM on or off when you create or modify a volume with the Amazon EBS APIs. On an existing volume, the change takes effect after you detach and reattach the volume. Support for TRIM configuration in Amazon EC2 APIs for launching instances and creating images will be available soon.</p> 
-<p>TRIM is supported for all EBS volume types attached to instances built on the AWS Nitro System and is availabily in the majority of AWS regions. For the full list of supported regions, visit the <a href="https://builder.aws.com/build/capabilities">AWS Capabilities tool in Builder Center</a> or see the <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volume-types.html">user guide</a>.&nbsp;To learn more, read the <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-trim.html">Amazon EBS documentation</a>.</p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Transform now supports EBS Adaptive Volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/</guid>
-<content:encoded><![CDATA[
-<div> EBS, Adaptive Volumes, migration, thin provisioning, savings
-
-<br /><br />Summary: AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), allowing customers to be charged only for the storage they actually use rather than what they provision. This feature benefits those migrating from thin-provisioned storage on-premises, as it enables expected savings before migration begins. When reviewing volumes, users receive personalized recommendations for each volume to approve, ensuring the optimal use of the new volume types during migration. On-premises, organizations often need to size disks in advance while utilizing thin provisioning to avoid paying for unused space. For instance, in VMware, a VM with a 500 GB thin disk holding 180 GB of data consumes only the actual data size (180 GB) on the datastore. With EBS Adaptive Volumes, this pay-as-you-go model is preserved in AWS, as users will only pay for the actual storage used. During the migration process, AWS Transform identifies the servers that will yield the greatest savings and migrates the data directly to EBS Adaptive Volumes without requiring additional steps post-cutover. This capability is available for both commercial and GovCloud environments. To get started, visit the AWS website. <div>
-<p>AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge you for the storage you use, not for what you provision, from your first day in AWS. When you migrate from thin-provisioned storage on premises, you see expected savings before you migrate, get a recommendation per volume you review and approve, and workloads land on the new volume types as part of the migration.</p>
-<p>On premises, you size disks well ahead of actual use and rely on thin provisioning, so you consume only the storage you write. In VMware, a VM with a 500 GB thin disk holding 180 GB of data consumes 180 GB on the datastore, so you can provision the same datastore capacity across many servers. With EBS Adaptive Volumes, you keep that model on AWS. You pay for the 180 GB you use, not for the 500 GB including empty disk space. During migration, AWS Transform identifies the servers with the largest savings and migrates the data directly to EBS Adaptive Volumes, with no extra step needed after cutover.</p>
-<p>This capability is available in commercial and GovCloud <a href="https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html" target="_blank">AWS Regions.</a></p>
-<p>To get started, visit <a href="https://aws.amazon.com/transform/migrations/">AWS Transform for migrations.</a></p>
-]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Chatting with your data in Amazon Connect Customer is now generally available</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon Connect, managers, metrics, customer satisfaction, AI Agents  
-
-<br /><br />Summary:  
-Amazon Connect has introduced a new feature that allows managers to interact with their data using plain language, and this capability is now generally available. Managers can explore over 150 metrics related to self-service, agent, and queue performance. They can pose questions directly to the data behind customer interactions, enabling them to identify what is important, understand the causes, and receive actionable recommendations. For instance, if a manager notices a drop in customer satisfaction (CSAT) scores, they can inquire about the reasons for this decline. The Amazon Connect Customer feature will pinpoint relevant contact reasons and conversation patterns and can provide specific contacts that illustrate the issue. This self-service capability eliminates the need for analysts to write custom queries for every question, allowing for more efficient data exploration within a single conversation. This feature is accessible in all AWS Regions that support AI Agents, making it a versatile tool for managers to gain insights and make informed decisions. To learn more, interested individuals can visit Amazon's dedicated page for further information. <div>
-<p>Amazon Connect Customer's ability to let managers chat with their data in plain language is now generally available. Managers can go beyond more than 150 metrics across self-service, agent, and queue performance. They can ask questions directly of the detailed data behind every interaction. Amazon Connect Customer finds what matters, explains why, and recommends the best next step.</p> 
-<p>Managers can start broad and go all the way down to individual contacts in the same conversation. For example, a manager can ask why customer satisfaction (CSAT) scores dropped last week. Amazon Connect Customer identifies the contact reasons and conversation patterns behind the decline, then pulls the specific contacts that match, so the manager can see exactly what happened and what to fix. Questions that once needed an analyst to write a custom query now get answered in one conversation.</p> 
-<p>This feature is available in all AWS Regions where <a href="https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#amazonconnect_region">Amazon Connect Customer</a> AI Agents are supported. To learn more, visit our <a href="https://docs.aws.amazon.com/connect/latest/adminguide/manager-assistant.html">product documentation</a>.</p>
-]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS Quick, industry-specific plugins, financial services, life sciences, telecommunications
-
-<br /><br />Summary: AWS Quick is now offering a diverse array of industry-specific plugins, agents, skills, and connectors in preview across various sectors including life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and legal. These connected industry plugins enable the integration of specialized tools and data from industry providers into users' AI workspaces, alongside existing systems. For instance, financial services teams can leverage these tools for tasks like post-trade reconciliation and investment research, while life sciences researchers can perform in-depth analyses of omics and variant data. Telecommunications teams can utilize these capabilities to correlate alarms from multiple vendors for troubleshooting.
-
-The Quick platform combines capabilities from several notable industry partners: Financial Services includes FactSet and Duco; Life Sciences features Benchling and Genomics LTD Mystra, among others; Legal partners include Clio and Docusign; Oil & Gas features providers like S&amp;P Global Energy; Power & Utilities introduces Bidgley; and Telecommunications includes MCE and TechM ANOP. The preview is available to all customers in various AWS Regions, and users can configure plugins to match their specific systems and processes. For more information, refer to the AWS Quick User Guide. <div>
-<p>AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil &amp; gas, power &amp; utilities, financial services, automotive, and legal.</p> 
-<p>Connected industry plugins can bring specialized tools, data, and capabilities from industry providers into your AI workspace, alongside the systems you already use. For example, financial services teams can use these capabilities for post-trade reconciliation and investment research. Life sciences researchers can analyze omics and variant data, and telecommunications network operations teams can correlate alarms from multiple vendors to investigate root causes.</p> 
-<p>Quick combines these agents and skills with capabilities from the following:</p> 
-<ul> 
- <li><p><b>Financial Services:</b> FactSet, Duco, and Morning Star.</p> </li> 
- <li><p><b>Life Sciences:</b> Benchling, BioTuring, Causaly, Fovus, Genomics LTD Mystra, GenomOncology BioMCP, Quilt, Rhino Federated Computing, Seqera, and Wiley ARI Knowledge Feeds.</p> </li> 
- <li><p><b>Legal: </b>Clio, Docusign, Epiq AI, Harvey, Net Documents, Legora, and Sirion.</p> </li> 
- <li><p><b>Oil &amp; Gas:</b> EPAM, PetraBytes, S&amp;P Global Energy, and TigerData.</p> </li> 
- <li><p><b>Power &amp; Utilities:</b> Bidgley and Ge Vernova.</p> </li> 
- <li><p><b>Telecommunications:</b> MCE, MoEngage, TechM ANOP, and Symphonica.</p> </li> 
-</ul> 
-<p>Plugins include agents, skills, and connectors for specific use cases. Customers can configure each plugin for their own systems and processes.</p> 
-<p>The preview is available to all customers in the following AWS Regions: Asia Pacific (Mumbai), Canada (Central), Europe (Paris), South America (São Paulo), Asia Pacific (Sydney), US West (Oregon), Europe (Ireland), US East (N. Virginia), Asia Pacific (Tokyo), Asia Pacific (Singapore), Europe (Frankfurt), and Europe (London).&nbsp;</p> 
-<p>To learn more, see the <a href="https://docs.aws.amazon.com/quick/latest/userguide/quick-for-industries.html" target="_blank">AWS Quick for industries</a> documenation in the AWS Quick User Guide. To get started, visit <a href="https://aws.amazon.com/quick/industries">AWS Quick</a>.</p> 
-<p>&nbsp;</p> 
-<p>&nbsp;</p>
-]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>v16.5.0-rc.2</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.2</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.2</guid>
-<content:encoded><![CDATA[
-<div> Sure! Please provide the article or the content that you would like me to summarize. <div>
-<p>v16.5.0-rc.2</p>
-]]></content:encoded>
-<pubDate>2026-12-01T11:13:25Z</pubDate>
-</item>
-<item>
-<title>v16.5.0-rc.1</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.1</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.1</guid>
-<content:encoded><![CDATA[
-<h3>Core Changes</h3>
-<ul>
-<li>[16.5] fix(next/image): Cap upstream image cache ages at 2^31 seconds (<a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102517">#102517</a>): <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102588">#102588</a></li>
-<li>[16.5] Keep immutable static assets with output: standalone when an adapter is configured: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102585">#102585</a></li>
-</ul>
-<h3>Misc Changes</h3>
-<ul>
-<li>[16.5] test: skip @next/mcp e2e in deploy mode: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102538">#102538</a></li>
-<li>[16.5] test: mock the canary lookup in the agent upgrade reuse test: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102562">#102562</a></li>
-</ul>
-<h3>Credits</h3>
-<p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/mischnic">@mischnic</a> and <a class="user-mention notranslate" href="https://github.com/sokra">@sokra</a> for helping!</p>
-]]></content:encoded>
-<pubDate>2026-11-30T20:50:33Z</pubDate>
-</item>
-<item>
-<title>v16.5.0-canary.76</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.76</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.76</guid>
-<content:encoded><![CDATA[
-<p>v16.5.0-canary.76</p>
-]]></content:encoded>
-<pubDate>2026-11-30T23:17:39Z</pubDate>
-</item>
-<item>
-<title>v16.5.0-canary.75</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.75</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.75</guid>
-<content:encoded><![CDATA[
-<h3>Core Changes</h3>
-<ul>
-<li>fix(next/image): Cap upstream image cache ages at 2^31 seconds: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102517">#102517</a></li>
-<li>Keep immutable static assets with output: standalone when an adapter is configured: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/100674">#100674</a></li>
-</ul>
-<h3>Misc Changes</h3>
-<ul>
-<li>Fix static Go route rewrites in adapter deployments: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102589">#102589</a></li>
-<li>test: keep custom-bots oversized pattern beyond adapter limit: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102574">#102574</a></li>
-<li>docs: clarify Activity cleanup and hidden state: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102504">#102504</a></li>
-</ul>
-<h3>Credits</h3>
-<p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/timneutkens">@timneutkens</a>, <a class="user-mention notranslate" href="https://github.com/sokra">@sokra</a>, <a class="user-mention notranslate" href="https://github.com/aurorascharff">@aurorascharff</a>, <a class="user-mention notranslate" href="https://github.com/styfle">@styfle</a>, and <a class="user-mention notranslate" href="https://github.com/vjeux">@vjeux</a> for helping!</p>
-]]></content:encoded>
-<pubDate>2026-11-30T16:40:06Z</pubDate>
-</item>
-<item>
-<title>v16.5.0-canary.74</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.74</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.74</guid>
-<content:encoded><![CDATA[
-<h3>Core Changes</h3>
-<ul>
-<li>Improve Go route validation diagnostics: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102579">#102579</a></li>
-<li>Go routes: compile all route.go handlers into one binary for production builds: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/101985">#101985</a></li>
-</ul>
-<h3>Misc Changes</h3>
-<ul>
-<li>Use preload instead of deprecated priority in create-next-app templates: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102403">#102403</a></li>
-</ul>
-<h3>Credits</h3>
-<p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/timneutkens">@timneutkens</a> and <a class="user-mention notranslate" href="https://github.com/icyJoseph">@icyJoseph</a> for helping!</p>
-]]></content:encoded>
-<pubDate>2026-11-30T12:29:39Z</pubDate>
-</item>
-<item>
-<title>7.11.0-dev.17</title>
-<link>https://github.com/prisma/orm/releases/tag/7.11.0-dev.17</link>
-<guid>https://github.com/prisma/orm/releases/tag/7.11.0-dev.17</guid>
-<content:encoded><![CDATA[
-<p>7.11.0-dev.17</p>
-]]></content:encoded>
-<pubDate>2026-12-01T08:33:12Z</pubDate>
-</item>
-<item>
-<title>7.11.0-dev.16</title>
-<link>https://github.com/prisma/orm/releases/tag/7.11.0-dev.16</link>
-<guid>https://github.com/prisma/orm/releases/tag/7.11.0-dev.16</guid>
-<content:encoded><![CDATA[
-<p>7.11.0-dev.16</p>
-]]></content:encoded>
-<pubDate>2026-12-01T08:15:54Z</pubDate>
-</item>
-<item>
-<title>7.11.0-dev.15</title>
-<link>https://github.com/prisma/orm/releases/tag/7.11.0-dev.15</link>
-<guid>https://github.com/prisma/orm/releases/tag/7.11.0-dev.15</guid>
-<content:encoded><![CDATA[
-<p>7.11.0-dev.15</p>
-]]></content:encoded>
-<pubDate>2026-12-01T07:56:03Z</pubDate>
-</item>
-<item>
-<title>7.11.0-dev.14</title>
-<link>https://github.com/prisma/orm/releases/tag/7.11.0-dev.14</link>
-<guid>https://github.com/prisma/orm/releases/tag/7.11.0-dev.14</guid>
-<content:encoded><![CDATA[
-<p>7.11.0-dev.14</p>
-]]></content:encoded>
-<pubDate>2026-12-01T07:38:00Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.36</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.36</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.36</guid>
-<content:encoded><![CDATA[
-<p>feat!: a contract stores its required capabilities as the list of key…</p>
-]]></content:encoded>
-<pubDate>2026-12-01T08:54:41Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.35</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.35</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.35</guid>
-<content:encoded><![CDATA[
-<p>TML-3978: on SQLite, Prisma's own tables become prisma_signatures, pr…</p>
-]]></content:encoded>
-<pubDate>2026-12-01T07:31:03Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.34</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.34</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.34</guid>
-<content:encoded><![CDATA[
-<p>A later 8.x can add a case to any union we hand users that may grow, …</p>
-]]></content:encoded>
-<pubDate>2026-12-01T06:13:01Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.33</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.33</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.33</guid>
-<content:encoded><![CDATA[
-<p>feat!: data types check their parameters through Standard Schema and …</p>
-]]></content:encoded>
-<pubDate>2026-12-01T03:44:01Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.32</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.32</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.32</guid>
-<content:encoded><![CDATA[
-<p>TML-3978: on PostgreSQL, a role that may not read Prisma's tables is …</p>
-]]></content:encoded>
-<pubDate>2026-12-01T03:05:36Z</pubDate>
-</item>
-<item>
-<title>v8.0.1-dev.31</title>
-<link>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.31</link>
-<guid>https://github.com/prisma/orm/releases/tag/v8.0.1-dev.31</guid>
-<content:encoded><![CDATA[
-<p>The prepared statements decision record gives the right reason a para…</p>
-]]></content:encoded>
-<pubDate>2026-12-01T02:39:49Z</pubDate>
-</item>
-<item>
-<title>v1.16.5</title>
-<link>https://github.com/hashicorp/terraform/releases/tag/v1.16.5</link>
-<guid>https://github.com/hashicorp/terraform/releases/tag/v1.16.5</guid>
-<content:encoded><![CDATA[
-<h2>1.16.5 (September 30, 2026)</h2>
-<p>BUG FIXES:</p>
-<ul>
-<li>
-<p>Fixed a crash that happens when a tainted instance state is seen without a valid status (<a href="https://github.com/hashicorp/terraform/issues/39287">#39287</a>)</p>
-</li>
-<li>
-<p>resource-identity: fixed an issue where resource identity could be nil during delete (<a href="https://github.com/hashicorp/terraform/issues/39285">#39285</a>)</p>
-</li>
-</ul>
-]]></content:encoded>
-<pubDate>2026-10-02T13:04:00Z</pubDate>
-</item>
-<item>
-<title>v2.277.0</title>
-<link>https://github.com/aws/aws-cdk/releases/tag/v2.277.0</link>
-<guid>https://github.com/aws/aws-cdk/releases/tag/v2.277.0</guid>
-<content:encoded><![CDATA[
-<h3>⚠ BREAKING CHANGES</h3>
-<ul>
-<li>** L1 resources are automatically generated from public CloudFormation Resource Schemas. They are built to closely reflect the real state of CloudFormation. Sometimes these updates can contain changes that are incompatible with previous types, but more accurately reflect reality. In this release we have changed:</li>
-</ul>
-<p>aws-lambda: AWS::Lambda::NetworkConnector: ElasticIpConfiguration property removed from VpcEgressConfiguration type.<br />
-aws-paymentcryptography: AWS::PaymentCryptography::Key: KmsKeyArn property removed from ReplicationStatusType type.<br />
-aws-paymentcryptography: AWS::PaymentCryptography::Key: KmsKeyId property removed from ReplicationStatusType type.</p>
-<h3>Features</h3>
-<ul>
-<li><strong>bedrockagentcore:</strong> support runtime build hooks and minimum memory (<a href="https://github.com/aws/aws-cdk/issues/39695">#39695</a>) (<a href="https://github.com/aws/aws-cdk/commit/9170700b57a7d14ce616a5c9b5325313918f9dd2">9170700</a>), closes <a href="https://github.com/aws/aws-cdk/issues/39696">#39696</a> <a href="https://github.com/aws/aws-cdk/issues/39701">#39701</a></li>
-<li>update L1 CloudFormation resource definitions (<a href="https://github.com/aws/aws-cdk/issues/39701">#39701</a>) (<a href="https://github.com/aws/aws-cdk/commit/4327f9100814cd559474632d674fc63ce63c2211">4327f91</a>), closes <a href="https://github.com/aws/aws-cdk/issues/37BFF5">#37BFF5</a> <a href="https://github.com/aws/aws-cdk/issues/37BFF5">#37BFF5</a></li>
-<li><strong>lambda:</strong> add nodejs 26.x runtime (<a href="https://github.com/aws/aws-cdk/issues/39683">#39683</a>) (<a href="https://github.com/aws/aws-cdk/commit/829d43823a5a9d2004588d165ba3fb09c80b76ec">829d438</a>)</li>
-<li><strong>s3:</strong> expose bucket encryption mode (<a href="https://github.com/aws/aws-cdk/issues/38312">#38312</a>) (<a href="https://github.com/aws/aws-cdk/commit/b952c6da256c52a603fc21d884ab8d2b9bcda51d">b952c6d</a>), closes <a href="https://github.com/aws/aws-cdk/issues/38289">#38289</a></li>
-</ul>
-<h3>Bug Fixes</h3>
-<ul>
-<li><strong>core:</strong> bundling 'user' argument is not escaped (<a href="https://github.com/aws/aws-cdk/issues/39685">#39685</a>) (<a href="https://github.com/aws/aws-cdk/commit/9e584ac702b31ba2f76519ae5f1ec25c407de836">9e584ac</a>)</li>
-<li>invalid validation rule ID (<a href="https://github.com/aws/aws-cdk/issues/39684">#39684</a>) (<a href="https://github.com/aws/aws-cdk/commit/8ec077c277a478d6043b4c74a113b46e10fa74b6">8ec077c</a>)</li>
-</ul>
-<hr />
-<h2>Alpha modules (2.277.0-alpha.0)</h2>
-]]></content:encoded>
-<pubDate>2026-11-13T11:00:49Z</pubDate>
-</item>
-<item>
-<title>Advent of Code 2026</title>
-<link>https://adventofcode.com/2026</link>
-<guid>https://adventofcode.com/2026</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://adventofcode.com/2026">https://adventofcode.com/2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50714945">https://news.ycombinator.com/item?id=50714945</a></p>
-<p>Points: 318</p>
-<p># Comments: 137</p>
-]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
-</item>
-<item>
-<title>Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad</title>
-<link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link>
-<guid>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50714812">https://news.ycombinator.com/item?id=50714812</a></p>
-<p>Points: 165</p>
-<p># Comments: 66</p>
-]]></content:encoded>
-<pubDate>Tue, 01 Dec 2026 13:36:15 +0000</pubDate>
 </item>
 </channel>
 </rss>
