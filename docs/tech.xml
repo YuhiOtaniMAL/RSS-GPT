@@ -3,7 +3,674 @@
 <channel>
 <title>tech</title>
 <link>https://YuhiOtaniMAL.github.io/RSS-GPT/tech.xml</link>
-<lastBuildDate>Wed, 30 Dec 2026 05:54:02 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:56:13 +0000</lastBuildDate>
+
+<item>
+<title>Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/</link>
+<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Amazon WorkSpaces, IAM roles, AWS services, temporary credentials, permissions
+
+<br><br>Summary:  
+Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, allowing WorkSpaces to access AWS services without using long-term access keys stored on desktops. This enhancement simplifies access to services like Amazon S3 and Amazon CloudWatch by eliminating the need for creating IAM users and distributing access keys for individual desktops. With IAM roles, applications, scripts, AWS Command Line Interface (CLI), and software development kits (SDKs) can use temporary credentials from the assigned role, which require no additional configuration. 
+
+Roles can be applied at the directory level, where every WorkSpace inherits the same role, or on an individual WorkSpace, overriding the directory role for customized permissions. This allows administrators to manage permissions for specific desktops or entire fleets efficiently. Roles can be created within the WorkSpaces console, where the trust policy is set automatically, or existing roles can be linked. Temporary credentials are valid for up to one hour and refresh automatically. IAM role support is available in all commercial regions where Amazon WorkSpaces operates, with no added cost for utilizing IAM roles. For setup steps and pricing information, refer to the Amazon WorkSpaces Administrator Guide. <div>
+<p>Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration.</p> 
+<p>Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.</p> 
+<p>IAM role support is available in all commercial&nbsp;<a href="https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/" rel="noopener noreferrer" target="_blank">AWS Regions</a> where Amazon WorkSpaces is offered. There is no additional charge for using IAM roles with WorkSpaces. For setup steps, see the <a href="https://docs.aws.amazon.com/workspaces/latest/adminguide/manage-iam-roles.html" rel="noopener noreferrer" target="_blank">Manage IAM roles for WorkSpaces Personal</a> guide in the Amazon WorkSpaces Administrator Guide, and for pricing, see the <a href="https://aws.amazon.com/workspaces/pricing/" rel="noopener noreferrer" target="_blank">Amazon WorkSpaces pricing page</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 29 Dec 2026 17:10:00 GMT</pubDate>
+<pubDate>Tue, 29 Dec 2026 17:10:00 GMT</pubDate>
+</item>
+<item>
+<title>v16.6.0-canary.41</title>
+<link>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41</link>
+<guid>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41</guid>
+<content:encoded><![CDATA[
+<div> Keywords: performance, Turbopack, compression, routing, testing  
+
+<br><br>Summary:  
+The core changes in this update focus on performance optimizations across both server and client components. In the Next.js framework, improvements have been made to the HTML streaming pipeline, including the inlining of the Flight escaper and the `pipeToNodeResponse` function. On the server side, static 304 responses will no longer undergo compression, and the router-server static dispatch process has been streamlined. For client performance, the server-action-reducer is now lazy-loaded upon action server action triggering. Additionally, compression for smaller App Routes has been deferred, enhancing dispatch efficiency. Client-side optimizations also include the use of named React imports in the App Router runtime.  
+
+Miscellaneous updates include changes to Turbopack to prevent module graph blockage during Google font file downloads and to trace server NFTs during endpoint chunking. Furthermore, end-to-end tests have been temporarily skipped to unblock continuous integration (CI), and there’s a chore in the CI process to revoke Turborepo cache tokens post-job execution. The team expresses gratitude to contributors for their assistance on these updates. <div>
+<h3>Core Changes</h3>
+<ul>
+<li>perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103969">#103969</a></li>
+<li>perf(server): skip compression on static 304 responses and streamline router-server static dispatch: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104028">#104028</a></li>
+<li>perf(client): lazy-load server-action-reducer on ACTION_SERVER_ACTION: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104008">#104008</a></li>
+<li>perf(server): defer compression on small App Routes and optimize static App Route dispatch: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104015">#104015</a></li>
+<li>perf(client): use named React imports in App Router client runtime: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104007">#104007</a></li>
+</ul>
+<h3>Misc Changes</h3>
+<ul>
+<li>Turbopack: don't block the module graph on Google font file downloads: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104029">#104029</a></li>
+<li>Turbopack: trace the server NFTs while chunking endpoints: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104030">#104030</a></li>
+<li>test: temporarily skip e2e tests to unblock CI: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104018">#104018</a></li>
+<li>chore(ci): revoke Turborepo cache tokens after jobs: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/104013">#104013</a></li>
+</ul>
+<h3>Credits</h3>
+<p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/lukesandberg">@lukesandberg</a>, <a class="user-mention notranslate" href="https://github.com/timneutkens">@timneutkens</a>, and <a class="user-mention notranslate" href="https://github.com/andresriancho">@andresriancho</a> for helping!</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T23:42:42Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.50</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.50</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.50</guid>
+<content:encoded><![CDATA[
+<div> Keywords: migrations, database, schema, versioning, rollback  
+
+<br><br>Summary:  
+Migrations are a crucial part of database management that enable developers to manage and version control the database schema over time. They help in applying incremental changes to the database in a systematic manner. Migrations consist of various operations such as creating, altering, or deleting tables and fields. A well-designed migration system allows developers to write these changes in code, promoting readability and maintainability. Each migration is typically given a unique timestamp or identifier, allowing teams to track the history of changes y. Additionally, rollback features are essential as they allow developers to undo changes if necessary, thereby maintaining data integrity and minimizing disruptions during deployment. For example, if a developer needs to add a new column to a user table, they would create a migration script that describes this change. Once executed, the migration updates the database schema accordingly. If an issue arises, the developer can easily revert to the previous version of the schema. Overall, migrations foster collaboration across development teams by ensuring that everyone is synchronized with the latest database structure. <div>
+<p>docs(migrations): explain the design of migrations with one example, …</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T20:27:02Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.49</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.49</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.49</guid>
+<content:encoded><![CDATA[
+<div> **Keywords:** design principles, subjects, aesthetics, functionality, user experience
+
+<br><br>Summary: The article discusses essential design principles that serve as foundational guidelines for effective design across various subjects. It highlights how aesthetics play a crucial role in drawing users' attention and creating a visual connection. Functionality is emphasized as a vital aspect, ensuring that designs serve their intended purpose while being user-friendly. The article also stresses the importance of user experience, advocating for designs that accommodate user needs and preferences. Further, it explores the interplay between form and function, suggesting that successful designs achieve a balance between these elements. Various subjects are examined in the context of these principles, illustrating how they can be tailored to different fields such as graphic design, architecture, and product development. The article concludes by encouraging designers to continuously evaluate and refine their work, ensuring that the core principles remain at the forefront of their design process. Integrating feedback and staying adaptable are also key themes in fostering innovation and relevance in design. <div>
+<p>docs(design): state the principles and each subject's design in full …</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T18:33:12Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.48</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.48</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.48</guid>
+<content:encoded><![CDATA[
+<div> **Keywords:** MongoDB, Prisma 6, schemas, UUIDs, features
+
+<br><br>Summary: The article discusses the latest features introduced in Prisma 6, particularly the integration with MongoDB. It highlights the ability to read more MongoDB schemas without the need for editing, which increases development efficiency. Additionally, the article emphasizes the implementation of UUIDs (Universally Unique Identifiers) to enhance data integrity and uniqueness across the database models. This change is significant for developers who require reliable identifiers for their records, especially when dealing with distributed systems. The article outlines how these improvements can streamline the workflow for database management and application development. Furthermore, it provides insights into best practices for using these new features, encouraging developers to adopt them in their projects. Overall, the enhancements introduced in Prisma 6 are geared towards improving user experience and functionality in data modeling and interaction with MongoDB databases, showcasing a forward step in backend development practices. <div>
+<p>feat(mongo)!: read more Prisma 6 schemas unedited, and give UUIDs a t…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T17:51:41Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.47</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.47</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.47</guid>
+<content:encoded><![CDATA[
+<div> Keywords: SQL, ORM, performance, CPU, record management
+
+<br><br>Summary: 
+
+This article examines the performance of SQL ORM clients when it comes to creating or updating single records with a focus on optimizing CPU usage. It discusses common inefficiencies that can arise during these operations, particularly in high-load environments. The author emphasizes the importance of minimizing database calls and reducing the overhead associated with ORM frameworks. Strategies such as batching updates and using raw SQL for specific queries are suggested to enhance performance. Furthermore, the article highlights the trade-offs between the ease of use provided by ORMs and the lower-level control that direct SQL manipulation offers. It advocates for profiling and benchmarking different approaches to find the balance that meets application-specific needs. Lastly, best practices for indexing and query optimization are recommended to further alleviate CPU load during these operations, ensuring smoother performance overall. By implementing these techniques, developers can create a responsive application that efficiently manages database records while conserving system resources. <div>
+<p>perf(sql-orm-client): create or update a single record with less CPU …</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T17:31:28Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.46</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.46</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.46</guid>
+<content:encoded><![CDATA[
+<div> **Keywords:** code review, onboarding, documentation, clarity, collaboration  
+
+<br><br>Summary: In the context of software development, effective code reviews are essential for maintaining code quality and ensuring that new team members can easily follow the code. It is crucial to ask existing reviewers whether the code is understandable for someone new to the project. This promotes the practice of writing self-explanatory code, encourages documentation, and enhances the onboarding process for newcomers. Clear comments within the code and concise documentation help bridge knowledge gaps, making it easier for new team members to engage with the codebase. By fostering collaboration among team members during the review process, organizations can create an environment where knowledge is shared, and discrepancies in understanding are minimized. Regularly revisiting the code and encouraging feedback can further enhance clarity and readability. This ultimately leads to a more efficient and productive team, as everyone, including new hires, can contribute effectively. Prioritizing clear communication and thorough documentation helps establish a robust foundation for teamwork and minimizes the potential for misunderstandings in future project phases. <div>
+<p>docs(drive): ask reviewers whether somebody new can follow the code (…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T17:20:16Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.45</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.45</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.45</guid>
+<content:encoded><![CDATA[
+<div> Keywords: MongoDB, upsert, document, create, update
+
+<br><br>Summary:  
+The article discusses an issue with MongoDB's upsert functionality. In MongoDB, an upsert is used to either update an existing document or create a new one if it doesn’t exist. The problem highlighted is that when performing an upsert, a new document is populated from the create operation rather than from the existing update operation. This can lead to unintended data being inserted if the correct update logic is not applied. It suggests that developers need to be cautious and ensure that the upsert operation reflects the intended functionality, particularly in scenarios where existing documents should be updated with new information. The article emphasizes the importance of thoroughly understanding how data is modified or created during these operations to avoid data inconsistencies. Furthermore, it may recommend reviewing the implementation of upsert in application code to safeguard against unintentional overwrites, especially in collaborative environments where multiple operations might interact with the same data. Overall, the discussion underlines the critical need for clear coding practices and comprehension of MongoDB's behavior regarding upserts to maintain data integrity. <div>
+<p>fix(mongo)!: upsert fills a new document from <code>create</code>, not from `upd…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T16:13:23Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.44</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.44</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.44</guid>
+<content:encoded><![CDATA[
+<div> Keywords: Postgres, performance, memory management, query results, node
+
+<br><br>Summary:  
+The article discusses performance improvements in PostgreSQL, particularly focusing on how to enhance memory management related to query results. It emphasizes that once a query is finished, nodes should be able to free up the memory occupied by the result rows all at once rather than doing so incrementally. By allowing this bulk memory release, the database can operate more efficiently, reducing overall memory consumption and improving performance during high-load situations. The author suggests that this approach not only optimizes memory usage but also streamlines the cleanup process after a query execution. Attention is given to how this practice can prevent memory bloat, thereby providing better resource management for databases. Moreover, it outlines potential benefits for applications and users who rely heavily on PostgreSQL for data-intensive tasks. Enhanced node functionality to handle memory deallocation efficiently can lead to faster query response times and improved application performance. The article ultimately advocates for a systematic review of PostgreSQL's current memory handling mechanisms and urges for adopting this strategy to facilitate a more effective data handling approach. This modernization is essential for keeping pace with evolving database demands and usage patterns. <div>
+<p>perf(postgres): let Node free the rows of a finished query at once (#…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T15:35:42Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.43</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.43</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.43</guid>
+<content:encoded><![CDATA[
+<div> **Keywords:** SQL, ORM, client, performance, query  
+
+<br><br>Summary:  
+In the development of SQL ORM clients, optimizing performance is crucial for efficiency and responsiveness. A common approach involves streamlining repetitive tasks that are consistent across all queries to minimize overhead. This can include establishing a standardized method for preparing SQL statements, handling connections, and executing queries. By utilizing a connection pool, the client can reduce latency and resource consumption when accessing the database. Additionally, implementing caching mechanisms allows for frequently accessed data to be stored temporarily, thus reducing the need for redundant database calls. It’s also vital to ensure that indexing is appropriately managed to enhance query execution speeds. Furthermore, employing asynchronous operations can increase the responsiveness of the application by freeing up the main thread during database interactions. Lastly, consistent monitoring and profiling of the ORM client can help identify bottlenecks, enabling developers to optimize performance iteratively. By addressing these key areas, the reliability and efficiency of the SQL ORM client can be significantly improved, leading to a better user experience and reduced server load. <div>
+<p>perf(sql-orm-client): do the work that is the same for every query on…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T15:33:02Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.42</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.42</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.42</guid>
+<content:encoded><![CDATA[
+
+<p>fix(postgres): never store a write twice or lose it when a cursor tim…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T14:50:08Z</pubDate>
+</item>
+<item>
+<title>v8.1.0-dev.41</title>
+<link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.41</link>
+<guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.41</guid>
+<content:encoded><![CDATA[
+
+<p>fix(mongo): migrations keep any BSON value, also those that JSON can'…</p>
+]]></content:encoded>
+
+<pubDate>2026-12-30T13:56:55Z</pubDate>
+</item>
+<item>
+<title>v2.280.1</title>
+<link>https://github.com/aws/aws-cdk/releases/tag/v2.280.1</link>
+<guid>https://github.com/aws/aws-cdk/releases/tag/v2.280.1</guid>
+<content:encoded><![CDATA[
+
+<h3>Bug Fixes</h3>
+<ul>
+<li>code examples in <code>@aws-cdk/cfn-property-mixins</code> and <code>@aws-cdk/mixins-preview</code> are missing translations (<a href="https://github.com/aws/aws-cdk/issues/40307">#40307</a>) (<a href="https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed">b491c70</a>)</li>
+</ul>
+<hr />
+<h2>Alpha modules (2.280.1-alpha.0)</h2>
+<h3>Bug Fixes</h3>
+<ul>
+<li><strong>mixins-preview:</strong> code examples are missing translations (<a href="https://github.com/aws/aws-cdk/issues/40307">#40307</a>) (<a href="https://github.com/aws/aws-cdk/commit/b491c70a587551730d2d9e0030227475f83ea1ed">b491c70</a>)</li>
+</ul>
+]]></content:encoded>
+
+<pubDate>2026-12-30T14:06:24Z</pubDate>
+</item>
+<item>
+<title>Anthropic replaced the spyware Umber Finch with another: Glistening Summit</title>
+<link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</link>
+<guid>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127182">https://news.ycombinator.com/item?id=51127182</a></p>
+<p>Points: 330</p>
+<p># Comments: 87</p>
+]]></content:encoded>
+<pubDate>Thu, 31 Dec 2026 01:14:32 +0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 01:14:32 +0000</pubDate>
+</item>
+<item>
+<title>NIST – Cryptographic Algorithm Transitions</title>
+<link>https://csrc.nist.gov/projects/crypto-transitions</link>
+<guid>https://csrc.nist.gov/projects/crypto-transitions</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://csrc.nist.gov/projects/crypto-transitions">https://csrc.nist.gov/projects/crypto-transitions</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125724">https://news.ycombinator.com/item?id=51125724</a></p>
+<p>Points: 464</p>
+<p># Comments: 307</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+</item>
+<item>
+<title>USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
+<link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+<guid>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125217">https://news.ycombinator.com/item?id=51125217</a></p>
+<p>Points: 183</p>
+<p># Comments: 63</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 22:10:02 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 22:10:02 +0000</pubDate>
+</item>
+<item>
+<title>Cryptography's Main-Character-Syndrome Problem</title>
+<link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
+<guid>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125003">https://news.ycombinator.com/item?id=51125003</a></p>
+<p>Points: 158</p>
+<p># Comments: 99</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 21:55:29 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 21:55:29 +0000</pubDate>
+</item>
+<item>
+<title>Nobody asked for this AI future</title>
+<link>https://www.natesilver.net/p/nobody-asked-for-this-ai-future</link>
+<guid>https://www.natesilver.net/p/nobody-asked-for-this-ai-future</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123733">https://news.ycombinator.com/item?id=51123733</a></p>
+<p>Points: 185</p>
+<p># Comments: 201</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 20:14:05 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 20:14:05 +0000</pubDate>
+</item>
+<item>
+<title>RSS is the modern web at a more sensible pace</title>
+<link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
+<guid>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123718">https://news.ycombinator.com/item?id=51123718</a></p>
+<p>Points: 368</p>
+<p># Comments: 145</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 20:12:23 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 20:12:23 +0000</pubDate>
+</item>
+<item>
+<title>SpaceX used Anthropic AI to train Grok</title>
+<link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+<guid>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://archive.ph/G6gAj" rel="nofollow">https://archive.ph/G6gAj</a>, <a href="https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" rel="nofollow">https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...</a><p><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/" rel="nofollow">https://www.reuters.com/business/media-telecom/spacex-covert...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121955">https://news.ycombinator.com/item?id=51121955</a></p>
+<p>Points: 498</p>
+<p># Comments: 407</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+</item>
+<item>
+<title>IBM ends U.S. visa sponsorship for most positions in its consulting division</title>
+<link>https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</link>
+<guid>https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline">https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121758">https://news.ycombinator.com/item?id=51121758</a></p>
+<p>Points: 304</p>
+<p># Comments: 248</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 17:52:33 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 17:52:33 +0000</pubDate>
+</item>
+<item>
+<title>Withings' reverses banning GrapheneOS after pressure</title>
+<link>https://support.withings.com/hc/en-us/community/posts/54581480694033</link>
+<guid>https://support.withings.com/hc/en-us/community/posts/54581480694033</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://support.withings.com/hc/en-us/community/posts/54581480694033">https://support.withings.com/hc/en-us/community/posts/54581480694033</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121469">https://news.ycombinator.com/item?id=51121469</a></p>
+<p>Points: 244</p>
+<p># Comments: 64</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 17:30:17 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 17:30:17 +0000</pubDate>
+</item>
+<item>
+<title>Down the USB-C rabbit hole</title>
+<link>https://chuck.is/usb-c/</link>
+<guid>https://chuck.is/usb-c/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://chuck.is/usb-c/">https://chuck.is/usb-c/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51121362">https://news.ycombinator.com/item?id=51121362</a></p>
+<p>Points: 377</p>
+<p># Comments: 227</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 17:21:28 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 17:21:28 +0000</pubDate>
+</item>
+<item>
+<title>Ladybird is now available for Windows</title>
+<link>https://ladybird.org/posts/windows-alpha/</link>
+<guid>https://ladybird.org/posts/windows-alpha/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://ladybird.org/posts/windows-alpha/">https://ladybird.org/posts/windows-alpha/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120999">https://news.ycombinator.com/item?id=51120999</a></p>
+<p>Points: 1043</p>
+<p># Comments: 487</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+</item>
+<item>
+<title>Vegetables are now half as nutritious than 60 years ago</title>
+<link>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</link>
+<guid>https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html">https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120890">https://news.ycombinator.com/item?id=51120890</a></p>
+<p>Points: 291</p>
+<p># Comments: 137</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 16:38:42 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 16:38:42 +0000</pubDate>
+</item>
+<item>
+<title>How LLMs work, an intuitive and visual guide</title>
+<link>https://www.jonathanlhuang.com/llms/</link>
+<guid>https://www.jonathanlhuang.com/llms/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.jonathanlhuang.com/llms/">https://www.jonathanlhuang.com/llms/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120884">https://news.ycombinator.com/item?id=51120884</a></p>
+<p>Points: 895</p>
+<p># Comments: 191</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
+</item>
+<item>
+<title>Shrooms.md – recreational drugs for your agent</title>
+<link>https://github.com/xraymemory/shrooms.md</link>
+<guid>https://github.com/xraymemory/shrooms.md</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/xraymemory/shrooms.md">https://github.com/xraymemory/shrooms.md</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51120843">https://news.ycombinator.com/item?id=51120843</a></p>
+<p>Points: 477</p>
+<p># Comments: 147</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+</item>
+<item>
+<title>'I'd like to speak to a human.' In California, that will soon be a right</title>
+<link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
+<guid>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119124">https://news.ycombinator.com/item?id=51119124</a></p>
+<p>Points: 549</p>
+<p># Comments: 291</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 14:15:09 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 14:15:09 +0000</pubDate>
+</item>
+<item>
+<title>Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</title>
+<link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+<guid>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color">https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118740">https://news.ycombinator.com/item?id=51118740</a></p>
+<p>Points: 189</p>
+<p># Comments: 53</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 13:37:33 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 13:37:33 +0000</pubDate>
+</item>
+<item>
+<title>A list of websites that are closed for the holidays</title>
+<link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+<guid>https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
+<p>Points: 381</p>
+<p># Comments: 231</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+</item>
+<item>
+<title>A fast, formally verified, and trustworthy Wasm compiler</title>
+<link>https://arxiv.org/abs/2612.42643</link>
+<guid>https://arxiv.org/abs/2612.42643</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://arxiv.org/abs/2612.42643">https://arxiv.org/abs/2612.42643</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115843">https://news.ycombinator.com/item?id=51115843</a></p>
+<p>Points: 201</p>
+<p># Comments: 68</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 07:55:12 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 07:55:12 +0000</pubDate>
+</item>
+<item>
+<title>Beating Neural Nets with Code</title>
+<link>https://trinkle23897.github.io/beating-neural-nets/</link>
+<guid>https://trinkle23897.github.io/beating-neural-nets/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
+<p>Points: 318</p>
+<p># Comments: 97</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 06:35:19 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 06:35:19 +0000</pubDate>
+</item>
+<item>
+<title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
+<link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
+<guid>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114459">https://news.ycombinator.com/item?id=51114459</a></p>
+<p>Points: 1386</p>
+<p># Comments: 588</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
+</item>
+<item>
+<title>Banning ZeroVer and verifying SemVer | Gleam v1.20.0</title>
+<link>https://gleam.run/news/banning-zerover-and-verifying-semver/</link>
+<guid>https://gleam.run/news/banning-zerover-and-verifying-semver/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 07:00:26 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 07:00:26 -0600</pubDate>
+</item>
+<item>
+<title>I just stole $960 from the lemmy.1095.me spambots</title>
+<link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+<guid>https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 18:07:36 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 18:07:36 -0600</pubDate>
+</item>
+<item>
+<title>How to install Anubis on SteamOS</title>
+<link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
+<guid>https://xeiaso.net/blog/2026/anubis-steam-deck/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 17:09:34 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 17:09:34 -0600</pubDate>
+</item>
+<item>
+<title>Upgrading SSH keys</title>
+<link>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</link>
+<guid>https://hugovk.dev/blog/2026/upgrading-ssh-keys/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/cyikc0/upgrading_ssh_keys">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 06:03:40 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 06:03:40 -0600</pubDate>
+</item>
+<item>
+<title>Drawing 2D SDFs as if they were vector shapes</title>
+<link>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</link>
+<guid>https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 16:52:05 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 16:52:05 -0600</pubDate>
+</item>
+<item>
+<title>The story of my reward check from Don Knuth</title>
+<link>https://mathstodon.xyz/@byorgey/117673139818437657</link>
+<guid>https://mathstodon.xyz/@byorgey/117673139818437657</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 04:58:40 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 04:58:40 -0600</pubDate>
+</item>
+<item>
+<title>Why I love Julia</title>
+<link>https://blog.ofdisorder.de/blogs/006.html</link>
+<guid>https://blog.ofdisorder.de/blogs/006.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/hmqabp/why_i_love_julia">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 02:26:57 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 02:26:57 -0600</pubDate>
+</item>
+<item>
+<title>Introduction to Hyperdimensional Computing with Gistish</title>
+<link>https://alexalejandre.com/programming/lisp/gistish-intro/</link>
+<guid>https://alexalejandre.com/programming/lisp/gistish-intro/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/lilq3f/introduction_hyperdimensional">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 20:27:41 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 20:27:41 -0600</pubDate>
+</item>
+<item>
+<title>Multistep Machines</title>
+<link>https://blog.cofree.coffee/2026-12-30-multistep-machines/</link>
+<guid>https://blog.cofree.coffee/2026-12-30-multistep-machines/</guid>
+<content:encoded><![CDATA[
+
+<p>I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general).</p>
+<p><a href="https://lobste.rs/s/aa6hsx/multistep_machines">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 21:00:43 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 21:00:43 -0600</pubDate>
+</item>
+<item>
+<title>Fonts can do WHAT?</title>
+<link>https://techiavellian.com/fonts-can-do-what/</link>
+<guid>https://techiavellian.com/fonts-can-do-what/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/fzmi8w/fonts_can_do_what">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 11:38:27 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 11:38:27 -0600</pubDate>
+</item>
+<item>
+<title>What's under VLC's Santa Hat?</title>
+<link>https://priyavr.at/blog/vlc-santa-hat/</link>
+<guid>https://priyavr.at/blog/vlc-santa-hat/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 19:31:20 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 19:31:20 -0600</pubDate>
+</item>
+<item>
+<title>A deep dive into an NSO zero-click iMessage exploit (2021)</title>
+<link>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</link>
+<guid>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 11:33:10 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 11:33:10 -0600</pubDate>
+</item>
+<item>
+<title>London meetup - 24th Jan 2027</title>
+<link>https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027</link>
+<guid>https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027</guid>
+<content:encoded><![CDATA[
+
+<p>Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD</p>
+<p>Date: Sunday 24th January 2027.</p>
+<p>Time: 2pm.</p>
+<p>Please do send me a direct message if you want to be added to the London Lobsters Signal group.</p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 08:19:12 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 08:19:12 -0600</pubDate>
+</item>
+<item>
+<title>32 of the top 100 Clojure projects have licensing or provenance gaps</title>
+<link>https://tomekw.com/clojure-licensing-gaps/</link>
+<guid>https://tomekw.com/clojure-licensing-gaps/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 09:06:20 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 09:06:20 -0600</pubDate>
+</item>
+<item>
+<title>Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline</title>
+<link>https://kol-ot.org/en/</link>
+<guid>https://kol-ot.org/en/</guid>
+<content:encoded><![CDATA[
+
+<p>I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad.</p>
+<p>The main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combinations), so a flat dictionary runs into OpenType lookup limits quickly. Instead, the font runs a 3-pass GSUB prefix peeler over ~83k exact words and ~52k stems (~900k forms), plus <a href="https://lobste.rs/~2" rel="ugc">~2</a>,900 ChainContextSubst rules that peek left/right to disambiguate common homographs (like ספר or מדבר). The 5 spoken vowels and dagesh live on 0-UPM COLR v0 marks placed with GPOS, and the bold stress and grey silent glyphs match the base advance widths and PairPos kerning, so sliding the custom HELP axis from 100 to 0 causes 0px reflow. Dual-axis WOFF2 comes out to ~754 KB.</p>
+<p>Limitations: OpenType can't parse syntax, so ambiguous sentences without a local neighbor cue fall back to the most frequent reading, and unknown names stay unmarked rather than guessing. Already-pointed text is left alone. The font binaries are SIL OFL 1.1 (derived from Heebo and Frank Ruhl Libre, data from Phonikud); the compiler is private. Curious if anyone hits HarfBuzz or CoreText shaping quirks on it.</p>
+<p><a href="https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 06:10:24 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 06:10:24 -0600</pubDate>
+</item>
+<item>
+<title>TinyGo on a Macintosh Plus</title>
+<link>https://dave.cheney.net/tinygo-m68k/</link>
+<guid>https://dave.cheney.net/tinygo-m68k/</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus">Comments</a></p>
+]]></content:encoded>
+<pubDate>Wed, 30 Dec 2026 17:12:33 -0600</pubDate>
+<pubDate>Wed, 30 Dec 2026 17:12:33 -0600</pubDate>
+</item>
 
 <item>
 <title>Amazon EC2 supports Organizations and OUs in Allowed AMIs</title>
@@ -12,13 +679,12 @@
 <content:encoded><![CDATA[
 <div> **Keywords:** Amazon EC2, AMI governance, organization path, Allowed AMIs, AWS Regions
 
-<br><br>Summary: 
+<br /><br />Summary: 
 Amazon EC2 now provides the capability for customers to stamp their organization path onto Amazon Machine Images (AMIs), streamlining AMI governance at scale. This feature allows organizations to use a single configuration to allowlist AMIs from specific organizations or organizational units (OUs). Customers can enable organization path stamping, which ensures that the owning account's organization path is automatically included on every new AMI created in a given Region. This path remains attached to the AMI regardless of whether it is shared privately, across an organization, or made public, simplifying the identification of the source organization for AMI consumers. Furthermore, organizations can specify organization paths and OUs in the Allowed AMIs settings, granting access to AMIs from an entire organization or specific OUs without the need to manage individual account lists. This feature is available across all AWS Regions at no extra cost. For more information, please refer to the official AWS documentation. <div>
 <p>Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists.</p> 
 <p>Customers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This path persists on the AMI whether it is shared privately, across an organization, or made public, making it easy for AMI consumers to identify the source organization and filter accordingly. Customers can also add organization and OUs in Allowed AMIs, enabling them to allow AMIs from their entire organization or OU.</p> 
 <p>This feature is available in all AWS Regions at no additional cost. For more information, please visit the <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ami-organization-path.html">documentation</a>.</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 19:50:00 GMT</pubDate>
 <pubDate>Tue, 29 Dec 2026 19:50:00 GMT</pubDate>
 </item>
 <item>
@@ -28,11 +694,10 @@ Amazon EC2 now provides the capability for customers to stamp their organization
 <content:encoded><![CDATA[
 <div> Keywords: Amazon Connect, After Contact Work, agents, administrators, configurable timeout  
 
-<br><br>Summary: Amazon Connect Customer now allows contact center administrators to disable After Contact Work (ACW) for individual agents, enabling them to move directly to the next contact after a current call ends. This adjustment facilitates leaner operations within the contact center. Previously, ACW was mandatory for every contact, with no options to skip or selectively apply it based on needs. Administrators can now enable agents to manually request ACW with a configurable timeout, allowing for flexibility. For instance, an agent handling routine, high-volume calls can skip ACW and proceed to the next contact, while those dealing with complex inquiries can request time for necessary follow-up work and note-taking. These settings can be tailored per channel, allowing specific configurations that suit different agent roles. The option to disable ACW or permit on-demand requests is available across all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered. For detailed guidance, users are encouraged to refer to the Amazon Connect Customer Administrator Guide or the official Amazon Connect Customer website for more information. <div>
+<br /><br />Summary: Amazon Connect Customer now allows contact center administrators to disable After Contact Work (ACW) for individual agents, enabling them to move directly to the next contact after a current call ends. This adjustment facilitates leaner operations within the contact center. Previously, ACW was mandatory for every contact, with no options to skip or selectively apply it based on needs. Administrators can now enable agents to manually request ACW with a configurable timeout, allowing for flexibility. For instance, an agent handling routine, high-volume calls can skip ACW and proceed to the next contact, while those dealing with complex inquiries can request time for necessary follow-up work and note-taking. These settings can be tailored per channel, allowing specific configurations that suit different agent roles. The option to disable ACW or permit on-demand requests is available across all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered. For detailed guidance, users are encouraged to refer to the Amazon Connect Customer Administrator Guide or the official Amazon Connect Customer website for more information. <div>
 <p>Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role.</p> 
 <p>The ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West) &nbsp;<a href="https://docs.aws.amazon.com/connect/latest/adminguide/regions.html#amazonconnect_region" rel="noopener noreferrer" target="_blank">regions&nbsp;</a> where Amazon Connect Customer is offered. To learn more, see &nbsp;<a href="https://docs.aws.amazon.com/connect/latest/adminguide/configure-agents.html" rel="noopener noreferrer" target="_blank">Configure agent settings&nbsp;</a> in the Amazon Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, visit the &nbsp;<a href="https://aws.amazon.com/connect/" rel="noopener noreferrer" target="_blank">Amazon Connect Customer website&nbsp;</a>.</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
 <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
 </item>
 <item>
@@ -42,13 +707,12 @@ Amazon EC2 now provides the capability for customers to stamp their organization
 <content:encoded><![CDATA[
 <div> Blue/Green Deployments, KMS key, encryption, Amazon RDS, minimal downtime  
 
-<br><br>Summary:  
+<br /><br />Summary:  
 Blue/Green Deployments now enable the use of different AWS Key Management Service (KMS) keys for encrypting the green environment compared to the blue environment. This functionality allows users to encrypt an unencrypted database with either an AWS managed key or a customer managed key, as well as to switch the encryption of an already encrypted database to a new KMS key. Previously, changing the encryption settings required taking a snapshot and restoring it with a different KMS key, leading to significant downtime and manual coordination. With the new capability, you can create a Blue/Green deployment with your desired KMS key, maintain synchronization of the green environment via replication, and facilitate a switch-over with minimal downtime. This feature supports various database engines, including Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB, across all AWS Regions. To start utilizing this feature, you can use the AWS Management Console, AWS Command Line Interface (CLI), or AWS SDKs. For more details, refer to the relevant documentation on Amazon RDS Blue/Green Deployments and the supported engine versions. <div>
 <p><a href="https://aws.amazon.com/rds/" target="_blank">Amazon Relational Database Service (Amazon RDS)</a> Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another.</p> 
 <p>Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime.</p> 
 <p>This feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the <a href="https://console.aws.amazon.com/rds/home" target="_blank">AWS Management Console</a>, <a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/blue-green-deployments-creating.html#blue-green-deployments-creating-create" target="_blank">AWS CLI</a>, or AWS SDKs. Learn more about Amazon RDS Blue/Green Deployments and the supported engine versions in the <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html" target="_blank">Amazon RDS User Guide</a>.</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 17:00:13 GMT</pubDate>
 <pubDate>Tue, 29 Dec 2026 17:00:13 GMT</pubDate>
 </item>
 <item>
@@ -58,7 +722,7 @@ Blue/Green Deployments now enable the use of different AWS Key Management Servic
 <content:encoded><![CDATA[
 <div> Keywords: TypeScript, Next.js, performance, polyfills, credits
 
-<br><br>Summary:  
+<br /><br />Summary:  
 The latest updates include significant changes and optimizations in the development process. Firstly, the native TypeScript 7 compiler will be utilized directly, without reliance on the Node.js wrapper, enhancing performance and efficiency. Additionally, the optimization of resolving Next.js client code will now point to `next/dist/esm`, integrating CommonJS compatibility bridges to streamline module loading and improve compatibility across different environments. 
 
 To further enhance type-checking efficiency, the previous requirement to run `tsc --showConfig` has been eliminated, simplifying the development workflow and reducing unnecessary steps before type checking is executed. 
@@ -79,7 +743,6 @@ The article concludes by expressing gratitude to contributors who assisted in im
 <h3>Credits</h3>
 <p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/lukesandberg">@lukesandberg</a> and <a class="user-mention notranslate" href="https://github.com/timneutkens">@timneutkens</a> for helping!</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T23:44:50Z</pubDate>
 </item>
 <item>
@@ -89,7 +752,7 @@ The article concludes by expressing gratitude to contributors who assisted in im
 <content:encoded><![CDATA[
 <div> Keywords: NestJS, WebSockets, file uploads, dependency injection, microservices  
 
-<br><br>Summary:  
+<br /><br />Summary:  
 NestJS version 12.8.0 includes numerous regression fixes and notable changes. WebSockets now reliably expose the AsyncLocalStorage in gateway handlers, while EventPattern returns a MethodDecorator once more, enhancing compatibility with previous versions. File uploads have improved with FileTypeValidator correctly validating file types regardless of method (stream or disk storage). Dependency injection optimizations lead to faster startup times for large applications, while circular dependencies are better managed, preventing application stalls. Lifecycle hooks now execute in expected order, and better logging practices improve clarity for package loading issues. The shutdown process has also been refined, promptly closing connections in hybrid applications. Streaming and SSE features now ensure that events are sent correctly even in the event of errors. HTTP response handling has been streamlined across platforms, particularly for Fastify and Express, improving content-type management. Additionally, microservices enhancements improve Kafka topic subscriptions and TCP connection handling. Testing utilities like overrideProvider maintain functionality in lazy-loaded modules. Overall, this release focuses on stability, performance, and ease of use across NestJS applications. <div>
 <h2>v12.8.0 (2026-12-29)</h2>
 <h4>Notable changes</h4>
@@ -378,7 +1041,6 @@ NestJS version 12.8.0 includes numerous regression fixes and notable changes. We
 <li>채희원 (<a href="https://github.com/heeoneie">@heeoneie</a>)</li>
 </ul>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T13:10:21Z</pubDate>
 </item>
 <item>
@@ -388,7 +1050,7 @@ NestJS version 12.8.0 includes numerous regression fixes and notable changes. We
 <content:encoded><![CDATA[
 <div> Keywords: @nestjs/microservices, gRPC handler, RESOURCE_EXHAUSTED, maxPendingResponses, @nestjs/common  
 
-<br><br>Summary:  
+<br /><br />Summary:  
 The @nestjs/microservices package has undergone a notable change in version 11.2.10, particularly concerning its gRPC handler functionality. Previously, when the handler was streaming data faster than the client could read—such as during the transmission of a database cursor's rows—it encountered a RESOURCE_EXHAUSTED error after about 1,000 responses. This issue has been rectified; now the gRPC call will only fail if more than the maximum pending responses have been waiting for 30 seconds, or if the total pending responses reach 100 times the maximum allowed. This improves the reliability of long streams and enhances user experience. In addition to system updates, @nestjs/common received a minor update, which included the documentation comment for the exclude() method. Overall, these changes aim to enhance the performance of microservices and provide better documentation for developers working with the NestJS framework. The improvements contribute to a more efficient data streaming process and overall better application reliability. <div>
 <h2>What's changed</h2>
 <ul>
@@ -405,7 +1067,6 @@ The @nestjs/microservices package has undergone a notable change in version 11.2
 </ul>
 <p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/nestjs/nest/compare/v11.2.15...v11.2.16"><tt>v11.2.15...v11.2.16</tt></a></p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T13:37:36Z</pubDate>
 </item>
 <item>
@@ -415,11 +1076,10 @@ The @nestjs/microservices package has undergone a notable change in version 11.2
 <content:encoded><![CDATA[
 <div> Keywords: SQL, ORM, CPU, Create, Update  
 
-<br><br>Summary:  
+<br /><br />Summary:  
 The article discusses strategies to reduce CPU usage when performing create and update operations in SQL ORM clients. It emphasizes the importance of optimizing database interactions to enhance performance, particularly in high-load environments. One key point is avoiding unnecessary processing during the create and update operations, which can save significant CPU cycles. The article suggests implementing batch processing techniques to efficiently handle multiple records simultaneously instead of executing individual SQL commands for each record. This can lead to a considerable reduction in the number of database connections and the overhead associated with them. Furthermore, the use of efficient data structures and algorithms within the ORM framework itself is recommended to minimize computational complexity. Additionally, proper indexing of the database tables is crucial for speeding up read and write operations, thereby contributing to lower CPU consumption. Lastly, the article advises monitoring and profiling database performance regularly to identify bottlenecks, ensuring that optimizations are targeted effectively for the best results. Overall, adopting these practices can significantly enhance the performance of SQL ORM clients while reducing the strain on CPU resources during data manipulation. <div>
 <p>perf(sql-orm-client): spend less CPU on creates and updates, by not p…</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T19:52:43Z</pubDate>
 </item>
 <item>
@@ -429,7 +1089,7 @@ The article discusses strategies to reduce CPU usage when performing create and 
 <content:encoded><![CDATA[
 <div> Keywords: ORM, PostgreSQL, StatementRows, Query Performance, Middleware
 
-<br><br>Summary:  
+<br /><br />Summary:  
 This pull request improves query performance in the ORM framework by reducing Node CPU usage on PostgreSQL by 7 to 19%. While reads of one row and writes remain stable, querying 500 rows now costs 1.6 times less compared to Prisma 7 instead of 1.8 to 2. Key changes involve the new `StatementRows` object, which streamlines query execution by handling rows more efficiently. The new implementation replaces deprecated function `streamStatement`, ensuring that error handling is clearer, allowing users to see the first encountered error rather than a subsequent closure error. Additionally, middleware behaves more predictively when reading stops prematurely or when errors occur, impacting database transactions consistently. The new framework also introduces functions and types to enhance handling of query results. Notably, performance enhancements have been measured using PostgreSQL, while comparative performance impacts on SQLite, MySQL, MariaDB, and MongoDB remain to be evaluated. Tests confirm the expected improvements, and all updates comply with existing documentation and behaviour. Finally, this update facilitates updates for extensions that interact with the newly introduced statement-row API. <div>
 <h2>Linked issue</h2>
 <p>n/a. This is one of several pull requests that make ordinary ORM calls<br />
@@ -693,7 +1353,6 @@ lifecycle outcomes.</li>
 <p>Signed-off-by: willbot <a href="mailto:w.a.madden+machine@gmail.com">w.a.madden+machine@gmail.com</a><br />
 Signed-off-by: Will Madden <a href="mailto:madden@prisma.io">madden@prisma.io</a></p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T19:52:18Z</pubDate>
 </item>
 <item>
@@ -704,7 +1363,6 @@ Signed-off-by: Will Madden <a href="mailto:madden@prisma.io">madden@prisma.io</a
 <div> Sure! However, I need to review the specific article you're referring to in order to extract keywords and summarize it accordingly. Could you please provide the article or its main content? <div>
 <p>docs: one page per subject, and each page says whether it is binding …</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T17:32:48Z</pubDate>
 </item>
 <item>
@@ -714,11 +1372,10 @@ Signed-off-by: Will Madden <a href="mailto:madden@prisma.io">madden@prisma.io</a
 <content:encoded><![CDATA[
 <div> Keywords: SQL, memory, performance, query, optimization  
 
-<br><br>Summary:  
+<br /><br />Summary:  
 The article discusses strategies to optimize SQL query performance by managing memory usage. It emphasizes the importance of releasing memory allocated to finished queries as soon as possible to free up system resources. By doing so, databases can reduce memory overhead, leading to sharper performance and improved responsiveness for subsequent queries. It also identifies common patterns where memory usage can be inefficient, such as retaining large data sets in memory after execution. Techniques such as using connection pooling, efficient data retrieval mechanisms, and proper indexing are suggested to further enhance memory management. The article also highlights the trade-offs involved, noting that while freeing up memory can boost performance, it should be done without compromising data integrity or query accuracy. Additionally, recommendations for monitoring memory usage and tweaking database configurations based on query patterns are provided. Ultimately, adopting these practices can create a more efficient database environment, allowing for better resource management and improved overall performance. <div>
 <p>perf(sql): free the memory of a finished query sooner, to spend less …</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T16:26:30Z</pubDate>
 </item>
 <item>
@@ -726,10 +1383,8 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.33</link>
 <guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.33</guid>
 <content:encoded><![CDATA[
-
 <p>docs(adr): delete obsolete decision records instead of marking them s…</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T15:27:55Z</pubDate>
 </item>
 <item>
@@ -737,10 +1392,8 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.32</link>
 <guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.32</guid>
 <content:encoded><![CDATA[
-
 <p>perf: read a PostgreSQL timestamp as a Date about five times as fast …</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T14:56:20Z</pubDate>
 </item>
 <item>
@@ -748,10 +1401,8 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.31</link>
 <guid>https://github.com/prisma/orm/releases/tag/v8.1.0-dev.31</guid>
 <content:encoded><![CDATA[
-
 <p>docs: remove the pattern catalogue, which repeated and contradicted d…</p>
 ]]></content:encoded>
-
 <pubDate>2026-12-29T14:42:35Z</pubDate>
 </item>
 <item>
@@ -759,13 +1410,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
 <guid>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112813">https://news.ycombinator.com/item?id=51112813</a></p>
 <p>Points: 153</p>
 <p># Comments: 168</p>
 ]]></content:encoded>
-<pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
 <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
 </item>
 <item>
@@ -773,13 +1422,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
 <guid>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51111927">https://news.ycombinator.com/item?id=51111927</a></p>
 <p>Points: 215</p>
 <p># Comments: 18</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
 </item>
 <item>
@@ -787,13 +1434,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
 <guid>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110905">https://news.ycombinator.com/item?id=51110905</a></p>
 <p>Points: 434</p>
 <p># Comments: 297</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
 </item>
 <item>
@@ -801,7 +1446,6 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://news.ycombinator.com/item?id=51109767</link>
 <guid>https://news.ycombinator.com/item?id=51109767</guid>
 <content:encoded><![CDATA[
-
 <p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second”</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109767">https://news.ycombinator.com/item?id=51109767</a></p>
@@ -809,20 +1453,17 @@ The article discusses strategies to optimize SQL query performance by managing m
 <p># Comments: 330</p>
 ]]></content:encoded>
 <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
-<pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
 </item>
 <item>
 <title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
 <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
 <guid>https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109304">https://news.ycombinator.com/item?id=51109304</a></p>
 <p>Points: 201</p>
 <p># Comments: 33</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
 </item>
 <item>
@@ -830,13 +1471,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
 <guid>https://wakefield.co/research/glibc-local-privilege-escalation</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://wakefield.co/research/glibc-local-privilege-escalation">https://wakefield.co/research/glibc-local-privilege-escalation</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109070">https://news.ycombinator.com/item?id=51109070</a></p>
 <p>Points: 936</p>
 <p># Comments: 381</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
 </item>
 <item>
@@ -844,13 +1483,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
 <guid>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51108394">https://news.ycombinator.com/item?id=51108394</a></p>
 <p>Points: 186</p>
 <p># Comments: 97</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
 </item>
 <item>
@@ -858,13 +1495,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://pentester.ca/blog/troomi</link>
 <guid>https://pentester.ca/blog/troomi</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://pentester.ca/blog/troomi">https://pentester.ca/blog/troomi</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51108351">https://news.ycombinator.com/item?id=51108351</a></p>
 <p>Points: 152</p>
 <p># Comments: 51</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 19:11:52 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 19:11:52 +0000</pubDate>
 </item>
 <item>
@@ -872,13 +1507,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://johncodes.com/archive/2026/12-29-im-angry/</link>
 <guid>https://johncodes.com/archive/2026/12-29-im-angry/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://johncodes.com/archive/2026/12-29-im-angry/">https://johncodes.com/archive/2026/12-29-im-angry/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107861">https://news.ycombinator.com/item?id=51107861</a></p>
 <p>Points: 175</p>
 <p># Comments: 194</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 18:35:58 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 18:35:58 +0000</pubDate>
 </item>
 <item>
@@ -886,13 +1519,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://osano.ai/words/anthropic-is-evil</link>
 <guid>https://osano.ai/words/anthropic-is-evil</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://osano.ai/words/anthropic-is-evil">https://osano.ai/words/anthropic-is-evil</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107845">https://news.ycombinator.com/item?id=51107845</a></p>
 <p>Points: 668</p>
 <p># Comments: 305</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
 </item>
 <item>
@@ -900,13 +1531,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</link>
 <guid>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c">https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106581">https://news.ycombinator.com/item?id=51106581</a></p>
 <p>Points: 251</p>
 <p># Comments: 30</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
 </item>
 <item>
@@ -914,13 +1543,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://380kv.eu/</link>
 <guid>https://380kv.eu/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://380kv.eu/">https://380kv.eu/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106419">https://news.ycombinator.com/item?id=51106419</a></p>
 <p>Points: 644</p>
 <p># Comments: 270</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
 </item>
 <item>
@@ -928,13 +1555,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
 <guid>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106023">https://news.ycombinator.com/item?id=51106023</a></p>
 <p>Points: 252</p>
 <p># Comments: 31</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
 </item>
 <item>
@@ -942,13 +1567,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://github.com/simeronAI/marlin</link>
 <guid>https://github.com/simeronAI/marlin</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://github.com/simeronAI/marlin">https://github.com/simeronAI/marlin</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105330">https://news.ycombinator.com/item?id=51105330</a></p>
 <p>Points: 490</p>
 <p># Comments: 123</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
 </item>
 <item>
@@ -956,13 +1579,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
 <guid>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105149">https://news.ycombinator.com/item?id=51105149</a></p>
 <p>Points: 190</p>
 <p># Comments: 95</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
 </item>
 <item>
@@ -970,13 +1591,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</link>
 <guid>https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html">https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104927">https://news.ycombinator.com/item?id=51104927</a></p>
 <p>Points: 252</p>
 <p># Comments: 182</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 15:20:13 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 15:20:13 +0000</pubDate>
 </item>
 <item>
@@ -984,13 +1603,11 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
 <guid>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104907">https://news.ycombinator.com/item?id=51104907</a></p>
 <p>Points: 199</p>
 <p># Comments: 27</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
 </item>
 <item>
@@ -998,7 +1615,6 @@ The article discusses strategies to optimize SQL query performance by managing m
 <link>https://kantiai.com/</link>
 <guid>https://kantiai.com/</guid>
 <content:encoded><![CDATA[
-
 <p>Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)<p>The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.<p>You can try both models on our website (processes the audio on your own device, no telemetry).<p>This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!<p>We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!<p>Github: <a href="https://github.com/kantiai/kanti-tts" rel="nofollow">https://github.com/kantiai/kanti-tts</a>
 Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow">https://huggingface.co/kantiml/kanti-tiny</a></p>
 <hr />
@@ -1007,20 +1623,17 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <p># Comments: 79</p>
 ]]></content:encoded>
 <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
-<pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
 </item>
 <item>
 <title>1700 rave tapes uploaded to the Internet Archive</title>
 <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
 <guid>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104263">https://news.ycombinator.com/item?id=51104263</a></p>
 <p>Points: 438</p>
 <p># Comments: 136</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
 </item>
 <item>
@@ -1028,13 +1641,11 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
 <guid>https://twitter.com/dennisivy11/status/2137618379943084101</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://twitter.com/dennisivy11/status/2137618379943084101">https://twitter.com/dennisivy11/status/2137618379943084101</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104148">https://news.ycombinator.com/item?id=51104148</a></p>
 <p>Points: 928</p>
 <p># Comments: 413</p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
 <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
 </item>
 <item>
@@ -1042,10 +1653,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://foal.neocities.org/post/llm_programming</link>
 <guid>https://foal.neocities.org/post/llm_programming</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 04:21:24 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 04:21:24 -0600</pubDate>
 </item>
 <item>
@@ -1053,10 +1662,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://mastodon.online/@YaLTeR/117870110467920545</link>
 <guid>https://mastodon.online/@YaLTeR/117870110467920545</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/zlspto/niri_v26_12_released">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 11:00:23 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 11:00:23 -0600</pubDate>
 </item>
 <item>
@@ -1064,10 +1671,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
 <guid>https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/dcizs5/building_statically_typed_shell">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 07:14:05 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 07:14:05 -0600</pubDate>
 </item>
 <item>
@@ -1075,10 +1680,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://aartaka.me/plaintext-formats.html</link>
 <guid>https://aartaka.me/plaintext-formats.html</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/c8ufwt/nice_plaintext_formats">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 11:08:16 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 11:08:16 -0600</pubDate>
 </item>
 <item>
@@ -1086,10 +1689,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
 <guid>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 09:03:43 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 09:03:43 -0600</pubDate>
 </item>
 <item>
@@ -1097,10 +1698,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://matthewsanabria.com/posts/leaving-github-personally/</link>
 <guid>https://matthewsanabria.com/posts/leaving-github-personally/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/yyyevd/i_m_leaving_github_personally">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 19:32:46 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 19:32:46 -0600</pubDate>
 </item>
 <item>
@@ -1108,10 +1707,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://microfox.dev/blog/12-09-btx</link>
 <guid>https://microfox.dev/blog/12-09-btx</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 10:55:25 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 10:55:25 -0600</pubDate>
 </item>
 <item>
@@ -1119,10 +1716,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/</link>
 <guid>https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 15:27:00 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 15:27:00 -0600</pubDate>
 </item>
 <item>
@@ -1130,10 +1725,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://boppreh.com/strings</link>
 <guid>https://boppreh.com/strings</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 21:20:37 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 21:20:37 -0600</pubDate>
 </item>
 <item>
@@ -1141,10 +1734,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/</link>
 <guid>https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 20:08:21 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 20:08:21 -0600</pubDate>
 </item>
 <item>
@@ -1152,10 +1743,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</link>
 <guid>https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/nherrd/birth_386bsd">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 14:24:40 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 14:24:40 -0600</pubDate>
 </item>
 <item>
@@ -1163,10 +1752,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities</link>
 <guid>https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 17:36:59 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 17:36:59 -0600</pubDate>
 </item>
 <item>
@@ -1174,10 +1761,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://latch.starlightnet.work/</link>
 <guid>https://latch.starlightnet.work/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/m1g6ps/latch">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 19:35:53 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 19:35:53 -0600</pubDate>
 </item>
 <item>
@@ -1185,10 +1770,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://meli-email.org/posts/2026-12-28-Patch-workflow.html</link>
 <guid>https://meli-email.org/posts/2026-12-28-Patch-workflow.html</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 02:43:37 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 02:43:37 -0600</pubDate>
 </item>
 <item>
@@ -1196,11 +1779,9 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://kpdyer.com/publications/dualcoll.pdf</link>
 <guid>https://kpdyer.com/publications/dualcoll.pdf</guid>
 <content:encoded><![CDATA[
-
 <p>Repo: <a href="https://github.com/kpdyer/dualcoll" rel="ugc">https://github.com/kpdyer/dualcoll</a></p>
 <p><a href="https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 16:27:32 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 16:27:32 -0600</pubDate>
 </item>
 <item>
@@ -1208,10 +1789,8 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://deployhut.site/</link>
 <guid>https://deployhut.site/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut">Comments</a></p>
 ]]></content:encoded>
-<pubDate>Tue, 29 Dec 2026 07:33:45 -0600</pubDate>
 <pubDate>Tue, 29 Dec 2026 07:33:45 -0600</pubDate>
 </item>
 <item>
@@ -1219,13 +1798,10 @@ Hugging Face: <a href="https://huggingface.co/kantiml/kanti-tiny" rel="nofollow"
 <link>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</link>
 <guid>https://www.mjcachon.com/en/blog/ai-overviews-baidu/</guid>
 <content:encoded><![CDATA[
-
 <p><a href="https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu">Comments</a></p>
 ]]></content:encoded>
 <pubDate>Tue, 29 Dec 2026 11:59:41 -0600</pubDate>
-<pubDate>Tue, 29 Dec 2026 11:59:41 -0600</pubDate>
 </item>
-
 <item>
 <title>AWS IoT Core now supports P-384 server certificates for custom domains</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/</link>
@@ -18484,620 +19060,6 @@ Aurora DSQL is a serverless and distributed SQL database designed for exceptiona
 <p># Comments: 264</p>
 ]]></content:encoded>
 <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
-</item>
-<item>
-<title>Whoops We All Relied on Microsoft and Got Burned Again</title>
-<link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
-<guid>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50851912">https://news.ycombinator.com/item?id=50851912</a></p>
-<p>Points: 208</p>
-<p># Comments: 76</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 12:16:48 +0000</pubDate>
-</item>
-<item>
-<title>Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81</title>
-<link>https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</link>
-<guid>https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50850750">https://news.ycombinator.com/item?id=50850750</a></p>
-<p>Points: 164</p>
-<p># Comments: 84</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 09:42:28 +0000</pubDate>
-</item>
-<item>
-<title>OpenFace – a permanent archive for open-source AI models</title>
-<link>https://openface.co/</link>
-<guid>https://openface.co/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://openface.co/">https://openface.co/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50850418">https://news.ycombinator.com/item?id=50850418</a></p>
-<p>Points: 152</p>
-<p># Comments: 40</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
-</item>
-<item>
-<title>Compromising Global Passport, Visa and Immigration Systems</title>
-<link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
-<guid>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">https://eaton-works.com/2026/12/10/god-mode-at-the-border/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50850084">https://news.ycombinator.com/item?id=50850084</a></p>
-<p>Points: 210</p>
-<p># Comments: 68</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 08:17:03 +0000</pubDate>
-</item>
-<item>
-<title>How to Make Real Pixel Art Games with AI</title>
-<link>https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</link>
-<guid>https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai">https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50849320">https://news.ycombinator.com/item?id=50849320</a></p>
-<p>Points: 211</p>
-<p># Comments: 113</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 06:19:26 +0000</pubDate>
-</item>
-<item>
-<title>Is your son an open source AI hacker?</title>
-<link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-<guid>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</guid>
-<content:encoded><![CDATA[
-<p><a href="https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html" rel="nofollow">https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50848787">https://news.ycombinator.com/item?id=50848787</a></p>
-<p>Points: 725</p>
-<p># Comments: 136</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 05:00:21 +0000</pubDate>
-</item>
-<item>
-<title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
-<link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
-<guid>https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847856">https://news.ycombinator.com/item?id=50847856</a></p>
-<p>Points: 780</p>
-<p># Comments: 408</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
-</item>
-<item>
-<title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
-<link>https://twitter.com/echinaceous/status/2130878499208724658</link>
-<guid>https://twitter.com/echinaceous/status/2130878499208724658</guid>
-<content:encoded><![CDATA[
-<p><a href="https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained" rel="nofollow">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847550">https://news.ycombinator.com/item?id=50847550</a></p>
-<p>Points: 349</p>
-<p># Comments: 201</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
-</item>
-<item>
-<title>Pretraining data can play a large role in misalignment</title>
-<link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
-<guid>https://alignment.anthropic.com/2026/pretraining-misalignment/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847451">https://news.ycombinator.com/item?id=50847451</a></p>
-<p>Points: 215</p>
-<p># Comments: 163</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 01:42:06 +0000</pubDate>
-</item>
-<item>
-<title>Artex: AI autonomous penetration testing system</title>
-<link>https://github.com/BaaRai/ARTEX</link>
-<guid>https://github.com/BaaRai/ARTEX</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://github.com/BaaRai/ARTEX">https://github.com/BaaRai/ARTEX</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50846892">https://news.ycombinator.com/item?id=50846892</a></p>
-<p>Points: 177</p>
-<p># Comments: 64</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 00:31:36 +0000</pubDate>
-</item>
-<item>
-<title>Breaking HDCP 2.x – Part 1: Keys in the Firmware</title>
-<link>https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</link>
-<guid>https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50846306">https://news.ycombinator.com/item?id=50846306</a></p>
-<p>Points: 220</p>
-<p># Comments: 87</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 23:32:35 +0000</pubDate>
-</item>
-<item>
-<title>Bring back netbooks please</title>
-<link>https://jetgirl.art/bring-back-netbooks-please/</link>
-<guid>https://jetgirl.art/bring-back-netbooks-please/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://jetgirl.art/bring-back-netbooks-please/">https://jetgirl.art/bring-back-netbooks-please/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50844197">https://news.ycombinator.com/item?id=50844197</a></p>
-<p>Points: 501</p>
-<p># Comments: 478</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:48:43 +0000</pubDate>
-</item>
-<item>
-<title>Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel</title>
-<link>https://www.bbc.com/news/articles/cvj6lg1nk2p2o</link>
-<guid>https://www.bbc.com/news/articles/cvj6lg1nk2p2o</guid>
-<content:encoded><![CDATA[
-<p><a href="https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc" rel="nofollow">https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50844068">https://news.ycombinator.com/item?id=50844068</a></p>
-<p>Points: 432</p>
-<p># Comments: 361</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:38:34 +0000</pubDate>
-</item>
-<item>
-<title>Visualizing code helps a lot</title>
-<link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link>
-<guid>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843876">https://news.ycombinator.com/item?id=50843876</a></p>
-<p>Points: 318</p>
-<p># Comments: 100</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:24:57 +0000</pubDate>
-</item>
-<item>
-<title>GitLab pushes a prompt injection to every instance</title>
-<link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-<guid>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843712">https://news.ycombinator.com/item?id=50843712</a></p>
-<p>Points: 706</p>
-<p># Comments: 383</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
-</item>
-<item>
-<title>German restaurant serves up the full grandma experience</title>
-<link>https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</link>
-<guid>https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9">https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843600">https://news.ycombinator.com/item?id=50843600</a></p>
-<p>Points: 172</p>
-<p># Comments: 87</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:05:21 +0000</pubDate>
-</item>
-<item>
-<title>Attention really is all you need</title>
-<link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
-<guid>https://nickalexander.org/attention-really-is-all-you-need.html</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://nickalexander.org/attention-really-is-all-you-need.html">https://nickalexander.org/attention-really-is-all-you-need.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843521">https://news.ycombinator.com/item?id=50843521</a></p>
-<p>Points: 703</p>
-<p># Comments: 231</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:01:47 +0000</pubDate>
-</item>
-<item>
-<title>Worst Car Rental Ever</title>
-<link>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</link>
-<guid>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html">http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843242">https://news.ycombinator.com/item?id=50843242</a></p>
-<p>Points: 683</p>
-<p># Comments: 389</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 19:44:36 +0000</pubDate>
-</item>
-<item>
-<title>ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</title>
-<link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link>
-<guid>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion">https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50843159">https://news.ycombinator.com/item?id=50843159</a></p>
-<p>Points: 163</p>
-<p># Comments: 20</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 19:39:30 +0000</pubDate>
-</item>
-<item>
-<title>1.111B Class .xyz domains</title>
-<link>https://gowtham.dev/blog/1-111-class.html</link>
-<guid>https://gowtham.dev/blog/1-111-class.html</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 02:36:33 -0600</pubDate>
-</item>
-<item>
-<title>A 10x faster Hebrew Date algorithm</title>
-<link>https://www.benjoffe.com/fast-hebrew-date</link>
-<guid>https://www.benjoffe.com/fast-hebrew-date</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 15:14:46 -0600</pubDate>
-</item>
-<item>
-<title>Servo 0.9.0 (or November in Servo)</title>
-<link>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</link>
-<guid>https://servo.org/blog/2026/12/11/servo-0.9.0-release/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 05:58:35 -0600</pubDate>
-</item>
-<item>
-<title>Formal Methods Theater</title>
-<link>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</link>
-<guid>https://buttondown.com/hillelwayne/archive/formal-methods-theater/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/dzwut4/formal_methods_theater">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 19:32:30 -0600</pubDate>
-</item>
-<item>
-<title>The x86-64 levels do not match the hardware</title>
-<link>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</link>
-<guid>https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 11:56:27 -0600</pubDate>
-</item>
-<item>
-<title>nix quiz</title>
-<link>https://figsoda.github.io/nix-quiz/</link>
-<guid>https://figsoda.github.io/nix-quiz/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/lcytmk/nix_quiz">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 11:21:09 -0600</pubDate>
-</item>
-<item>
-<title>Unpatched critical vulnerabilities in orjson</title>
-<link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
-<guid>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 09:16:49 -0600</pubDate>
-</item>
-<item>
-<title>Austin, TX Lobsters meetup?</title>
-<link>https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup</link>
-<guid>https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup</guid>
-<content:encoded><![CDATA[
-<p>Saw posts for both NYC and London meetups, thought it would be fun to organize something in Austin!</p>
-<p>Any interest in a meetup around Feb or March 2027?
-If there's enough interest I'll organize something! Likely on a weekend.</p>
-<p>I'm pretty new here, would love to meet other members of the community!</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 01:02:27 -0600</pubDate>
-</item>
-<item>
-<title>What are you doing this weekend?</title>
-<link>https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend</link>
-<guid>https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend</guid>
-<content:encoded><![CDATA[
-<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>
-<p>Please keep in mind it’s more than OK to do nothing at all too!</p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 03:42:29 -0600</pubDate>
-</item>
-<item>
-<title>VAGUE Desktop Project</title>
-<link>https://vague-desktop.org/</link>
-<guid>https://vague-desktop.org/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/loe1wi/vague_desktop_project">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 15:43:13 -0600</pubDate>
-</item>
-<item>
-<title>Why write engineering blog posts?</title>
-<link>https://writethatblog.substack.com/p/why-write-engineering-blog-posts</link>
-<guid>https://writethatblog.substack.com/p/why-write-engineering-blog-posts</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 07:12:56 -0600</pubDate>
-</item>
-<item>
-<title>Keeping Flag Usage Synchronized with Package Comments</title>
-<link>https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html</link>
-<guid>https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 07:37:38 -0600</pubDate>
-</item>
-<item>
-<title>Update on the May 2026 GitHub security incident</title>
-<link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
-<guid>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/myzano/update_on_may_2026_github_security">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 02:28:11 -0600</pubDate>
-</item>
-<item>
-<title>Simple Self-Sovereign OpenBadges (V2)</title>
-<link>https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/</link>
-<guid>https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 07:42:37 -0600</pubDate>
-</item>
-<item>
-<title>The More Dependencies, the Better</title>
-<link>https://home.expurple.me/posts/the-more-dependencies-the-better/</link>
-<guid>https://home.expurple.me/posts/the-more-dependencies-the-better/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/6iac9q/more_dependencies_better">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 15:06:57 -0600</pubDate>
-</item>
-<item>
-<title>Rust Tokio Mutex vs Std Mutex: It's not about performance</title>
-<link>https://pdiffley.dev/blog/rust_tokio_vs_std_mutex</link>
-<guid>https://pdiffley.dev/blog/rust_tokio_vs_std_mutex</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 13:08:39 -0600</pubDate>
-</item>
-<item>
-<title>Inko 0.22.0 released</title>
-<link>https://inko-lang.org/news/inko-0-22-0-released/</link>
-<guid>https://inko-lang.org/news/inko-0-22-0-released/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/b6ajw0/inko_0_22_0_released">Comments</a></p>
-]]></content:encoded>
-<pubDate>Fri, 11 Dec 2026 08:35:35 -0600</pubDate>
-</item>
-<item>
-<title>WASM Font Shaper Performance</title>
-<link>https://simoncozens.github.io/wasm-performance/</link>
-<guid>https://simoncozens.github.io/wasm-performance/</guid>
-<content:encoded><![CDATA[
-<p><a href="https://lobste.rs/s/dc06vm/wasm_font_shaper_performance">Comments</a></p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 20:13:12 -0600</pubDate>
-</item>
-<item>
-<title>You can now talk with AWS Quick (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS Quick, spoken conversation, calendar, email, messages
-
-<br /><br />Summary: AWS Quick now supports spoken conversations regarding your calendar, email, and messages on both desktop and mobile devices, currently in preview. This feature is especially useful for scenarios when typing is inconvenient, such as moving between meetings or being away from your desk. Users can catch up on unread emails or ask Quick to draft replies while on the go. For more complex, multi-step tasks like conducting research, the voice mode enables Quick to handle the task autonomously, notifying the user when the results are ready. If any action requires user approval, such as sending an email, a prompt will appear on the screen to confirm. This voice-enabled interaction with AWS Quick is available in the US East (N. Virginia) and US West (Oregon) regions. To learn more about this update, users can refer to the official documentation. For those interested in utilizing Quick, instructions for getting started can also be found on the platform. <div>
-<p>You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview.&nbsp;This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk.</p> 
-<p>For example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode hands the work to Quick and tells you when results are ready. When an action needs your approval, such as sending an email, you approve it on screen.</p> 
-<p>You can talk with Quick in the US East (N. Virginia) and US West (Oregon) Regions.</p> 
-<p>To learn more, see <a href="https://docs.aws.amazon.com/quick/latest/userguide/using-voice-mode.html" rel="noopener noreferrer" target="_blank">Using voice mode</a> in the <a href="https://docs.aws.amazon.com/quick/latest/userguide/what-is.html" rel="noopener noreferrer" target="_blank">AWS Quick User Guide</a>. To get started with Quick, visit <a href="https://aws.amazon.com/quick/" rel="noopener noreferrer" target="_blank">AWS Quick</a>.</p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 18:44:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon Redshift simplifies federated permissions setup across multiple warehouses</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon Redshift, federated permissions, trusted identity propagation, data permissions, SQL 
-
-<br /><br />Summary: Amazon Redshift has introduced an easier way to set up federated permissions, enhancing support for trusted identity propagation (TIP) across warehouses. This new setup allows users to register their warehouses for federated permissions and define data permissions just once. Redshift then automatically applies these permissions for TIP identities across all warehouses within the account. Additionally, the federated permissions now support the Amazon Redshift Serverless express configuration, enabling users to run SQL queries on their data almost instantaneously. To get started, users can register their Amazon Redshift Serverless namespaces or provisioned clusters through the Amazon Redshift console or AWS CLI, making it possible to query all registered namespaces and clusters from any Amazon Redshift warehouse in their account. This functionality can be accessed via the Redshift query editor or any SQL client that is supported. Importantly, the use of Amazon Redshift federated permissions incurs no additional costs for users in supported accounts. For further details, additional resources and documentation can provide more insights into this feature. <div>
-<p>Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.</p> 
-<p>To get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.</p> 
-<p>Amazon Redshift federated permissions is available at no additional cost in supported <a href="https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/">AWS Regions</a>. To learn more, visit the <a href="https://docs.aws.amazon.com/redshift/latest/dg/federated-permissions.html">Amazon Redshift</a> documentation.</p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 18:06:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Transform now validates modernized .NET applications (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS, Transform, validation, .NET modernization, reports
-
-<br /><br />Summary: Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. This service checks that a transformed application behaves like the original by performing three types of validation: code completeness validation, UI validation, and functional validation. If any differences are found, AWS Transform automatically updates the code to resolve these issues. The transformation report generated includes results of each validation, providing evidence of how the transformation was verified. 
-
-Code completeness validation ensures that all original code has an equivalent in the transformed version, with no code or stubs missing. To initiate UI and functional validation, users can select the "Run and validate applications" option during job setup in Visual Studio or through the AWS Transform web interface. For web experience jobs, validation happens in Visual Studio. After locally verifying the build, AWS Transform launches both the original and transformed applications for comparison. UI validation captures before-and-after screenshots, while functional validation compares responses from Web API endpoints. This service is available at no additional cost in specific AWS Regions, including US East (N. Virginia) and several Asia Pacific and European regions. For more details, users can refer to the AWS Transform User Guide. <div>
-<p>Today, AWS announced the preview of validation capabilities for .NET modernization in <a href="https://aws.amazon.com/transform/windows/net/">AWS Transform</a>. AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified.</p> 
-<p>Code completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side.</p> 
-<p>These capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London).</p> 
-<p>To learn more, refer to <a href="https://docs.aws.amazon.com/transform/latest/userguide/dotnet-testing-and-validation.html">Testing and validation</a> in the AWS Transform User Guide.</p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS, Workload Credentials Provider, Region failover, Secrets Manager, availability  
-
-<br /><br />Summary: The AWS Workload Credentials Provider now features Region failover to enhance application availability when utilizing AWS Secrets Manager during regional disruptions or throttling. If the primary Region becomes unavailable, the provider automatically fetches secrets from a user-defined failover Region, ensuring that applications continue to retrieve secrets seamlessly. The provider initially attempts access to the primary Region and only switches to a failover Region upon encountering errors that could potentially succeed elsewhere, such as service errors, timeouts, or throttling issues. This includes failover for AWS STS credential requests in role-based access scenarios. Users can configure a default failover Region or assign different failover Regions for individual secrets. It is essential for secrets to have the same name and value in both Regions, a process managed automatically by Secrets Manager. This Region failover capability is available across all AWS Regions that support AWS Secrets Manager, making it easier for developers to ensure their applications remain functional during regional incidents. To get started with this feature, users can refer to the relevant documentation provided by AWS. <div>
-<p>The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling.&nbsp;If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption. &nbsp;</p> 
-<p>The provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests.</p> 
-<p>To use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager <a href="https://docs.aws.amazon.com/secretsmanager/latest/userguide/replicate-secrets.html">multi-Region secrets </a>handle this automatically. &nbsp;</p> 
-<p>Region failover is available in all AWS Regions where AWS Secrets Manager is available. To get started, see the <a href="https://docs.aws.amazon.com/secretsmanager/latest/userguide/workload-credentials-provider.html#workload-credentials-provider-failover">documentation</a> and the <a href="https://github.com/aws/aws-workload-credentials-provider/tree/main#region-failover">GitHub repository.</a></p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>AWS Direct Connect announces maintenance signaling BGP communities</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: AWS Direct Connect, BGP communities, maintenance events, traffic rerouting, RFC 8326 
-
-<br /><br />Summary: AWS Direct Connect has introduced BGP communities to signal planned maintenance events, allowing customers an explicit mechanism to reroute traffic before routes are withdrawn. Previously, maintenance was indicated by AS path prepending, which was sometimes ineffective, particularly for customers who used variable lengths of AS path prepending in their networks. The old prepend method continues, but Direct Connect now also attaches two BGP communities — 7224:2200 and the GRACEFUL_SHUTDOWN well-known community (65535:0). Customers can configure their routers to recognize these communities and adjust their traffic routing as per their policies during maintenance. For instance, they can lower local preference or prepend their own ASN when 7224:2200 is detected. Routers that support RFC 8326 can natively respond to the GRACEFUL_SHUTDOWN community as well. Once set up, these policies will automatically apply to future maintenance events without the need for more specific actions each time. This new feature is available for both private and transit virtual interfaces across all AWS Direct Connect locations. Customers can learn more about this enhancement through AWS documentation. <div>
-<p>AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).</p> 
-<p>Customers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.</p> 
-<p>This feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.</p> 
-<p>To learn more, see the <a href="https://docs.aws.amazon.com/directconnect/latest/UserGuide/dx-maintenance.html">Direct Connect maintenance documentation.</a></p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: BYOM, SQL Server, Developer Edition, License Included, snapshots  
-
-<br /><br />Summary: Amazon RDS now supports major version upgrades for Bring Your Own Media (BYOM) instances, allowing users to upgrade existing DB instances (e.g., from SQL Server 2019 to SQL Server 2022) without re-creating them. Additionally, it is now possible to restore snapshots from License Included instances to Developer Edition and from Developer Edition instances to BYOM Standard and Enterprise Editions. This feature enables users to copy a production License Included database into a cost-effective Developer Edition instance for development and testing purposes. Once the workload is validated on Developer Edition, it can be restored to BYOM Standard or Enterprise Edition for production, utilizing the user's own SQL Server licenses. These updates are available across all AWS Regions where Amazon RDS for SQL Server BYOM and Developer Edition are offered, including the AWS GovCloud (US) Regions. To learn more about these features and their benefits, users can refer to the official documentation, and for pricing details, they should consult the pricing section. <div>
-<p><a href="https://aws.amazon.com/rds/sqlserver/" rel="noopener noreferrer" target="_blank">Amazon Relational Database Service (Amazon RDS) for SQL Server</a> now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can bring your own SQL Server licenses through License Mobility benefits and still get the fully managed experience of Amazon RDS.</p> 
-<p>You can now upgrade your existing BYOM DB instances to a newer SQL Server major version, such as SQL Server 2019 to SQL Server 2022, without re-creating them. You can also restore snapshots of License Included Standard and Enterprise Edition instances to Developer Edition, and snapshots of Developer Edition instances to BYOM Standard and Enterprise Edition. For example, you can copy a production License Included database into a low-cost Developer Edition instance for development and testing. Also, after you validate your workload on Developer Edition, you can restore it to BYOM Standard or Enterprise Edition for production, using your own SQL Server licenses.</p> 
-<p>These features are available in all AWS Regions where Amazon RDS for SQL Server BYOM and Developer Edition are available, including the AWS GovCloud (US) Regions. To learn more, see <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/sqlserver-byom.html" rel="noopener noreferrer" target="_blank">Bring Your Own Media for Amazon RDS for SQL Server</a>&nbsp;and&nbsp;<a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/sqlserver-dev-edition.html" target="_blank">Working with SQL Server Developer Edition on RDS for SQL Server.</a> For pricing details, see <a href="https://aws.amazon.com/rds/sqlserver/pricing/" rel="noopener noreferrer" target="_blank">Amazon RDS for SQL Server Pricing</a>.</p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon EKS Cluster Insights now provides CA rotation worker node status</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon EKS, CA rotation, worker nodes, cluster insights, connectivity
-
-<br /><br />Summary: Amazon EKS now features a cluster insight tool that informs whether worker nodes are prepared for a certificate authority (CA) rotation. This tool automatically scans your Amazon EKS clusters for issues that may hinder operations and upgrades. One key function is to help platform teams maintain connectivity of worker nodes during a CA rotation. If worker nodes fail to trust the new CA, they will lose access to the cluster after activation. While AWS automatically updates the worker nodes in Amazon EKS Auto Mode and AWS Fargate, manual updates are required for user-managed nodes, such as those in managed node groups. When a CA rotation necessitates action, the insight appears automatically, displaying the readiness status of each worker node, the activation date, and recommended next steps. This CA rotation worker node status insight is accessible at no extra cost in the Amazon EKS console and API, requiring no enabling procedures. It is available across all AWS Regions where Amazon EKS CA rotation services are offered. For further details, resources are available for consultation. <div>
-<p><a href="https://aws.amazon.com/eks/">Amazon Elastic Kubernetes Service (Amazon EKS)</a> now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.</p>
-<p>Worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.</p>
-<p>The CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see <a href="https://docs.aws.amazon.com/eks/latest/userguide/certificate-authority-rotation.html" target="_blank">Rotate the EKS cluster certificate authority (CA)</a> and <a href="https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html" target="_blank">the cluster insights documentation</a>.</p>
-]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-<title>Amazon ECS now provides Quick Search in the AWS Management Console</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/</link>
-<guid>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Amazon ECS, Quick Search, resources, troubleshooting, AWS Management Console
-
-<br /><br />Summary: Amazon ECS has introduced Quick Search in the AWS Management Console, providing a streamlined method to locate any ECS resource by its ID, ARN, or name. This allows users to quickly access a resource's detail page directly from identifiers found in alarms, log lines, or stack outputs, eliminating the need to know which cluster the resource is part of. Quick Search can be activated from any ECS page using Cmd+K (or Ctrl+K for Windows/Linux). As users type, they receive a list of matching services, clusters, task definitions, capacity providers, and container instances, all clearly labeled by resource type. Users can also paste ARNs or task IDs to immediately navigate to the relevant resource. Recently accessed resources are prominently displayed upon opening Quick Search, and users can navigate the search results entirely using keyboard commands, enhancing efficiency when transitioning from alerts to resource investigations. Quick Search is available at no additional cost in all AWS commercial regions. To utilize this feature, users simply need to go to Amazon ECS and initiate Quick Search from the navigation pane. <div>
-<p><a href="https://aws.amazon.com/ecs/">Amazon Elastic Container Service</a> (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and go directly to the resource's detail page without knowing which cluster it belongs to, reducing the time it takes to locate resources and troubleshoot issues.</p> 
-<p>Quick Search introduces a search experience that you can open from any Amazon ECS page with Cmd+K (Ctrl+K on Windows and Linux). As you type, it shows matching services, clusters, task definitions, capacity providers, and container instances, each labeled by resource type. You can also paste an ARN, or a task ID from an alarm or a log line, to go straight to the resource. Recently visited resources appear as soon as you open Quick Search, and you can navigate results entirely from the keyboard, making it easier to move from an alert to the resource you need to investigate.</p> 
-<p>Quick Search is available at no additional charge in all AWS commercial Region. To get started, navigate to Amazon ECS in the <a href="https://console.aws.amazon.com/ecs">AWS Management Console</a> and press Cmd+K or choose Quick search in the navigation pane.</p>
-]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 21:40:00 GMT</pubDate>
-</item>
-<item>
-<title>v16.6.0-canary.11</title>
-<link>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11</link>
-<guid>https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11</guid>
-<content:encoded><![CDATA[
-<div> Keywords: Turbopack, DevTools, Mux, React, documentation
-
-<br /><br />Summary: 
-This release includes several core changes, such as improved guidance for coding agents, enhancements to Turbopack cache seeding by comparing worktree paths for filesystem identity, and making every new segment a scroll target upon navigation. Additionally, it allows loopback IP origins in development and clarifies blocked HMR connections. Important bug fixes include resolving issues with Turbopack's lazy dynamic imports associated with the Pages Router _app, as well as ensuring a dev server does not announce when it loses a lock or encounters a busy port. The release also improves DevTools badge cursor states and updates next/font capsize metrics to ensure newer Google Fonts have fallback faces. In example changes, Mux Player has been replaced with Video.js. Miscellaneous changes involve implementing checks before installing companion skills, addressing canary failures in tests, and reporting the runtime Next.js version during panic links. The documentation has been updated to require route groups in revalidatePath patterns, address newly enabled React Hooks lint rules, and clarify Suspense fallbacks on prerendered routes. Further optimizations in Turbopack include proper handling of nested imports and applying the "as" rule consistently. <div>
-<h3>Core Changes</h3>
-<ul>
-<li>docs: add  for guidance written for coding agents: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103132">#103132</a></li>
-<li>Turbopack cache seeding: compare worktree paths by filesystem identity: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103032">#103032</a></li>
-<li>Make every new segment a scroll target on navigation: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102084">#102084</a></li>
-<li>Allow loopback IP origins in dev and explain blocked HMR connections: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102896">#102896</a></li>
-<li>Fix Turbopack lazy dynamic imports owned by Pages Router _app: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103006">#103006</a></li>
-<li>Don't announce a dev server that loses the lock, and name the process on a busy port: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/101903">#101903</a></li>
-<li>Fix DevTools badge cursor states: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103105">#103105</a></li>
-<li>next/font: update capsize metrics so newer Google Fonts get fallback faces: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103024">#103024</a></li>
-</ul>
-<h3>Example Changes</h3>
-<ul>
-<li>examples(with-mux-video): Replace Mux Player with Video.js: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/101248">#101248</a></li>
-</ul>
-<h3>Misc Changes</h3>
-<ul>
-<li>skills: ask before installing companion skills and disclose agent feedback: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103117">#103117</a></li>
-<li>test/ci: fix canary failures in @next/third-parties, lazy-dynamic-imports, and Windows fnm install: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103124">#103124</a></li>
-<li>Turbopack: report the runtime Next.js version in panic links: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103113">#103113</a></li>
-<li>Parallelize long-running Turbopack integration tests: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103073">#103073</a></li>
-<li>Move Storm runner to Ubuntu ARM64: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103115">#103115</a></li>
-<li>docs: require route groups in revalidatePath page/layout patterns: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102982">#102982</a></li>
-<li>docs: call out React Hooks lint rules newly enabled by eslint-config-next@16: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103107">#103107</a></li>
-<li>docs: Turbopack rules <code>type</code>/<code>as</code>: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103098">#103098</a></li>
-<li>Turbopack: always apply <code>as</code> rule: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103097">#103097</a></li>
-<li>Turbopack: properly handle nested next/dynamic imports: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103033">#103033</a></li>
-<li>Revert "Process Turbopack rule-selected JS and TS modules like .js and .ts files": <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103096">#103096</a></li>
-<li>Fix Storm shared snapshot workflow for public repo: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103074">#103074</a></li>
-<li>docs: clarify Suspense fallbacks on prerendered routes: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103059">#103059</a></li>
-<li>Turbopack: support turbopackAs and turbopackModuleType import attributes without turbopackLoader: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/102363">#102363</a></li>
-<li>turbo-tasks: narrow CellKey to 31 bits and group keyed cell ref edges: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103036">#103036</a></li>
-<li>turbo-tasks-backend: encode cell ref edge sets grouped by task or by cell: <a class="issue-link js-issue-link" href="https://github.com/vercel/next.js/pull/103035">#103035</a></li>
-</ul>
-<h3>Credits</h3>
-<p>Huge thanks to <a class="user-mention notranslate" href="https://github.com/aurorascharff">@aurorascharff</a>, <a class="user-mention notranslate" href="https://github.com/icyJoseph">@icyJoseph</a>, <a class="user-mention notranslate" href="https://github.com/jimmyhmiller">@jimmyhmiller</a>, <a class="user-mention notranslate" href="https://github.com/lukesandberg">@lukesandberg</a>, <a class="user-mention notranslate" href="https://github.com/timneutkens">@timneutkens</a>, <a class="user-mention notranslate" href="https://github.com/acdlite">@acdlite</a>, <a class="user-mention notranslate" href="https://github.com/sokra">@sokra</a>, <a class="user-mention notranslate" href="https://github.com/schrockn">@schrockn</a>, <a class="user-mention notranslate" href="https://github.com/Yash-Tamboli">@Yash-Tamboli</a>, <a class="user-mention notranslate" href="https://github.com/javierarams">@javierarams</a>, <a class="user-mention notranslate" href="https://github.com/mischnic">@mischnic</a>, <a class="user-mention notranslate" href="https://github.com/aharelick">@aharelick</a>, and <a class="user-mention notranslate" href="https://github.com/stevef24">@stevef24</a> for helping!</p>
-]]></content:encoded>
-<pubDate>2026-12-09T23:44:44Z</pubDate>
-</item>
-<item>
-<title>GitHub Sponsors took a $1k fee on a $1k donation</title>
-<link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
-<guid>https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
-<content:encoded><![CDATA[
-<div> Keywords: article, comments, points, discussion, insights  
-
-<br /><br />Summary: This article has garnered significant attention with 807 points and 124 comments, indicating a strong community engagement. The discussion surrounding the article highlights key insights and diverse perspectives related to the topic at hand. Readers have shared their thoughts, with many contributing valuable opinions and experiences that enrich the conversation. The high point score reflects the perceived quality and relevance of the content, which resonates with a broad audience. The comments section has become a vibrant forum for dialogue, showcasing the variety of viewpoints that spur further exploration of the subject matter. Overall, the mix of points and comments suggests that the article addresses a compelling issue, prompting readers to reflect, debate, and learn from one another. The engagement metrics underscore its impact within the community, making it a noteworthy contribution to ongoing discussions in its field. The article not only serves to inform but also to foster a sense of community through active participation and sharing of knowledge among readers. <div>
-<p>Article URL: <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">https://hyperknot.com/blog/github-sponsors-fee-bug/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50837118">https://news.ycombinator.com/item?id=50837118</a></p>
-<p>Points: 807</p>
-<p># Comments: 124</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
-</item>
-<item>
-<title>Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
-<link>https://maccus.fr/en/theta-danish-social-network/</link>
-<guid>https://maccus.fr/en/theta-danish-social-network/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://maccus.fr/en/theta-danish-social-network/">https://maccus.fr/en/theta-danish-social-network/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50836606">https://news.ycombinator.com/item?id=50836606</a></p>
-<p>Points: 326</p>
-<p># Comments: 156</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
-</item>
-<item>
-<title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
-<link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
-<guid>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50836021">https://news.ycombinator.com/item?id=50836021</a></p>
-<p>Points: 506</p>
-<p># Comments: 310</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
-</item>
-<item>
-<title>Run iOS 27 as an App on Android</title>
-<link>https://github.com/tiann/iDroid</link>
-<guid>https://github.com/tiann/iDroid</guid>
-<content:encoded><![CDATA[
-<p>Article URL: <a href="https://github.com/tiann/iDroid">https://github.com/tiann/iDroid</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833569">https://news.ycombinator.com/item?id=50833569</a></p>
-<p>Points: 375</p>
-<p># Comments: 132</p>
-]]></content:encoded>
-<pubDate>Thu, 10 Dec 2026 04:39:10 +0000</pubDate>
 </item>
 </channel>
 </rss>
